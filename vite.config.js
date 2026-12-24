@@ -1,16 +1,19 @@
-import { resolve } from 'node:path';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(import.meta.dirname, 'index.html'),
-        about: resolve(import.meta.dirname, 'about/index.html'),
-        whoWeServe: resolve(import.meta.dirname, 'who-we-serve/index.html'),
-        whatWeDo: resolve(import.meta.dirname, 'what-we-do/index.html'),
-        insights: resolve(import.meta.dirname, 'insights/index.html'),
-        contact: resolve(import.meta.dirname, 'contact/index.html'),
+        main: resolve(__dirname, 'index.html'),
+        about: resolve(__dirname, 'about/index.html'),
+        whoWeServe: resolve(__dirname, 'who-we-serve/index.html'),
+        whatWeDo: resolve(__dirname, 'what-we-do/index.html'),
+        insights: resolve(__dirname, 'insights/index.html'),
+        contact: resolve(__dirname, 'contact/index.html'),
       },
     },
   },
