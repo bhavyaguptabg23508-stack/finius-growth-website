@@ -863,6 +863,14 @@
       }
     });
 
+    // E. Clip-path wipe-in on dark conversion bands
+    document
+      .querySelectorAll('main .bg-dark-surface:not(.fg-marquee-band)')
+      .forEach((band) => {
+        band.classList.add('fg-cut-in');
+        band.setAttribute('data-revealed', 'false');
+      });
+
     const revealObserver = new IntersectionObserver(
       (entries, observer) => {
         entries.forEach((entry) => {
@@ -880,7 +888,7 @@
     );
 
     document
-      .querySelectorAll('.fg-word-reveal, .fg-draw-rule, .fg-scroll-rise')
+      .querySelectorAll('.fg-word-reveal, .fg-draw-rule, .fg-scroll-rise, .fg-cut-in')
       .forEach((el) => revealObserver.observe(el));
   }
 })();

@@ -168,10 +168,15 @@
   .fg-word-unit,
   .fg-scroll-rise,
   .fg-draw-rule,
-  .fg-scroll-media {
+  .fg-scroll-media,
+  .fg-cut-in {
     opacity: 1 !important;
     transform: none !important;
+    clip-path: none !important;
     transition: none !important;
+    animation: none !important;
+  }
+  .fg-marquee-track {
     animation: none !important;
   }
 }
@@ -246,4 +251,41 @@
       animation-range: entry 0% entry 85%;
     }
   }
+
+  html.has-scroll-anim .fg-cut-in {
+    clip-path: inset(0 0 14% 0);
+    opacity: 0.85;
+    transition:
+      clip-path 780ms cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: clip-path, opacity;
+  }
+
+  html.has-scroll-anim .fg-cut-in[data-revealed='true'] {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+
+  @keyframes fg-marquee-scroll {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .fg-marquee-track {
+    animation: fg-marquee-scroll 48s linear infinite;
+    will-change: transform;
+  }
+
+  .fg-marquee-mask:hover .fg-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+.fg-marquee-mask {
+  mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
 }
