@@ -762,4 +762,125 @@
       heroWorld.style.transform = `rotateX(10deg) rotateY(${spinOffsetY}deg)`;
     });
   }
+
+  // 11. Meteoric-inspired Scroll Animations (word-reveal, draw-rule, staggered rise, scroll-media fallback)
+  const prefersReducedMotion =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('has-scroll-anim');
+
+    // A. Split non-hero display/headline headings into masked rising words
+    const splitWordsForReveal = (el) => {
+      if (!el || el.dataset.wordSplit === 'true') return;
+      el.dataset.wordSplit = 'true';
+      el.classList.add('fg-word-reveal');
+      el.setAttribute('data-revealed', 'false');
+
+      let wordIndex = 0;
+      const walk = (node) => {
+        if (node.nodeType === Node.TEXT_NODE) {
+          const text = node.textContent || '';
+          if (!text.trim()) return;
+          const frag = document.createDocumentFragment();
+          const tokens = text.split(/(\s+)/);
+          tokens.forEach((tok) => {
+            if (!tok) return;
+            if (/^\s+$/.test(tok)) {
+              frag.appendChild(document.createTextNode(tok));
+            } else {
+              const mask = document.createElement('span');
+              mask.className = 'fg-word-mask';
+              const unit = document.createElement('span');
+              unit.className = 'fg-word-unit';
+              unit.style.setProperty('--word-delay', `${Math.min(wordIndex * 45, 450)}ms`);
+              unit.textContent = tok;
+              mask.appendChild(unit);
+              frag.appendChild(mask);
+              wordIndex += 1;
+            }
+          });
+          node.parentNode.replaceChild(frag, node);
+        } else if (node.nodeType === Node.ELEMENT_NODE) {
+          Array.from(node.childNodes).forEach(walk);
+        }
+      };
+
+      Array.from(el.childNodes).forEach(walk);
+    };
+
+    document
+      .querySelectorAll('main section:not(#hero-section) h2')
+      .forEach((heading) => splitWordsForReveal(heading));
+
+    // B. Gold hairline rules draw left-to-right on scroll
+    const drawRules = document.querySelectorAll(
+      'main section:not(#hero-section) span.bg-gold.h-px, main section:not(#hero-section) .draw-rule'
+    );
+    drawRules.forEach((rule) => {
+      rule.classList.add('fg-draw-rule');
+      rule.setAttribute('data-drawn', 'false');
+    });
+
+    // C. Staggered rise on cards, step bars, and grid items
+    const riseContainers = document.querySelectorAll(
+      'main section:not(#hero-section) .grid'
+    );
+    riseContainers.forEach((grid) => {
+      const children = Array.from(grid.children).filter(
+        (child) =>
+          child.tagName !== 'SCRIPT' &&
+          !child.classList.contains('hidden') &&
+          child.offsetParent !== null
+      );
+      if (children.length < 2 || children.length > 8) return;
+      children.forEach((child, idx) => {
+        if (child.classList.contains('fg-scroll-rise')) return;
+        child.classList.add('fg-scroll-rise');
+        child.setAttribute('data-revealed', 'false');
+        child.style.setProperty('--rise-delay', `${idx * 70}ms`);
+      });
+    });
+
+    // D. Editorial media depth-in (CSS view() timeline where supported + IO fallback)
+    const mediaFrames = document.querySelectorAll(
+      'main section:not(#hero-section) img.object-cover'
+    );
+    const supportsViewTimeline =
+      typeof CSS !== 'undefined' &&
+      typeof CSS.supports === 'function' &&
+      CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
+
+    mediaFrames.forEach((img) => {
+      const frame = img.parentElement;
+      if (!frame) return;
+      if (supportsViewTimeline) {
+        frame.classList.add('fg-scroll-media');
+      } else {
+        frame.classList.add('fg-scroll-rise');
+        frame.setAttribute('data-revealed', 'false');
+      }
+    });
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const target = entry.target;
+          if (target.classList.contains('fg-draw-rule')) {
+            target.setAttribute('data-drawn', 'true');
+          } else {
+            target.setAttribute('data-revealed', 'true');
+          }
+          observer.unobserve(target);
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -4% 0px' }
+    );
+
+    document
+      .querySelectorAll('.fg-word-reveal, .fg-draw-rule, .fg-scroll-rise')
+      .forEach((el) => revealObserver.observe(el));
+  }
 })();
