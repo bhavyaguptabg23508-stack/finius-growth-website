@@ -354,7 +354,7 @@ test.describe('Navigation, Anchors & Mobile Drawer', () => {
     const assertNoErrors = trackPageDiagnostics(page);
 
     for (const route of ROUTES) {
-      const response = await page.goto(route.path, { waitUntil: 'load' });
+      const response = await page.goto(route.path, { waitUntil: 'networkidle' });
       expect(response, `Response for ${route.path}`).not.toBeNull();
       expect(response.status()).toBe(200);
       await page.evaluate(() => document.fonts.ready);

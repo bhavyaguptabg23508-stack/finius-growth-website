@@ -35,7 +35,7 @@ module.exports = {
         'light-background': '#F8F7F2',
         'light-on-background': '#1B1C19',
         'light-surface': '#F8F7F2',
-        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-lowest': '#F8F7F2',
         'light-surface-container-low': '#F2F1EC',
         'light-surface-container': '#E9E7E0',
         'light-surface-container-high': '#E3E3DE',
