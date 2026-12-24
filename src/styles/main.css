@@ -1,0 +1,160 @@
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/600.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/pt-sans/400.css';
+@import '@fontsource/pt-sans/700.css';
+@import 'material-symbols/outlined.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .material-symbols-outlined,
+  .material-symbols-rounded,
+  .material-symbols-sharp,
+  .material-icons {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+  }
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 450ms cubic-bezier(0.16, 1, 0.3, 1), transform 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#site-header.is-scrolled #header-inner {
+  max-width: 64rem;
+  height: 3.75rem;
+  background-color: rgba(248, 247, 242, 0.94);
+  border-color: rgba(181, 148, 91, 0.55);
+  box-shadow: 0 12px 32px rgba(30, 32, 27, 0.14);
+}
+
+#site-header.is-scrolled #brand-link {
+  width: 2.5rem;
+}
+
+#site-header.is-scrolled #logo-full {
+  opacity: 0;
+  transform: scale(0.75);
+  pointer-events: none;
+}
+
+#site-header.is-scrolled #logo-sign {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.hero-3d-stage {
+  perspective: 1200px;
+}
+
+.hero-3d-world {
+  transform-style: preserve-3d;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.hero-3d-layer {
+  transform-style: preserve-3d;
+}
+
+@keyframes orbit-spin-a {
+  0% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-18deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-18deg) rotateZ(360deg); }
+}
+
+@keyframes orbit-spin-b {
+  0% { transform: translate(-50%, -50%) rotateX(-62deg) rotateY(28deg) rotateZ(360deg); }
+  100% { transform: translate(-50%, -50%) rotateX(-62deg) rotateY(28deg) rotateZ(0deg); }
+}
+
+@keyframes orbit-spin-c {
+  0% { transform: translate(-50%, -50%) rotateX(18deg) rotateY(72deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(18deg) rotateY(72deg) rotateZ(360deg); }
+}
+
+@keyframes orbit-spin-d {
+  0% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(54deg) rotateZ(360deg); }
+  100% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(54deg) rotateZ(0deg); }
+}
+
+@keyframes orbit-spin-e {
+  0% { transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-68deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-68deg) rotateZ(360deg); }
+}
+
+.hero-orbit-a { animation: orbit-spin-a 20s linear infinite; transform-style: preserve-3d; }
+.hero-orbit-b { animation: orbit-spin-b 26s linear infinite; transform-style: preserve-3d; }
+.hero-orbit-c { animation: orbit-spin-c 24s linear infinite; transform-style: preserve-3d; }
+.hero-orbit-d { animation: orbit-spin-d 30s linear infinite; transform-style: preserve-3d; }
+.hero-orbit-e { animation: orbit-spin-e 34s linear infinite; transform-style: preserve-3d; }
+
+@keyframes float-a {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -8px, 0); }
+}
+
+@keyframes float-b {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(6px, 7px, 0); }
+}
+
+@keyframes float-c {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-6px, -6px, 0); }
+}
+
+@keyframes emblem-drift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  33% { transform: translate3d(4px, -5px, 0); }
+  66% { transform: translate3d(-4px, 4px, 0); }
+}
+
+.hero-float-a { animation: float-a 5.5s ease-in-out infinite; }
+.hero-float-b { animation: float-b 6.5s ease-in-out infinite; }
+.hero-float-c { animation: float-c 7s ease-in-out infinite; }
+.hero-emblem-drift {
+  animation: emblem-drift 8s ease-in-out infinite;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#essay-modal,
+#essay-modal-panel > div {
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section {
+    transition: none;
+  }
+  .hero-3d-world,
+  .hero-emblem-drift {
+    transition: none;
+  }
+  .hero-orbit-a,
+  .hero-orbit-b,
+  .hero-orbit-c,
+  .hero-orbit-d,
+  .hero-orbit-e,
+  .hero-float-a,
+  .hero-float-b,
+  .hero-float-c,
+  .hero-emblem-drift {
+    animation: none;
+  }
+}

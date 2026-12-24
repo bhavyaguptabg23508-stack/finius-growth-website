@@ -1,0 +1,910 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finius Growth — Where Wealth Thinks Ahead</title>
+  <meta name="description" content="Finius Growth is a forward-thinking wealth management brand helping founders, individuals, families, and NRIs build long-term wealth with strategy and clarity.">
+  <link rel="icon" type="image/png" href="/images/logo-sign.png">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div id="scroll-progress" aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 bg-gold z-50 origin-left scale-x-0 pointer-events-none transition-transform duration-75"></div>
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Navigation Shell (Centered-Logo Floating Scroll-Squeeze Header) -->
+    <header id="site-header" class="sticky top-0 z-40 px-gutter-md md:px-gutter-xl pt-gutter-md pb-gutter-xs pointer-events-none transition-all duration-300">
+      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300">
+        <!-- Left: Primary Nav (Part 1) on Desktop / Balance Spacer on Mobile -->
+        <div class="flex items-center justify-start">
+          <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation left">
+            <a href="/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap">Home</a>
+            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">About Us</a>
+            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Who We Serve</a>
+          </nav>
+          <span class="lg:hidden w-10 h-10 shrink-0" aria-hidden="true"></span>
+        </div>
+
+        <!-- Center: Symmetrical Scroll-Squeeze Brand Logo -> Emblem -->
+        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" aria-label="Finius Growth Home">
+          <img id="logo-full" src="/images/logo-full.png" alt="Finius Growth" class="h-11 w-auto object-contain transition-all duration-300 origin-center">
+          <span id="logo-sign" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-75 opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center w-10 h-10" aria-hidden="true">
+            <img src="/images/logo-sign.png" alt class="w-10 h-10 object-contain rounded-full">
+          </span>
+        </a>
+
+        <!-- Right: Primary Nav (Part 2) + CTA on Desktop / Menu Toggle on Mobile -->
+        <div class="flex items-center justify-end gap-gutter-md lg:gap-gutter-lg xl:gap-gutter-xl">
+          <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation right">
+            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">What We Do</a>
+            <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Insights</a>
+            <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Contact</a>
+          </nav>
+
+          <a href="/contact/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap">
+            <span data-design-text-token="label-lg">Let&#39;s Connect</span>
+          </a>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-primary transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-gutter-sm rounded-lg border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg shadow-lg">
+        <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
+          <a href="/" class="font-label text-label-lg text-light-primary py-gutter-xs">Home</a>
+          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">About Us</a>
+          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Who We Serve</a>
+          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">What We Do</a>
+          <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Insights</a>
+          <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Contact</a>
+          <a href="/contact/" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg mt-gutter-sm">Let&#39;s Connect</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Section 1: Hero (Warm Alabaster Light-Mode Color Code + Interactive 3D Spatial Stage) -->
+      <section id="hero-section" class="relative bg-light-surface text-light-on-surface border-b border-light-outline-variant overflow-hidden">
+        <!-- Subtle architectural grid backdrop in Warm Alabaster & Gold hairline -->
+        <div class="absolute inset-0 pointer-events-none opacity-40" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(181,148,91,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(181,148,91,0.12) 1px, transparent 1px); background-size: 64px 64px;"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl pt-section-sm pb-section-md md:pt-section-md md:pb-section-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+            <!-- Left: Editorial Typography & CTAs (Original Light-Mode Color Code) -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <span class="w-10 h-px bg-gold inline-block" aria-hidden="true"></span>
+                <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">
+                  FINIUS GROWTH · Where Wealth Thinks Ahead.
+                </span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
+                Your Wealth Deserves a <span class="text-light-secondary italic">Better Strategy.</span>
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                We help founders, individuals, and families build wealth through smarter investing and strategic financial planning. Helping you make your money work harder, think long-term, and grow beyond borders.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a href="#our-approach" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Explore Our Approach</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+
+                <a href="/contact/" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-primary border border-light-outline-variant px-gutter-xl py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-gold hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                  <span data-design-text-token="label-lg">Connect With Us</span>
+                </a>
+              </div>
+
+              <!-- 3-Column Institutional Focus Strip -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-xl mt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">01 · Founders</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Liquidity &amp; enterprise separation</span>
+                </div>
+                <div class="flex flex-col gap-1 sm:border-l sm:border-light-outline-variant sm:pl-gutter-lg">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">02 · Individuals</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Disciplined long-term compounding</span>
+                </div>
+                <div class="flex flex-col gap-1 sm:border-l sm:border-light-outline-variant sm:pl-gutter-lg">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">03 · Families</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Multi-generational &amp; NRI / OCI</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Interactive 3D Golden Sphere, Upright Floating Emblem & Brand Keywords -->
+            <div class="lg:col-span-6 flex items-center justify-center">
+              <div id="hero-3d-stage" class="hero-3d-stage relative w-full max-w-[540px] h-[400px] sm:h-[460px] md:h-[490px] flex items-center justify-center select-none cursor-grab active:cursor-grabbing">
+                <!-- 3D Sphere World (rotates freely on cursor move & click; emblem stays upright) -->
+                <div id="hero-3d-world" class="hero-3d-world relative w-[300px] sm:w-[390px] h-[300px] sm:h-[390px] flex items-center justify-center" style="transform: rotateX(10deg) rotateY(-14deg);">
+
+                  <!-- 5 Intersecting Golden 3D Sphere Rings with Rotating Currency Symbols -->
+                  <div class="hero-orbit-a absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border-2 border-gold/80 pointer-events-none" aria-hidden="true">
+                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">₹</span>
+                  </div>
+
+                  <div class="hero-orbit-b absolute left-1/2 top-1/2 w-[270px] sm:w-[358px] h-[270px] sm:h-[358px] rounded-full border border-gold/75 pointer-events-none" aria-hidden="true">
+                    <span class="absolute -bottom-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">$</span>
+                  </div>
+
+                  <div class="hero-orbit-c absolute left-1/2 top-1/2 w-[250px] sm:w-[336px] h-[250px] sm:h-[336px] rounded-full border border-dashed border-gold/70 pointer-events-none" aria-hidden="true">
+                    <span class="absolute top-1/2 -right-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">€</span>
+                  </div>
+
+                  <div class="hero-orbit-d absolute left-1/2 top-1/2 w-[230px] sm:w-[314px] h-[230px] sm:h-[314px] rounded-full border border-gold/60 pointer-events-none" aria-hidden="true">
+                    <span class="absolute top-1/2 -left-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">£</span>
+                  </div>
+
+                  <div class="hero-orbit-e absolute left-1/2 top-1/2 w-[210px] sm:w-[292px] h-[210px] sm:h-[292px] rounded-full border border-light-secondary/55 pointer-events-none" aria-hidden="true">
+                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">¥</span>
+                  </div>
+
+                  <!-- Outer Equator Golden Halo -->
+                  <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[396px] h-[300px] sm:h-[396px] rounded-full border border-gold/30 pointer-events-none" style="transform: translate(-50%, -50%) translateZ(-20px);" aria-hidden="true"></div>
+                </div>
+
+                <!-- Center: Upright Finius Growth Emblem (moves subtly, never rotates or flips 180deg) -->
+                <div id="hero-3d-emblem-wrap" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none">
+                  <div id="hero-3d-emblem" class="hero-emblem-drift flex items-center justify-center">
+                    <img src="/images/logo-sign.png" alt="Finius Growth emblem" class="w-28 h-28 sm:w-36 sm:h-36 object-contain drop-shadow-[0_18px_30px_rgba(117,90,39,0.22)]">
+                  </div>
+                </div>
+
+                <!-- 6 Floating Brand Keywords Around the Sphere -->
+                <span data-design-text-token="label-sm" class="hero-float-a absolute top-4 left-4 sm:top-6 sm:left-6 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                  Foresight
+                </span>
+                <span data-design-text-token="label-sm" class="hero-float-b absolute top-10 right-2 sm:top-12 sm:right-4 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                  Strategy
+                </span>
+                <span data-design-text-token="label-sm" class="hero-float-c absolute top-1/2 -translate-y-1/2 left-0 sm:-left-2 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                  Clarity
+                </span>
+                <span data-design-text-token="label-sm" class="hero-float-a absolute top-1/2 -translate-y-1/2 right-0 sm:-right-2 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                  Compounding
+                </span>
+                <span data-design-text-token="label-sm" class="hero-float-c absolute bottom-6 left-4 sm:bottom-8 sm:left-8 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                  Stewardship
+                </span>
+                <span data-design-text-token="label-sm" class="hero-float-b absolute bottom-4 right-4 sm:bottom-6 sm:right-8 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                  Cross-Border
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full-Bleed Seam Bridge (Hero -> Who We Work With / About) -->
+      <div class="relative z-10 bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xl md:py-gutter-2xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-xs border-b lg:border-b-0 lg:border-r border-dark-outline-variant pb-gutter-lg lg:pb-0 lg:pr-gutter-xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Built Around Foresight</span>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface text-balance">
+              Strategy, clarity, and a long-term perspective in every decision.
+            </p>
+          </div>
+          <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 bg-gold rotate-45 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Open-architecture investment selection</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 bg-gold rotate-45 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Aligned with your liquidity &amp; horizon</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1.5 h-1.5 bg-gold rotate-45 shrink-0" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Resident, NRI &amp; OCI wealth pathways</span>
+            </div>
+          </div>
+          <div class="lg:col-span-3 flex lg:justify-end">
+            <a href="/about/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-gold-light hover:text-dark-on-surface border border-dark-outline-variant px-gutter-lg py-gutter-sm rounded-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Our Philosophy</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Who We Work With (Warm Stone — Interactive Pyramid + Sliding Showcase) -->
+      <section id="who-we-serve" class="bg-light-surface-container-low pt-section-sm pb-section-sm md:pb-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Who We Serve</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+                Different Journeys. One Thoughtful Approach to Wealth.
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty">
+              Select a tier on the pyramid to explore how we structure wealth for each stage.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left: Compact Interactive 3-Tier Pyramid (Logo Color Code: Gold Apex + Charcoal Bars) -->
+            <div role="tablist" aria-label="Wealth pyramid client segments" class="lg:col-span-4 flex flex-col items-center justify-center">
+              <div class="w-full max-w-[272px] flex flex-col items-center gap-1.5">
+                <!-- Tier 1 (Apex): Families -->
+                <button type="button" role="tab" id="tab-families" aria-selected="true" aria-controls="panel-families" data-serve-tab="families" data-serve-index="0" class="serve-tab w-[64%] bg-gold border-2 border-gold-light rounded-sm px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-all duration-300 shadow-[0_8px_20px_rgba(0,0,0,0.28)]">
+                  <span class="serve-tier-label font-label text-[10px] leading-tight text-light-primary tabular-nums tracking-widest uppercase">01 · Apex</span>
+                  <span class="serve-tier-title font-headline text-headline-sm text-light-primary leading-tight">Families</span>
+                  <span class="serve-tier-sub font-body text-[11px] leading-snug text-light-primary/85">Multi-Generational</span>
+                </button>
+
+                <!-- Tier 2 (Middle): Individuals -->
+                <button type="button" role="tab" id="tab-individuals" aria-selected="false" aria-controls="panel-individuals" data-serve-tab="individuals" data-serve-index="1" class="serve-tab w-[82%] bg-dark-surface border border-dark-outline-variant hover:border-gold/80 rounded-sm px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-all duration-300">
+                  <span class="serve-tier-label font-label text-[10px] leading-tight text-gold-light tabular-nums tracking-widest uppercase">02 · Core</span>
+                  <span class="serve-tier-title font-headline text-headline-sm text-light-on-primary leading-tight">Individuals</span>
+                  <span class="serve-tier-sub font-body text-[11px] leading-snug text-dark-on-surface-variant">Professionals &amp; Executives</span>
+                </button>
+
+                <!-- Tier 3 (Base): Founders -->
+                <button type="button" role="tab" id="tab-founders" aria-selected="false" aria-controls="panel-founders" data-serve-tab="founders" data-serve-index="2" class="serve-tab w-full bg-dark-surface border border-dark-outline-variant hover:border-gold/80 rounded-sm px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-all duration-300">
+                  <span class="serve-tier-label font-label text-[10px] leading-tight text-gold-light tabular-nums tracking-widest uppercase">03 · Foundation</span>
+                  <span class="serve-tier-title font-headline text-headline-sm text-light-on-primary leading-tight">Founders</span>
+                  <span class="serve-tier-sub font-body text-[11px] leading-snug text-dark-on-surface-variant">Entrepreneurs &amp; Builders</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Horizontal Sliding Showcase Viewport -->
+            <div class="lg:col-span-8 bg-light-primary border border-dark-outline-variant rounded overflow-hidden">
+              <div id="serve-slider-track" class="flex transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
+                <!-- Slide 0: Families -->
+                <article id="panel-families" role="tabpanel" aria-labelledby="tab-families" data-serve-panel="families" class="serve-panel w-full shrink-0 grid grid-cols-1 md:grid-cols-12 items-stretch">
+                  <div class="md:col-span-5 bg-dark-surface-container">
+                    <img src="/images/who-families.png" alt="Multi-generational family walking in a sunlit stone courtyard" class="w-full h-56 md:h-full min-h-[260px] object-cover">
+                  </div>
+                  <div class="md:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+                    <div class="flex flex-col gap-gutter-md">
+                      <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">01 / MULTI-GENERATIONAL STEWARDSHIP</span>
+                        <span class="w-5 h-px bg-gold inline-block" aria-hidden="true"></span>
+                      </div>
+                      <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">Families</h3>
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                        Helping families approach wealth creation, preservation, and long-term financial planning with greater clarity and purpose.
+                      </p>
+                      <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Preservation</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Capital protection with inflation growth</span>
+                        </div>
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Milestones</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Education and family reserves</span>
+                        </div>
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Stewardship</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Multi-generational frameworks</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-gutter-sm">
+                      <a href="/contact/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-gold-light hover:text-light-on-primary transition-colors duration-state-change">
+                        <span data-design-text-token="label-lg">Learn More</span>
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                      </a>
+                      <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">01 / 03</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Slide 1: Individuals -->
+                <article id="panel-individuals" role="tabpanel" aria-labelledby="tab-individuals" data-serve-panel="individuals" class="serve-panel w-full shrink-0 grid grid-cols-1 md:grid-cols-12 items-stretch">
+                  <div class="md:col-span-5 bg-dark-surface-container">
+                    <img src="/images/who-individuals.png" alt="Minimalist study desk with dark navy leather journal and brushed gold pen" class="w-full h-56 md:h-full min-h-[260px] object-cover">
+                  </div>
+                  <div class="md:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+                    <div class="flex flex-col gap-gutter-md">
+                      <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">02 / PROFESSIONALS &amp; EXECUTIVES</span>
+                        <span class="w-5 h-px bg-gold inline-block" aria-hidden="true"></span>
+                      </div>
+                      <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">Individuals</h3>
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                        Helping individuals make informed investment decisions, develop financial discipline, and create a structured path towards long-term financial independence.
+                      </p>
+                      <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Allocation</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Goal-mapped asset weighting</span>
+                        </div>
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Discipline</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Systematic investing &amp; rebalancing</span>
+                        </div>
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Clarity</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Tracking without market noise</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-gutter-sm">
+                      <a href="/contact/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-gold-light hover:text-light-on-primary transition-colors duration-state-change">
+                        <span data-design-text-token="label-lg">Learn More</span>
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                      </a>
+                      <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">02 / 03</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Slide 2: Founders -->
+                <article id="panel-founders" role="tabpanel" aria-labelledby="tab-founders" data-serve-panel="founders" class="serve-panel w-full shrink-0 grid grid-cols-1 md:grid-cols-12 items-stretch">
+                  <div class="md:col-span-5 bg-dark-surface-container">
+                    <img src="/images/who-founders.png" alt="Business founder standing beside a sunlit studio window" class="w-full h-56 md:h-full min-h-[260px] object-cover">
+                  </div>
+                  <div class="md:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+                    <div class="flex flex-col gap-gutter-md">
+                      <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">03 / FOUNDERS &amp; ENTREPRENEURS</span>
+                        <span class="w-5 h-px bg-gold inline-block" aria-hidden="true"></span>
+                      </div>
+                      <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">Founders</h3>
+                      <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                        Helping founders bring structure to their personal wealth, navigate financial decisions, and build strategies that extend beyond their businesses.
+                      </p>
+                      <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-dark-outline-variant">
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Liquidity</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Separating reserves from enterprise risk</span>
+                        </div>
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Structuring</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Post-exit &amp; dividend roadmaps</span>
+                        </div>
+                        <div class="flex flex-col gap-gutter-xs">
+                          <span class="font-label text-label-sm text-champagne-gold uppercase">Continuity</span>
+                          <span class="font-body text-body-sm text-dark-on-surface-variant">Compounding outside the company</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-gutter-sm">
+                      <a href="/contact/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-gold-light hover:text-light-on-primary transition-colors duration-state-change">
+                        <span data-design-text-token="label-lg">Learn More</span>
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                      </a>
+                      <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">03 / 03</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: What We Do (Warm Alabaster — 360 ONE Interactive Capability Selector) -->
+      <section id="what-we-do" class="bg-light-surface py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-xl">
+            <div class="max-w-2xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">What We Do</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+                Beyond Investments. Towards Financial Clarity.
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+              Authorised, structured wealth solutions designed for clarity, suitability, and multi-decade compounding.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <!-- Left: Selectable Capability Pillars -->
+            <div role="tablist" aria-label="Wealth capabilities" class="lg:col-span-5 flex flex-col gap-gutter-sm">
+              <button type="button" role="tab" aria-selected="true" data-service-tab="wealth-management" class="service-tab w-full text-left bg-light-primary border border-gold rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-champagne-gold tabular-nums">01</span>
+                  <span class="font-title text-title-md text-light-on-primary">Wealth Management</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-champagne-gold" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-service-tab="mutual-funds" class="service-tab w-full text-left bg-light-primary/85 border border-dark-outline-variant rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-gold-light tabular-nums">02</span>
+                  <span class="font-title text-title-md text-dark-on-surface-variant">Mutual Fund Investments</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-service-tab="financial-planning" class="service-tab w-full text-left bg-light-primary/85 border border-dark-outline-variant rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-gold-light tabular-nums">03</span>
+                  <span class="font-title text-title-md text-dark-on-surface-variant">Strategic Financial Planning</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-service-tab="portfolio-structuring" class="service-tab w-full text-left bg-light-primary/85 border border-dark-outline-variant rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-gold-light tabular-nums">04</span>
+                  <span class="font-title text-title-md text-dark-on-surface-variant">Portfolio Structuring</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-service-tab="wealth-creation" class="service-tab w-full text-left bg-light-primary/85 border border-dark-outline-variant rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-gold-light tabular-nums">05</span>
+                  <span class="font-title text-title-md text-dark-on-surface-variant">Long-Term Wealth Creation</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-service-tab="nri-oci" class="service-tab w-full text-left bg-light-primary/85 border border-dark-outline-variant rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-gold-light tabular-nums">06</span>
+                  <span class="font-title text-title-md text-dark-on-surface-variant">NRI &amp; OCI Investment Solutions</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-service-tab="family-wealth" class="service-tab w-full text-left bg-light-primary/85 border border-dark-outline-variant rounded-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="font-label text-label-sm text-gold-light tabular-nums">07</span>
+                  <span class="font-title text-title-md text-dark-on-surface-variant">Family Wealth Planning</span>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+
+            <!-- Right: Active Capability Detail Card (Primary Charcoal Ink) -->
+            <div class="lg:col-span-7 bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl flex flex-col justify-between gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+                  <div class="w-12 h-12 rounded-sm bg-dark-surface-container flex items-center justify-center text-gold-light">
+                    <span id="service-detail-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance</span>
+                  </div>
+                  <span id="service-detail-index" class="font-label text-label-sm text-gold-light tabular-nums">01 / 07</span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-sm">
+                  <h3 id="service-detail-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">
+                    Wealth Management
+                  </h3>
+                  <p id="service-detail-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+                    Holistic oversight of liquid and long-term capital, balancing growth ambition with capital preservation.
+                  </p>
+                </div>
+
+                <div class="border-t border-dark-outline-variant pt-gutter-lg flex flex-col gap-gutter-sm">
+                  <span class="font-label text-label-sm uppercase text-champagne-gold tracking-wider">Key Focus Areas</span>
+                  <ul id="service-detail-points" class="flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface">
+                    <li class="flex items-start gap-gutter-sm">
+                      <span class="w-1.5 h-1.5 bg-gold rotate-45 mt-2 shrink-0" aria-hidden="true"></span>
+                      <span>Consolidated view of liquidity, reserves, and growth capital</span>
+                    </li>
+                    <li class="flex items-start gap-gutter-sm">
+                      <span class="w-1.5 h-1.5 bg-gold rotate-45 mt-2 shrink-0" aria-hidden="true"></span>
+                      <span>Disciplined risk calibration aligned to your personal horizon</span>
+                    </li>
+                    <li class="flex items-start gap-gutter-sm">
+                      <span class="w-1.5 h-1.5 bg-gold rotate-45 mt-2 shrink-0" aria-hidden="true"></span>
+                      <span>Ongoing reviews that adapt as life and business milestones evolve</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="border-t border-dark-outline-variant pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+                <a href="/contact/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-gold-light hover:text-light-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Discuss Your Goals</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Open-Architecture Advisory</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mid-Page Advisory Conversion Bridge (What We Do -> Contact) -->
+      <section class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-2xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Private Advisory</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">
+              Grow, preserve, and structure your wealth with intent.
+            </h2>
+          </div>
+          <a href="/contact/" class="inline-flex items-center justify-center gap-gutter-sm bg-gold-light text-dark-on-primary px-gutter-xl py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-on-primary-container shrink-0">
+            <span data-design-text-token="label-lg">Start a Conversation With Us</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 4: Our Approach (Warm Stone — Ascending Podium Inspired by Logo) -->
+      <section id="our-approach" class="bg-light-surface-container-low py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-2xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Our Approach</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+                Think Strategically. Invest Thoughtfully. Grow Intentionally.
+              </h2>
+            </div>
+            <!-- Prominent Rotatory Finius Growth circular emblem dial -->
+            <button type="button" id="process-wheel-btn" aria-label="Rotate logo and raise next process bar" class="group relative flex items-center gap-gutter-lg self-start md:self-end shrink-0 bg-light-surface border border-gold/40 hover:border-gold rounded-full pl-gutter-sm pr-gutter-xl py-gutter-sm shadow-sm transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <div class="relative w-20 h-20 md:w-24 md:h-24 flex items-center justify-center shrink-0">
+                <div class="absolute inset-0 rounded-full border-2 border-gold/35 group-hover:border-gold transition-colors duration-300" aria-hidden="true"></div>
+                <span data-wheel-dot="1" class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
+                <span data-wheel-dot="2" class="absolute top-1/2 -right-1 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
+                <span data-wheel-dot="3" class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
+                <span data-wheel-dot="4" class="absolute top-1/2 -left-1 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
+                <img id="process-emblem-rotator" src="/images/logo-sign.png" alt="Finius Growth Process Wheel" class="w-16 h-16 md:w-20 md:h-20 object-contain transition-transform duration-500 ease-out group-hover:scale-105 will-change-transform">
+              </div>
+              <div class="flex flex-col items-start text-left gap-0.5">
+                <span id="process-wheel-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">00 / 04</span>
+                <span class="font-title text-title-md text-light-primary font-bold">Rotate to Raise</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Click logo to rotate</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-end lg:min-h-[360px]">
+            <!-- Step 01: Flat Bar -> Raises to 220px -->
+            <button type="button" data-approach-step="0" data-raised-height="220" aria-pressed="false" class="approach-step text-left bg-light-primary border border-dark-outline-variant border-t-2 border-t-gold/60 rounded-sm px-gutter-xl py-gutter-lg flex flex-col justify-between gap-gutter-md min-h-[92px] transition-[min-height,border-color] duration-500 ease-out hover:border-gold">
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne-gold tabular-nums">STEP 01</span>
+                <span class="flex items-end gap-1" aria-hidden="true">
+                  <span class="w-1 h-2 bg-gold"></span>
+                  <span class="w-1 h-3 bg-dark-outline-variant"></span>
+                  <span class="w-1 h-4 bg-dark-outline-variant"></span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Understand</h3>
+                <p data-design-text-token="body-sm" class="step-detail hidden font-body text-body-sm text-dark-on-surface-variant text-pretty">Understand financial goals, current circumstances, and future aspirations.</p>
+              </div>
+            </button>
+
+            <!-- Step 02: Flat Bar -> Raises to 265px -->
+            <button type="button" data-approach-step="1" data-raised-height="265" aria-pressed="false" class="approach-step text-left bg-light-primary border border-dark-outline-variant border-t-2 border-t-gold/70 rounded-sm px-gutter-xl py-gutter-lg flex flex-col justify-between gap-gutter-md min-h-[92px] transition-[min-height,border-color] duration-500 ease-out hover:border-gold">
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">STEP 02</span>
+                <span class="flex items-end gap-1" aria-hidden="true">
+                  <span class="w-1 h-2 bg-gold"></span>
+                  <span class="w-1 h-3 bg-gold"></span>
+                  <span class="w-1 h-4 bg-dark-outline-variant"></span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Strategise</h3>
+                <p data-design-text-token="body-sm" class="step-detail hidden font-body text-body-sm text-dark-on-surface-variant text-pretty">Develop a structured approach aligned with financial objectives and risk tolerance.</p>
+              </div>
+            </button>
+
+            <!-- Step 03: Flat Bar -> Raises to 310px -->
+            <button type="button" data-approach-step="2" data-raised-height="310" aria-pressed="false" class="approach-step text-left bg-light-primary border border-dark-outline-variant border-t-2 border-t-gold/85 rounded-sm px-gutter-xl py-gutter-lg flex flex-col justify-between gap-gutter-md min-h-[92px] transition-[min-height,border-color] duration-500 ease-out hover:border-gold">
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">STEP 03</span>
+                <span class="flex items-end gap-1" aria-hidden="true">
+                  <span class="w-1 h-2 bg-gold"></span>
+                  <span class="w-1 h-3 bg-gold"></span>
+                  <span class="w-1 h-4 bg-gold"></span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Implement</h3>
+                <p data-design-text-token="body-sm" class="step-detail hidden font-body text-body-sm text-dark-on-surface-variant text-pretty">Help implement suitable investment and financial planning strategies.</p>
+              </div>
+            </button>
+
+            <!-- Step 04: Flat Bar -> Raises to 355px -->
+            <button type="button" data-approach-step="3" data-raised-height="355" aria-pressed="false" class="approach-step text-left bg-light-primary border border-dark-outline-variant border-t-2 border-t-gold rounded-sm px-gutter-xl py-gutter-lg flex flex-col justify-between gap-gutter-md min-h-[92px] transition-[min-height,border-color] duration-500 ease-out hover:border-gold">
+              <div class="flex items-center justify-between w-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne-gold tabular-nums">STEP 04</span>
+                <span class="flex items-end gap-1" aria-hidden="true">
+                  <span class="w-1 h-2 bg-gold"></span>
+                  <span class="w-1 h-3 bg-gold"></span>
+                  <span class="w-1 h-4 bg-champagne-gold"></span>
+                  <span class="w-1.5 h-1.5 bg-gold rotate-45 mb-3.5 ml-0.5"></span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">Review &amp; Evolve</h3>
+                <p data-design-text-token="body-sm" class="step-detail hidden font-body text-body-sm text-dark-on-surface-variant text-pretty">Periodically evaluate and refine the approach as circumstances and goals change.</p>
+              </div>
+            </button>
+          </div>
+
+          <!-- Active Podium Step Deliverable Bar -->
+          <div id="approach-focus-bar" class="bg-light-primary border border-dark-outline-variant rounded-sm px-gutter-xl py-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span id="approach-focus-kicker" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Step 01 Deliverable · Discovery &amp; Mapping</span>
+              <p id="approach-focus-detail" class="font-body text-body-md text-dark-on-surface text-pretty">
+                Comprehensive balance-sheet mapping, liquidity separation, and time-horizon calibration before any allocation is proposed.
+              </p>
+            </div>
+            <span id="approach-focus-cadence" class="font-label text-label-sm text-champagne-gold border border-gold/50 px-gutter-md py-gutter-xs rounded-sm shrink-0 w-fit">Phase 01 · Weeks 1–2</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Our Philosophy (Warm Alabaster — 360 ONE Editorial Split) -->
+      <section class="bg-light-surface text-light-on-surface py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Your Vision · Our Expertise</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              Wealth Is Built With Intent, Not Impulse.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              We believe wealth creation is not simply about investing money. It is about understanding possibilities, making informed decisions, and having the foresight to prepare for what lies ahead.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Our Philosophy</span>
+              <img src="/images/logo-sign.png" alt="Finius Growth emblem" class="w-11 h-11 object-contain rounded-full shrink-0">
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary text-balance">
+              At Finius Growth, we believe every financial decision should have a purpose and every strategy should have a direction.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm border-t border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-champagne-gold uppercase">Impartial</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Open-architecture selection</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-champagne-gold uppercase">Researched</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Disciplined risk calibration</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-champagne-gold uppercase">Enduring</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant">Multi-decade compounding</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Why Finius Growth (Warm Stone) -->
+      <section class="bg-light-surface-container-low py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Why Finius Growth</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              A More Thoughtful Perspective on Wealth.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Built for clients who value intelligence over noise, strategy over speculation, and enduring relationships over transactions.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-champagne-gold">Strategy-led thinking</h3>
+              <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Every allocation begins with a clear thesis, never a product pitch.</p>
+            </div>
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-champagne-gold">Long-term perspective</h3>
+              <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Decisions anchored in multi-year compounding rather than short-term headlines.</p>
+            </div>
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-champagne-gold">Client-centric approach</h3>
+              <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Structured around your personal liquidity, family priorities, and risk comfort.</p>
+            </div>
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-champagne-gold">Transparent communication</h3>
+              <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Plain-spoken reporting on portfolio rationale, costs, and trade-offs.</p>
+            </div>
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-champagne-gold">Informed financial decisions</h3>
+              <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Clarity before action, backed by disciplined research and context.</p>
+            </div>
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-champagne-gold">Evolving financial strategies</h3>
+              <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Portfolios that adapt as your business, family, and geographies evolve.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Beyond Borders (Warm Alabaster) -->
+      <section class="bg-light-surface py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Beyond Borders</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              Wealth Has No Single Geography.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Financial aspirations extend beyond borders. We understand the evolving financial needs of Indian residents, NRIs, and OCIs, and aim to bring a thoughtful approach to suitable investment opportunities.
+            </p>
+            <div>
+              <a href="/contact/" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent text-light-primary border border-light-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary/10">
+                <span data-design-text-token="label-lg">Explore NRI &amp; OCI Solutions</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="group rounded overflow-hidden border border-light-outline-variant bg-dark-surface">
+              <img src="/images/global-skyline.png" alt="Global financial skyline at dusk reflecting in calm water" class="w-full h-72 md:h-80 object-cover transition-transform duration-500 group-hover:scale-[1.03]">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Insights (Warm Stone — 360 ONE Perspective Showcase) -->
+      <section id="insights" class="bg-light-surface-container-low py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Insights &amp; Perspectives</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+                Perspectives That Move Wealth Forward.
+              </h2>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span id="insight-counter" class="font-label text-label-sm text-light-secondary tabular-nums">01 / 04</span>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" id="insight-prev" aria-label="Previous perspective" class="w-9 h-9 rounded-sm bg-light-primary border border-dark-outline-variant text-champagne-gold hover:border-gold flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                </button>
+                <button type="button" id="insight-next" aria-label="Next perspective" class="w-9 h-9 rounded-sm bg-light-primary border border-dark-outline-variant text-champagne-gold hover:border-gold flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+            <!-- Featured Editorial Essay -->
+            <a href="/insights/" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-6 group bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-gold">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span id="insight-category" data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light">Founder Finances · Featured Essay</span>
+                  <span id="insight-readtime" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">6 MIN READ</span>
+                </div>
+                <h3 id="insight-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary group-hover:text-gold-light text-balance">
+                  Separating Personal Balance Sheets From Enterprise Risk
+                </h3>
+                <p id="insight-summary" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                  How founders can systematically build liquid, uncorrelated personal wealth alongside an illiquid operating company—without compromising either.
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-sm font-label text-label-lg text-gold-light pt-gutter-md border-t border-dark-outline-variant">
+                <span data-design-text-token="label-lg">Read Perspective</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </div>
+            </a>
+
+            <!-- Editorial Index Column -->
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <button type="button" data-insight-index="1" class="insight-pick relative overflow-hidden text-left group bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+                <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+                <div class="relative z-10 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light">Investment Perspectives</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary group-hover:text-gold-light transition-colors">Asset Allocation Over Market Timing</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Why structural portfolio weights explain the majority of long-term outcomes.</p>
+                </div>
+              </button>
+
+              <button type="button" data-insight-index="3" class="insight-pick relative overflow-hidden text-left group bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+                <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+                <div class="relative z-10 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light">Wealth Management</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary group-hover:text-gold-light transition-colors">The Quiet Discipline of Rebalancing</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Maintaining intended risk boundaries when equity markets run ahead.</p>
+                </div>
+              </button>
+
+              <button type="button" data-insight-index="2" class="insight-pick relative overflow-hidden text-left group bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+                <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+                <div class="relative z-10 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light">Financial Planning</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary group-hover:text-gold-light transition-colors">Cross-Border Clarity for NRIs &amp; OCIs</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Navigating NRE, NRO, and compliant Indian mutual fund pathways thoughtfully.</p>
+                </div>
+              </button>
+
+              <button type="button" data-insight-index="0" class="insight-pick relative overflow-hidden text-left group bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md transition-colors duration-state-change hover:border-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+                <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+                <div class="relative z-10 flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light">Founder Finances</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary group-hover:text-gold-light transition-colors">Personal Balance Sheets &amp; Risk</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Building liquid personal reserves alongside an illiquid operating business.</p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 9: Final CTA (Warm Alabaster) -->
+      <section class="bg-light-surface py-section-md">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl text-center flex flex-col items-center gap-gutter-lg">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Begin With Clarity</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+            Think Ahead. Build Beyond.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty">
+            Every financial journey deserves a thoughtful beginning. Let&#39;s start a conversation about your financial goals and the possibilities ahead.
+          </p>
+          <div class="pt-gutter-sm">
+            <a href="/contact/" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Start a Conversation</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer Shell -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm flex flex-col gap-gutter-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <img src="/images/logo-footer.png" alt="Finius Growth" class="h-12 w-auto object-contain w-fit">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface tracking-wider uppercase">FINIUS GROWTH</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-gold-light">Where Wealth Thinks Ahead.</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Wealth Management | Strategic Financial Planning</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant max-w-sm text-pretty">
+              Bringing strategy, clarity, and a long-term perspective to founders, individuals, families, and global Indians.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light mb-gutter-xs">Navigation</span>
+            <a href="/" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Home</a>
+            <a href="/about/" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">About Us</a>
+            <a href="/who-we-serve/" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Who We Serve</a>
+            <a href="/what-we-do/" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">What We Do</a>
+            <a href="/insights/" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Insights</a>
+            <a href="/contact/" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Contact</a>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light mb-gutter-xs">Connect</span>
+            <a href="mailto:advisory@finiusgrowth.com" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">advisory@finiusgrowth.com</a>
+            <a href="tel:+912248907120" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors tabular-nums">+91 22 4890 7120</a>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="https://wa.me/912248907120" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-gold-light hover:text-dark-on-surface transition-colors">WhatsApp</a>
+              <span class="text-dark-outline" aria-hidden="true">·</span>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">LinkedIn</a>
+              <span class="text-dark-outline" aria-hidden="true">·</span>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">X</a>
+              <span class="text-dark-outline" aria-hidden="true">·</span>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors">Instagram</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-dark-outline-variant pt-gutter-lg flex flex-col gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+            <strong class="text-dark-on-surface">Regulatory &amp; Risk Disclosure:</strong> Mutual Fund investments are subject to market risks. Read all scheme related documents carefully before investing. Past performance is not indicative of future returns. Finius Growth provides strategic financial planning and authorised mutual fund distribution services; content on this website is for informational purposes only and does not constitute tax or legal advice.
+          </p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+            © 2026 Finius Growth. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script type="module" src="/src/scripts/site.js"></script>
+
+
+</body></html>
