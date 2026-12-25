@@ -48,7 +48,9 @@ function trackPageDiagnostics(page) {
     }
   });
   page.on('requestfailed', (req) => {
-    failedRequests.push(`${req.failure()?.errorText || 'failed'} ${req.url()}`);
+    const errText = req.failure()?.errorText || 'failed';
+    if (errText === 'net::ERR_ABORTED' && req.url().endsWith('.mp4')) return;
+    failedRequests.push(`${errText} ${req.url()}`);
   });
   page.on('console', (msg) => {
     if (msg.type() === 'error') {
@@ -498,6 +500,32 @@ test.describe('Interactive UI States Across All Pages', () => {
     await page.goto('/what-we-do/', { waitUntil: 'load' });
     await assertWhatWeDoTabs(page);
     await assertOurApproachPodium(page);
+
+    assertNoErrors();
+  });
+
+  test('About Us page 3D founder cuboid flips to video and returns cleanly', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    const assertNoErrors = trackPageDiagnostics(page);
+
+    await page.goto('/about/', { waitUntil: 'load' });
+    const cuboid = page.locator('#founder-cuboid');
+    const trigger = page.locator('#founder-cuboid-trigger');
+    const videoPanel = page.locator('#founder-video-panel');
+    const closeBtn = page.locator('#founder-video-close');
+
+    await expect(cuboid).toBeVisible();
+    await expect(trigger).toHaveAttribute('aria-expanded', 'false');
+    await trigger.click();
+    await expect(cuboid).toHaveClass(/is-flipped/);
+    await expect(trigger).toHaveAttribute('aria-expanded', 'true');
+    await expect(videoPanel).toHaveAttribute('aria-hidden', 'false');
+
+    await page.waitForTimeout(900);
+    await closeBtn.click({ force: true });
+    await expect(cuboid).not.toHaveClass(/is-flipped/);
+    await expect(trigger).toHaveAttribute('aria-expanded', 'false');
+    await expect(videoPanel).toHaveAttribute('aria-hidden', 'true');
 
     assertNoErrors();
   });

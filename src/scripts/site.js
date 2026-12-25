@@ -891,4 +891,89 @@
       .querySelectorAll('.fg-word-reveal, .fg-draw-rule, .fg-scroll-rise, .fg-cut-in')
       .forEach((el) => revealObserver.observe(el));
   }
+
+  // 12. Founder 3D Cuboid Flip & Full-Bleed Video Controls (About Us)
+  const cuboid = document.getElementById('founder-cuboid');
+  const trigger = document.getElementById('founder-cuboid-trigger');
+  const ctaPlay = document.getElementById('founder-cta-play');
+  const closeBtn = document.getElementById('founder-video-close');
+  const videoPanel = document.getElementById('founder-video-panel');
+  const videoStage = document.getElementById('founder-video-stage');
+  const videoEl = document.getElementById('founder-video-element');
+  const videoControls = document.getElementById('founder-video-controls');
+  const playToggle = document.getElementById('founder-play-toggle');
+  const playIcon = document.getElementById('founder-play-icon');
+
+  if (cuboid && trigger && closeBtn) {
+    let isPlaying = false;
+    let controlsTimer = null;
+
+    const setPlayingState = (playing) => {
+      isPlaying = playing;
+      if (videoStage) videoStage.classList.toggle('founder-video-active', playing);
+      if (playIcon) playIcon.textContent = playing ? 'pause' : 'play_arrow';
+      if (videoEl) {
+        if (playing) {
+          const playPromise = videoEl.play();
+          if (playPromise && typeof playPromise.catch === 'function') {
+            playPromise.catch(() => {});
+          }
+        } else {
+          videoEl.pause();
+        }
+      }
+    };
+
+    const revealControlsTemporarily = () => {
+      if (!videoControls) return;
+      videoControls.classList.remove('opacity-0');
+      videoControls.classList.add('opacity-100');
+      if (controlsTimer) clearTimeout(controlsTimer);
+      controlsTimer = setTimeout(() => {
+        videoControls.classList.remove('opacity-100');
+        videoControls.classList.add('opacity-0');
+      }, 2500);
+    };
+
+    const openVideoCuboid = () => {
+      cuboid.classList.add('is-flipped');
+      if (videoPanel) videoPanel.setAttribute('aria-hidden', 'false');
+      trigger.setAttribute('aria-expanded', 'true');
+      setPlayingState(true);
+    };
+
+    const closeVideoCuboid = (e) => {
+      if (e) e.stopPropagation();
+      setPlayingState(false);
+      cuboid.classList.remove('is-flipped');
+      if (videoPanel) videoPanel.setAttribute('aria-hidden', 'true');
+      trigger.setAttribute('aria-expanded', 'false');
+    };
+
+    trigger.addEventListener('click', openVideoCuboid);
+    if (ctaPlay) {
+      ctaPlay.addEventListener('click', () => {
+        openVideoCuboid();
+        cuboid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+    closeBtn.addEventListener('click', closeVideoCuboid);
+
+    if (playToggle) {
+      playToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setPlayingState(!isPlaying);
+      });
+    }
+
+    if (videoStage) {
+      videoStage.addEventListener('click', () => {
+        setPlayingState(!isPlaying);
+      });
+      videoStage.addEventListener('dblclick', (e) => {
+        e.preventDefault();
+        revealControlsTemporarily();
+      });
+    }
+  }
 })();

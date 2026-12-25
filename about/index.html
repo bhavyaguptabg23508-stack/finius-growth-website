@@ -128,6 +128,96 @@
         </div>
       </section>
 
+      <!-- Founder & Company Ideology (3D Cuboid Portrait -> Video Turn) -->
+      <section id="founder-ideology" class="bg-light-surface bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+          <!-- Right (Desktop): 3D Cuboid Portrait & Flip Video Stage -->
+          <div class="lg:col-span-6 lg:order-2 flex flex-col items-center justify-center py-gutter-md">
+            <div class="founder-cuboid-stage w-full max-w-[380px] h-[480px]">
+              <div id="founder-cuboid" class="founder-cuboid w-full h-full">
+                <!-- 3D Cuboid Side Walls (Antique Brass & Charcoal Ink Depth) -->
+                <div class="founder-cuboid-right bg-dark-surface border border-gold/60 flex items-center justify-center" aria-hidden="true">
+                  <span class="font-label text-label-sm text-gold-light/70 tracking-widest uppercase [writing-mode:vertical-rl]">FINIUS GROWTH</span>
+                </div>
+                <div class="founder-cuboid-left bg-dark-surface border border-gold/60" aria-hidden="true"></div>
+                <div class="founder-cuboid-top bg-gold/80 border border-champagne-gold" aria-hidden="true"></div>
+                <div class="founder-cuboid-bottom bg-dark-surface border border-gold/50" aria-hidden="true"></div>
+
+                <!-- Front Face: Founder Portrait (Click to Turn & Play) -->
+                <button type="button" id="founder-cuboid-trigger" aria-expanded="false" aria-controls="founder-video-panel" aria-label="Play founder video about him, Finius Growth, and company ideology" class="founder-cuboid-face founder-cuboid-front group w-full h-full bg-dark-surface border border-gold/60 rounded-sm overflow-hidden text-left shadow-[0_28px_56px_rgba(30,32,27,0.22)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+                  <img src="/images/founder-portrait.jpg" alt="Portrait of the Founder of Finius Growth" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
+                  <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/35 to-transparent" aria-hidden="true"></div>
+
+                  <!-- Top-left Cuboid Badge -->
+                  <div class="absolute top-4 left-4 bg-dark-surface/85 border border-gold/50 rounded-sm px-3 py-1.5 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 bg-gold rounded-full" aria-hidden="true"></span>
+                    <span class="font-label text-label-sm text-gold-light tracking-widest uppercase">Founder’s Film</span>
+                  </div>
+
+                  <!-- Center-bottom Play Cue & Caption -->
+                  <div class="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-4">
+                    <div class="flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-champagne-gold uppercase tracking-widest">Founder &amp; Principal Advisor</span>
+                      <span class="font-headline text-headline-md text-light-on-primary leading-tight">Our Story &amp; Ideology</span>
+                      <span class="font-body text-body-sm text-dark-on-surface-variant">Click to turn &amp; watch (01:45)</span>
+                    </div>
+                    <span class="w-12 h-12 rounded-full bg-gold text-light-primary flex items-center justify-center shrink-0 shadow-lg transition-transform duration-300 group-hover:scale-110" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">play_arrow</span>
+                    </span>
+                  </div>
+                </button>
+
+                <!-- Back Face: Clean Full-Bleed Founder Video (No Writing; Controls on Hover / Double-Click) -->
+                <div id="founder-video-panel" aria-hidden="true" class="founder-cuboid-face founder-cuboid-back group/video w-full h-full bg-dark-surface border border-gold rounded-sm overflow-hidden shadow-[0_28px_56px_rgba(30,32,27,0.3)]">
+                  <div id="founder-video-stage" class="relative w-full h-full bg-dark-surface cursor-pointer">
+                    <video id="founder-video-element" class="founder-video-motion w-full h-full object-cover" poster="/images/founder-portrait.jpg" playsinline preload="none">
+                      <source src="/videos/founder-video.mp4" type="video/mp4">
+                    </video>
+
+                    <!-- Minimal Icon-Only Controls (Appear on Hover or Double-Click) -->
+                    <div id="founder-video-controls" class="pointer-events-none opacity-0 group-hover/video:opacity-100 transition-opacity duration-300 absolute inset-0 flex items-center justify-center">
+                      <button type="button" id="founder-play-toggle" aria-label="Pause or play founder video" class="pointer-events-auto w-14 h-14 rounded-full bg-dark-surface/80 border border-gold/70 text-gold-light flex items-center justify-center hover:bg-gold hover:text-light-primary transition-colors shadow-lg">
+                        <span id="founder-play-icon" class="material-symbols-outlined text-headline-sm" aria-hidden="true">pause</span>
+                      </button>
+
+                      <button type="button" id="founder-video-close" aria-label="Return to founder portrait" class="pointer-events-auto absolute top-4 right-4 w-10 h-10 rounded-full bg-dark-surface/80 border border-gold/60 text-gold-light flex items-center justify-center hover:bg-gold hover:text-light-primary transition-colors shadow-md">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">360</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Left (Desktop): Founder & Company Ideology Editorial -->
+          <div class="lg:col-span-6 lg:order-1 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Founder &amp; Ideology</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              Built on Conviction, Patience, and Objectivity.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Finius Growth was established with a singular conviction: wealth management should feel like quiet, architectural stewardship—never a sales pitch. Our founder built the firm to give founders, executives, and multi-generational families an impartial partner who thinks in decades.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Our ideology rests on three commitments: open-architecture objectivity without hidden agendas, disciplined risk calibration before chasing returns, and transparent clarity so every client understands the purpose of every rupee they deploy.
+            </p>
+            <blockquote class="border-l-2 border-gold pl-5 py-1 my-1">
+              <p class="font-headline text-title-lg text-light-primary italic text-pretty">
+                “Every financial decision should have a purpose, and every strategy should have a multi-decade direction.”
+              </p>
+            </blockquote>
+            <div class="pt-gutter-xs flex flex-wrap items-center gap-4">
+              <button type="button" id="founder-cta-play" class="inline-flex items-center gap-2.5 bg-light-primary text-light-on-primary px-6 py-3 rounded-sm font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md text-gold-light" aria-hidden="true">play_circle</span>
+                <span data-design-text-token="label-lg">Watch Founder’s Message</span>
+              </button>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Click the 3D portrait to turn &amp; play</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Philosophy Towards Wealth Creation (Stepped Podium Inspired by Logo) -->
       <section class="bg-dark-surface text-dark-on-surface py-section-sm md:py-section-md border-b border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
