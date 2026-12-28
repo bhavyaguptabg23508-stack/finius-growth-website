@@ -395,23 +395,23 @@ html.dark {
 }
 
 html.dark body {
-  background-color: #1E201B;
+  background-color: #0A0A0A;
   color: #F2F1EC;
 }
 
 html.dark #site-header.is-scrolled #header-inner {
-  background-color: rgba(30, 32, 27, 0.94);
+  background-color: rgba(10, 10, 10, 0.92);
   border-color: rgba(181, 148, 91, 0.55);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
 }
 
 html.dark .midnight-grid-surface,
 html.dark main > section:not(.midnight-navy-bridge),
 html.dark footer {
-  background-color: #1E201B;
+  background-color: #0A0A0A;
   background-image:
-    linear-gradient(to right, rgba(230, 193, 132, 0.032) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(230, 193, 132, 0.032) 1px, transparent 1px);
+    linear-gradient(to right, rgba(230, 193, 132, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(230, 193, 132, 0.075) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
@@ -423,16 +423,16 @@ html.dark .midnight-navy-bridge {
 
 html.dark #hero-section .hero-grid-overlay {
   background-image:
-    linear-gradient(to right, rgba(230, 193, 132, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(230, 193, 132, 0.08) 1px, transparent 1px) !important;
+    linear-gradient(to right, rgba(230, 193, 132, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(230, 193, 132, 0.11) 1px, transparent 1px) !important;
 }
 
 html.dark input:not([type="checkbox"]):not([type="radio"]),
 html.dark textarea,
 html.dark select {
-  background-color: #2F312C;
+  background-color: #141414;
   color: #F2F1EC;
-  border-color: #464742;
+  border-color: #2A2A28;
 }
 
 html.dark input::placeholder,
