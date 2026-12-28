@@ -44,18 +44,18 @@
 
 
 
-          <a href="/contact/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap">
+          <a href="/contact/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap dark:bg-dark-primary dark:text-dark-on-primary dark:hover:bg-dark-on-primary-container dark:focus-visible:outline-dark-primary">
             <span data-design-text-token="label-lg">Let&#39;s Connect</span>
           </a>
 
-          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary transition-colors duration-state-change hover:bg-light-surface-container-low dark:border-dark-outline-variant dark:bg-dark-surface-container dark:text-gold-light dark:hover:bg-dark-surface">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
           </button>
         </div>
       </div>
 
       <!-- Mobile Drawer -->
-      <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-gutter-sm rounded-lg border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg shadow-lg">
+      <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-gutter-sm rounded-2xl border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg shadow-lg dark:border-dark-outline-variant dark:bg-dark-surface-container">
         <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
           <a href="/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Home</a>
           <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">About Us</a>
@@ -63,7 +63,7 @@
           <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">What We Do</a>
           <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Insights</a>
           <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Contact</a>
-          <a href="/contact/" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-full font-label text-label-lg mt-gutter-sm">Let&#39;s Connect</a>
+          <a href="/contact/" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-full font-label text-label-lg mt-gutter-sm dark:bg-dark-primary dark:text-dark-on-primary">Let&#39;s Connect</a>
         </nav>
       </div>
     </header>
@@ -106,19 +106,19 @@
             <!-- Compact Logo-Colored 3-Tier Pyramid -->
             <div role="tablist" aria-label="Wealth pyramid client segments" class="lg:col-span-4 flex flex-col items-center justify-center">
               <div class="w-full max-w-[272px] flex flex-col items-center gap-1.5">
-                <button type="button" role="tab" id="tab-families" aria-selected="true" aria-controls="panel-families" data-serve-tab="families" data-serve-index="0" class="serve-tab w-[64%] bg-gold border-2 border-gold-light rounded-full px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-colors duration-300 shadow-[0_8px_20px_rgba(0,0,0,0.28)]">
+                <button type="button" role="tab" id="tab-families" aria-selected="true" aria-controls="panel-families" data-serve-tab="families" data-serve-index="0" class="serve-tab w-[64%] bg-gold border-2 border-gold-light rounded-sm px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-colors duration-300 shadow-[0_8px_20px_rgba(0,0,0,0.28)]">
                   <span class="serve-tier-label font-label text-label-sm text-light-primary tabular-nums tracking-widest uppercase">01 · Apex</span>
                   <span class="serve-tier-title font-headline text-headline-sm text-light-primary leading-tight">Families</span>
                   <span class="serve-tier-sub font-body text-body-sm text-light-primary/85">Multi-Generational</span>
                 </button>
 
-                <button type="button" role="tab" id="tab-individuals" aria-selected="false" aria-controls="panel-individuals" data-serve-tab="individuals" data-serve-index="1" class="serve-tab w-[82%] bg-dark-surface border border-dark-outline-variant hover:border-gold/80 rounded-full px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-colors duration-300 dark:bg-dark-surface-container">
+                <button type="button" role="tab" id="tab-individuals" aria-selected="false" aria-controls="panel-individuals" data-serve-tab="individuals" data-serve-index="1" class="serve-tab w-[82%] bg-dark-surface border border-dark-outline-variant hover:border-gold/80 rounded-sm px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-colors duration-300 dark:bg-dark-surface-container">
                   <span class="serve-tier-label font-label text-label-sm text-gold-light tabular-nums tracking-widest uppercase">02 · Core</span>
                   <span class="serve-tier-title font-headline text-headline-sm text-light-on-primary leading-tight">Individuals</span>
                   <span class="serve-tier-sub font-body text-body-sm text-dark-on-surface-variant">Professionals &amp; Executives</span>
                 </button>
 
-                <button type="button" role="tab" id="tab-founders" aria-selected="false" aria-controls="panel-founders" data-serve-tab="founders" data-serve-index="2" class="serve-tab w-full bg-dark-surface border border-dark-outline-variant hover:border-gold/80 rounded-full px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-colors duration-300 dark:bg-dark-surface-container">
+                <button type="button" role="tab" id="tab-founders" aria-selected="false" aria-controls="panel-founders" data-serve-tab="founders" data-serve-index="2" class="serve-tab w-full bg-dark-surface border border-dark-outline-variant hover:border-gold/80 rounded-sm px-gutter-md py-2.5 text-center flex flex-col items-center gap-0.5 transition-colors duration-300 dark:bg-dark-surface-container">
                   <span class="serve-tier-label font-label text-label-sm text-gold-light tabular-nums tracking-widest uppercase">03 · Foundation</span>
                   <span class="serve-tier-title font-headline text-headline-sm text-light-on-primary leading-tight">Founders</span>
                   <span class="serve-tier-sub font-body text-body-sm text-dark-on-surface-variant">Entrepreneurs &amp; Builders</span>
@@ -127,7 +127,7 @@
             </div>
 
             <!-- Horizontal Sliding Showcase -->
-            <div class="lg:col-span-8 bg-light-primary border border-dark-outline-variant rounded-3xl overflow-hidden dark:bg-dark-surface-container">
+            <div class="lg:col-span-8 bg-light-primary border border-dark-outline-variant rounded overflow-hidden dark:bg-dark-surface-container">
               <div id="serve-slider-track" class="flex transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]">
                 <!-- Slide 0: Families -->
                 <article id="panel-families" role="tabpanel" aria-labelledby="tab-families" class="serve-panel w-full shrink-0 grid grid-cols-1 md:grid-cols-12 items-stretch">
@@ -266,12 +266,12 @@
               For Non-Resident Indians and OCIs building ties back to India, we coordinate compliant NRE/NRO investment pathways, repatriation clarity, and long-term portfolio oversight.
             </p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
-              <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-3xl p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
+              <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
                 <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
                 <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-gold-light">NRE &amp; NRO Pathways</h3>
                 <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Structured mutual fund and liquid allocations aligned with residency status.</p>
               </div>
-              <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-3xl p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
+              <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-xs transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
                 <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
                 <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-gold-light">Remote Stewardship</h3>
                 <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Seamless digital onboarding and periodic reviews across time zones.</p>
@@ -279,7 +279,7 @@
             </div>
           </div>
           <div class="lg:col-span-6">
-            <div class="group rounded-2xl overflow-hidden border border-light-outline-variant bg-dark-surface dark:border-dark-outline-variant">
+            <div class="group rounded overflow-hidden border border-light-outline-variant bg-dark-surface dark:border-dark-outline-variant">
               <img src="/images/global-skyline.png" alt="Global financial skyline at dusk reflecting in calm water" class="w-full h-72 md:h-96 object-cover transition-transform duration-500 group-hover:scale-[1.03]">
             </div>
           </div>
@@ -295,7 +295,7 @@
               Find the right framework for your stage of wealth.
             </h2>
           </div>
-          <a href="/contact/" class="inline-flex items-center justify-center gap-gutter-sm bg-gold-light text-dark-on-primary px-gutter-xl py-gutter-md rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-on-primary-container shrink-0">
+          <a href="/contact/" class="inline-flex items-center justify-center gap-gutter-sm bg-gold-light text-dark-on-primary px-gutter-xl py-gutter-md rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-on-primary-container shrink-0">
             <span data-design-text-token="label-lg">Start a Conversation</span>
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
           </a>

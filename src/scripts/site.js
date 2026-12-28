@@ -981,6 +981,9 @@
   const themeToggle = document.getElementById('theme-toggle');
   const themeToggleIcon = document.getElementById('theme-toggle-icon');
   const logoFull = document.getElementById('logo-full');
+  const logoSignImg = document.querySelector('#logo-sign img');
+  const heroEmblemImg = document.getElementById('hero-emblem-img');
+  const processRotatorImg = document.getElementById('process-emblem-rotator');
 
   const syncThemeAssets = (isDark) => {
     if (themeToggle) {
@@ -996,6 +999,10 @@
     if (logoFull) {
       logoFull.src = isDark ? '/images/logo-footer.png' : '/images/logo-full.png';
     }
+    const emblemSrc = isDark ? '/images/emblem-watermark.png' : '/images/logo-sign.png';
+    if (logoSignImg) logoSignImg.src = emblemSrc;
+    if (heroEmblemImg) heroEmblemImg.src = emblemSrc;
+    if (processRotatorImg) processRotatorImg.src = emblemSrc;
   };
 
   syncThemeAssets(document.documentElement.classList.contains('dark'));

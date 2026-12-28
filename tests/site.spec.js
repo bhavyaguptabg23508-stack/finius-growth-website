@@ -539,16 +539,19 @@ test.describe('Interactive UI States Across All Pages', () => {
     const toggle = page.locator('#theme-toggle');
     const icon = page.locator('#theme-toggle-icon');
     const logoFull = page.locator('#logo-full');
+    const heroEmblem = page.locator('#hero-emblem-img');
 
     await expect(html).not.toHaveClass(/\bdark\b/);
     await expect(icon).toHaveText('dark_mode');
     await expect(logoFull).toHaveAttribute('src', '/images/logo-full.png');
+    await expect(heroEmblem).toHaveAttribute('src', '/images/logo-sign.png');
 
     await toggle.click();
     await expect(html).toHaveClass(/\bdark\b/);
     await expect(toggle).toHaveAttribute('aria-pressed', 'true');
     await expect(icon).toHaveText('light_mode');
     await expect(logoFull).toHaveAttribute('src', '/images/logo-footer.png');
+    await expect(heroEmblem).toHaveAttribute('src', '/images/emblem-watermark.png');
 
     await page.reload({ waitUntil: 'networkidle' });
     await expect(html).toHaveClass(/\bdark\b/);
