@@ -530,6 +530,38 @@ test.describe('Interactive UI States Across All Pages', () => {
     assertNoErrors();
   });
 
+  test('Midnight Wealth Dark Mode toggle switches theme, persists across reload, and restores light mode', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    const assertNoErrors = trackPageDiagnostics(page);
+
+    await page.goto('/', { waitUntil: 'networkidle' });
+    const html = page.locator('html');
+    const toggle = page.locator('#theme-toggle');
+    const icon = page.locator('#theme-toggle-icon');
+    const logoFull = page.locator('#logo-full');
+
+    await expect(html).not.toHaveClass(/\bdark\b/);
+    await expect(icon).toHaveText('dark_mode');
+    await expect(logoFull).toHaveAttribute('src', '/images/logo-full.png');
+
+    await toggle.click();
+    await expect(html).toHaveClass(/\bdark\b/);
+    await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+    await expect(icon).toHaveText('light_mode');
+    await expect(logoFull).toHaveAttribute('src', '/images/logo-footer.png');
+
+    await page.reload({ waitUntil: 'networkidle' });
+    await expect(html).toHaveClass(/\bdark\b/);
+    await expect(icon).toHaveText('light_mode');
+
+    await toggle.click();
+    await expect(html).not.toHaveClass(/\bdark\b/);
+    await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+    await expect(icon).toHaveText('dark_mode');
+
+    assertNoErrors();
+  });
+
   for (const viewport of VIEWPORTS) {
     test(`Insights topic filters and bounded essay modal work on ${viewport.name}`, async ({ page }) => {
       await page.setViewportSize({ width: viewport.width, height: viewport.height });

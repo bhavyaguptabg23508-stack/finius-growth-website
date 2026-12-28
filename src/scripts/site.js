@@ -976,4 +976,39 @@
       });
     }
   }
+
+  // 13. Midnight Wealth Dark Mode Toggle & Asset Sync
+  const themeToggle = document.getElementById('theme-toggle');
+  const themeToggleIcon = document.getElementById('theme-toggle-icon');
+  const logoFull = document.getElementById('logo-full');
+
+  const syncThemeAssets = (isDark) => {
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      themeToggle.setAttribute(
+        'aria-label',
+        isDark ? 'Switch to light mode' : 'Switch to dark mode'
+      );
+    }
+    if (themeToggleIcon) {
+      themeToggleIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+    if (logoFull) {
+      logoFull.src = isDark ? '/images/logo-footer.png' : '/images/logo-full.png';
+    }
+  };
+
+  syncThemeAssets(document.documentElement.classList.contains('dark'));
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try {
+        localStorage.setItem('finius-theme', isDark ? 'dark' : 'light');
+      } catch (_err) {
+        // Ignore storage errors in restricted environments
+      }
+      syncThemeAssets(isDark);
+    });
+  }
 })();

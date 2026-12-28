@@ -4,27 +4,30 @@
   <title>Finius Growth — Where Wealth Thinks Ahead</title>
   <meta name="description" content="Finius Growth is a forward-thinking wealth management brand helping founders, individuals, families, and NRIs build long-term wealth with strategy and clarity.">
   <link rel="icon" type="image/png" href="/images/logo-sign.png">
+  <script>
+    (function(){try{if(localStorage.getItem('finius-theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="/src/styles/main.css">
 </head>
-<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary dark:bg-dark-surface dark:text-dark-on-surface dark:selection:bg-dark-primary dark:selection:text-dark-on-primary">
   <div id="scroll-progress" aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 bg-gold z-50 origin-left scale-x-0 pointer-events-none transition-transform duration-75"></div>
   <div class="min-h-screen flex flex-col">
 
     <!-- Shared Navigation Shell (Centered-Logo Floating Scroll-Squeeze Header) -->
     <header id="site-header" class="sticky top-0 z-40 px-gutter-md md:px-gutter-xl pt-gutter-md pb-gutter-xs pointer-events-none transition-all duration-300">
-      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300">
+      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300 dark:bg-dark-surface/92 dark:border-dark-outline-variant dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
         <!-- Left: Primary Nav (Part 1) on Desktop / Balance Spacer on Mobile -->
         <div class="flex items-center justify-start">
           <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation left">
-            <a href="/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap">Home</a>
-            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">About Us</a>
-            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Who We Serve</a>
+            <a href="/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap dark:text-gold-light">Home</a>
+            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">About Us</a>
+            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Who We Serve</a>
           </nav>
           <span class="lg:hidden w-10 h-10 shrink-0" aria-hidden="true"></span>
         </div>
 
         <!-- Center: Symmetrical Scroll-Squeeze Brand Logo -> Emblem -->
-        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" aria-label="Finius Growth Home">
+        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary" aria-label="Finius Growth Home">
           <img id="logo-full" src="/images/logo-full.png" alt="Finius Growth" class="h-11 w-auto object-contain transition-all duration-300 origin-center">
           <span id="logo-sign" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-75 opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center w-10 h-10" aria-hidden="true">
             <img src="/images/logo-sign.png" alt class="w-10 h-10 object-contain rounded-full">
@@ -34,10 +37,15 @@
         <!-- Right: Primary Nav (Part 2) + CTA on Desktop / Menu Toggle on Mobile -->
         <div class="flex items-center justify-end gap-gutter-md lg:gap-gutter-lg xl:gap-gutter-xl">
           <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation right">
-            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">What We Do</a>
-            <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Insights</a>
-            <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Contact</a>
+            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">What We Do</a>
+            <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Insights</a>
+            <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Contact</a>
           </nav>
+          <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle Midnight Wealth Dark Mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-primary dark:text-gold-light transition-colors duration-state-change hover:border-gold shrink-0">
+            <span id="theme-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+          </button>
+
+
 
           <a href="/contact/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap">
             <span data-design-text-token="label-lg">Let&#39;s Connect</span>
@@ -52,12 +60,12 @@
       <!-- Mobile Drawer -->
       <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-gutter-sm rounded-lg border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg shadow-lg">
         <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
-          <a href="/" class="font-label text-label-lg text-light-primary py-gutter-xs">Home</a>
-          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">About Us</a>
-          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Who We Serve</a>
-          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">What We Do</a>
-          <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Insights</a>
-          <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Contact</a>
+          <a href="/" class="font-label text-label-lg text-light-primary py-gutter-xs dark:text-gold-light">Home</a>
+          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">About Us</a>
+          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Who We Serve</a>
+          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">What We Do</a>
+          <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Insights</a>
+          <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Contact</a>
           <a href="/contact/" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg mt-gutter-sm">Let&#39;s Connect</a>
         </nav>
       </div>
@@ -66,9 +74,9 @@
     <main class="flex-1">
 
       <!-- Section 1: Hero (Warm Alabaster Light-Mode Color Code + Interactive 3D Spatial Stage) -->
-      <section id="hero-section" class="relative bg-light-surface text-light-on-surface border-b border-light-outline-variant overflow-hidden">
+      <section id="hero-section" class="relative bg-light-surface text-light-on-surface border-b border-light-outline-variant overflow-hidden dark:bg-dark-surface dark:text-dark-on-surface dark:border-dark-outline-variant">
         <!-- Subtle architectural grid backdrop in Warm Alabaster & Gold hairline -->
-        <div class="absolute inset-0 pointer-events-none opacity-40" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(181,148,91,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(181,148,91,0.12) 1px, transparent 1px); background-size: 64px 64px;"></div>
+        <div class="absolute inset-0 pointer-events-none opacity-40 hero-grid-overlay" aria-hidden="true" style="background-image: linear-gradient(to right, rgba(181,148,91,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(181,148,91,0.12) 1px, transparent 1px); background-size: 64px 64px;"></div>
 
         <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl pt-section-sm pb-section-md md:pt-section-md md:pb-section-lg">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
@@ -76,16 +84,16 @@
             <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
               <div class="flex items-center gap-gutter-md">
                 <span class="w-10 h-px bg-gold inline-block" aria-hidden="true"></span>
-                <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">
+                <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">
                   FINIUS GROWTH · Where Wealth Thinks Ahead.
                 </span>
               </div>
 
-              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
-                Your Wealth Deserves a <span class="text-light-secondary italic">Better Strategy.</span>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance dark:text-dark-on-surface">
+                Your Wealth Deserves a <span class="text-light-secondary italic dark:text-gold-light">Better Strategy.</span>
               </h1>
 
-              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty dark:text-dark-on-surface-variant">
                 We help founders, individuals, and families build wealth through smarter investing and strategic financial planning. Helping you make your money work harder, think long-term, and grow beyond borders.
               </p>
 
@@ -101,18 +109,18 @@
               </div>
 
               <!-- 3-Column Institutional Focus Strip -->
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-xl mt-gutter-sm border-t border-light-outline-variant">
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-xl mt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
                 <div class="flex flex-col gap-1">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">01 · Founders</span>
-                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Liquidity &amp; enterprise separation</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">01 · Founders</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Liquidity &amp; enterprise separation</span>
                 </div>
-                <div class="flex flex-col gap-1 sm:border-l sm:border-light-outline-variant sm:pl-gutter-lg">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">02 · Individuals</span>
-                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Disciplined long-term compounding</span>
+                <div class="flex flex-col gap-1 sm:border-l sm:border-light-outline-variant sm:pl-gutter-lg dark:sm:border-dark-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">02 · Individuals</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Disciplined long-term compounding</span>
                 </div>
-                <div class="flex flex-col gap-1 sm:border-l sm:border-light-outline-variant sm:pl-gutter-lg">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">03 · Families</span>
-                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Multi-generational &amp; NRI / OCI</span>
+                <div class="flex flex-col gap-1 sm:border-l sm:border-light-outline-variant sm:pl-gutter-lg dark:sm:border-dark-outline-variant">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">03 · Families</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Multi-generational &amp; NRI / OCI</span>
                 </div>
               </div>
             </div>
@@ -125,23 +133,23 @@
 
                   <!-- 5 Intersecting Golden 3D Sphere Rings with Rotating Currency Symbols -->
                   <div class="hero-orbit-a absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border-2 border-gold/80 pointer-events-none" aria-hidden="true">
-                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">₹</span>
+                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">₹</span>
                   </div>
 
                   <div class="hero-orbit-b absolute left-1/2 top-1/2 w-[270px] sm:w-[358px] h-[270px] sm:h-[358px] rounded-full border border-gold/75 pointer-events-none" aria-hidden="true">
-                    <span class="absolute -bottom-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">$</span>
+                    <span class="absolute -bottom-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">$</span>
                   </div>
 
                   <div class="hero-orbit-c absolute left-1/2 top-1/2 w-[250px] sm:w-[336px] h-[250px] sm:h-[336px] rounded-full border border-dashed border-gold/70 pointer-events-none" aria-hidden="true">
-                    <span class="absolute top-1/2 -right-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">€</span>
+                    <span class="absolute top-1/2 -right-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">€</span>
                   </div>
 
                   <div class="hero-orbit-d absolute left-1/2 top-1/2 w-[230px] sm:w-[314px] h-[230px] sm:h-[314px] rounded-full border border-gold/60 pointer-events-none" aria-hidden="true">
-                    <span class="absolute top-1/2 -left-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">£</span>
+                    <span class="absolute top-1/2 -left-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">£</span>
                   </div>
 
-                  <div class="hero-orbit-e absolute left-1/2 top-1/2 w-[210px] sm:w-[292px] h-[210px] sm:h-[292px] rounded-full border border-light-secondary/55 pointer-events-none" aria-hidden="true">
-                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm">¥</span>
+                  <div class="hero-orbit-e absolute left-1/2 top-1/2 w-[210px] sm:w-[292px] h-[210px] sm:h-[292px] rounded-full border border-light-secondary/55 pointer-events-none dark:border-gold-light/55" aria-hidden="true">
+                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">¥</span>
                   </div>
 
                   <!-- Outer Equator Golden Halo -->
@@ -151,27 +159,27 @@
                 <!-- Center: Upright Finius Growth Emblem (moves subtly, never rotates or flips 180deg) -->
                 <div id="hero-3d-emblem-wrap" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none">
                   <div id="hero-3d-emblem" class="hero-emblem-drift flex items-center justify-center">
-                    <img src="/images/logo-sign.png" alt="Finius Growth emblem" class="w-28 h-28 sm:w-36 sm:h-36 object-contain drop-shadow-[0_18px_30px_rgba(117,90,39,0.22)]">
+                    <img src="/images/logo-sign.png" alt="Finius Growth emblem" class="w-28 h-28 sm:w-36 sm:h-36 object-contain drop-shadow-[0_18px_30px_rgba(117,90,39,0.22)] dark:rounded-full dark:drop-shadow-[0_18px_30px_rgba(230,193,132,0.18)]">
                   </div>
                 </div>
 
                 <!-- 6 Floating Brand Keywords Around the Sphere -->
-                <span data-design-text-token="label-sm" class="hero-float-a absolute top-4 left-4 sm:top-6 sm:left-6 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                <span data-design-text-token="label-sm" class="hero-float-a absolute top-4 left-4 sm:top-6 sm:left-6 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm dark:text-gold-light dark:bg-dark-surface-container/95">
                   Foresight
                 </span>
-                <span data-design-text-token="label-sm" class="hero-float-b absolute top-10 right-2 sm:top-12 sm:right-4 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                <span data-design-text-token="label-sm" class="hero-float-b absolute top-10 right-2 sm:top-12 sm:right-4 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm dark:text-champagne-gold dark:bg-dark-surface-container/95">
                   Strategy
                 </span>
-                <span data-design-text-token="label-sm" class="hero-float-c absolute top-1/2 -translate-y-1/2 left-0 sm:-left-2 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                <span data-design-text-token="label-sm" class="hero-float-c absolute top-1/2 -translate-y-1/2 left-0 sm:-left-2 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm dark:text-gold-light dark:bg-dark-surface-container/95">
                   Clarity
                 </span>
-                <span data-design-text-token="label-sm" class="hero-float-a absolute top-1/2 -translate-y-1/2 right-0 sm:-right-2 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                <span data-design-text-token="label-sm" class="hero-float-a absolute top-1/2 -translate-y-1/2 right-0 sm:-right-2 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm dark:text-champagne-gold dark:bg-dark-surface-container/95">
                   Compounding
                 </span>
-                <span data-design-text-token="label-sm" class="hero-float-c absolute bottom-6 left-4 sm:bottom-8 sm:left-8 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                <span data-design-text-token="label-sm" class="hero-float-c absolute bottom-6 left-4 sm:bottom-8 sm:left-8 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-primary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm dark:text-champagne-gold dark:bg-dark-surface-container/95">
                   Stewardship
                 </span>
-                <span data-design-text-token="label-sm" class="hero-float-b absolute bottom-4 right-4 sm:bottom-6 sm:right-8 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm">
+                <span data-design-text-token="label-sm" class="hero-float-b absolute bottom-4 right-4 sm:bottom-6 sm:right-8 z-30 pointer-events-none font-label text-label-sm uppercase tracking-widest text-light-secondary bg-light-surface/95 border border-gold/60 px-gutter-md py-1 rounded-full shadow-sm dark:text-gold-light dark:bg-dark-surface-container/95">
                   Cross-Border
                 </span>
               </div>
@@ -181,7 +189,7 @@
       </section>
 
       <!-- Full-Bleed Seam Bridge (Hero -> Who We Work With / About) -->
-      <div class="relative z-10 bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+      <div class="relative z-10 bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant midnight-navy-bridge">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xl md:py-gutter-2xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-5 flex flex-col gap-gutter-xs border-b lg:border-b-0 lg:border-r border-dark-outline-variant pb-gutter-lg lg:pb-0 lg:pr-gutter-xl">
             <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Built Around Foresight</span>
@@ -213,7 +221,7 @@
       </div>
 
       <!-- Masked Horizontal Marquee Strip (Advisory Pillars & Cross-Border Focus) -->
-      <div class="fg-marquee-band fg-marquee-mask overflow-hidden bg-dark-surface border-b border-dark-outline-variant py-3.5" aria-label="Finius Growth Advisory Pillars">
+      <div class="fg-marquee-band fg-marquee-mask midnight-navy-bridge overflow-hidden bg-dark-surface border-b border-dark-outline-variant py-3.5" aria-label="Finius Growth Advisory Pillars">
         <div class="fg-marquee-track inline-flex items-center whitespace-nowrap">
           <div class="inline-flex items-center gap-gutter-xl pr-gutter-xl">
             <span class="font-label text-label-sm uppercase tracking-widest text-gold-light">Founders &amp; Promoters</span>
@@ -255,16 +263,16 @@
       </div>
 
       <!-- Section 2: Who We Work With (Warm Stone — Interactive Pyramid + Sliding Showcase) -->
-      <section id="who-we-serve" class="bg-light-surface-container-low bg-hero-grid pt-section-sm pb-section-sm md:pb-section-md border-b border-light-outline-variant">
+      <section id="who-we-serve" class="bg-light-surface-container-low bg-hero-grid pt-section-sm pb-section-sm md:pb-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:text-dark-on-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
           <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
             <div class="max-w-2xl flex flex-col gap-gutter-md">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Who We Serve</span>
-              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Who We Serve</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
                 Different Journeys. One Thoughtful Approach to Wealth.
               </h2>
             </div>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-sm text-pretty dark:text-dark-on-surface-variant">
               Select a tier on the pyramid to explore how we structure wealth for each stage.
             </p>
           </div>
@@ -425,16 +433,16 @@
       </section>
 
       <!-- Section 3: What We Do (Warm Alabaster — 360 ONE Interactive Capability Selector) -->
-      <section id="what-we-do" class="bg-light-surface bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section id="what-we-do" class="bg-light-surface bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-xl dark:border-dark-outline-variant">
             <div class="max-w-2xl flex flex-col gap-gutter-md">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">What We Do</span>
-              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">What We Do</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
                 Beyond Investments. Towards Financial Clarity.
               </h2>
             </div>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty dark:text-dark-on-surface-variant">
               Authorised, structured wealth solutions designed for clarity, suitability, and multi-decade compounding.
             </p>
           </div>
@@ -550,7 +558,7 @@
       </section>
 
       <!-- Mid-Page Advisory Conversion Bridge (What We Do -> Contact) -->
-      <section class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+      <section class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant midnight-navy-bridge">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-2xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
           <div class="flex flex-col gap-gutter-xs">
             <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Private Advisory</span>
@@ -566,29 +574,29 @@
       </section>
 
       <!-- Section 4: Our Approach (Warm Stone — Ascending Podium Inspired by Logo) -->
-      <section id="our-approach" class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section id="our-approach" class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
             <div class="max-w-2xl flex flex-col gap-gutter-md">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Our Approach</span>
-              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Our Approach</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
                 Think Strategically. Invest Thoughtfully. Grow Intentionally.
               </h2>
             </div>
             <!-- Prominent Rotatory Finius Growth circular emblem dial -->
-            <button type="button" id="process-wheel-btn" aria-label="Rotate logo and raise next process bar" class="group relative flex items-center gap-gutter-lg self-start md:self-end shrink-0 bg-light-surface border border-gold/40 hover:border-gold rounded-full pl-gutter-sm pr-gutter-xl py-gutter-sm shadow-sm transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <button type="button" id="process-wheel-btn" aria-label="Rotate logo and raise next process bar" class="group relative flex items-center gap-gutter-lg self-start md:self-end shrink-0 bg-light-surface border border-gold/40 hover:border-gold rounded-full pl-gutter-sm pr-gutter-xl py-gutter-sm shadow-sm transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:bg-dark-surface-container dark:focus-visible:outline-dark-primary">
               <div class="relative w-20 h-20 md:w-24 md:h-24 flex items-center justify-center shrink-0">
                 <div class="absolute inset-0 rounded-full border-2 border-gold/35 group-hover:border-gold transition-colors duration-300" aria-hidden="true"></div>
-                <span data-wheel-dot="1" class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
-                <span data-wheel-dot="2" class="absolute top-1/2 -right-1 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
-                <span data-wheel-dot="3" class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
-                <span data-wheel-dot="4" class="absolute top-1/2 -left-1 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300" aria-hidden="true"></span>
-                <img id="process-emblem-rotator" src="/images/logo-sign.png" alt="Finius Growth Process Wheel" class="w-16 h-16 md:w-20 md:h-20 object-contain transition-transform duration-500 ease-out group-hover:scale-105 will-change-transform">
+                <span data-wheel-dot="1" class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300 dark:bg-dark-outline-variant" aria-hidden="true"></span>
+                <span data-wheel-dot="2" class="absolute top-1/2 -right-1 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300 dark:bg-dark-outline-variant" aria-hidden="true"></span>
+                <span data-wheel-dot="3" class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300 dark:bg-dark-outline-variant" aria-hidden="true"></span>
+                <span data-wheel-dot="4" class="absolute top-1/2 -left-1 -translate-y-1/2 w-2.5 h-2.5 rounded-full bg-light-outline-variant transition-colors duration-300 dark:bg-dark-outline-variant" aria-hidden="true"></span>
+                <img id="process-emblem-rotator" src="/images/logo-sign.png" alt="Finius Growth Process Wheel" class="w-16 h-16 md:w-20 md:h-20 object-contain transition-transform duration-500 ease-out group-hover:scale-105 will-change-transform dark:rounded-full">
               </div>
               <div class="flex flex-col items-start text-left gap-0.5">
-                <span id="process-wheel-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">00 / 04</span>
-                <span class="font-title text-title-md text-light-primary font-bold">Rotate to Raise</span>
-                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Click logo to rotate</span>
+                <span id="process-wheel-label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">00 / 04</span>
+                <span class="font-title text-title-md text-light-primary font-bold dark:text-dark-on-surface">Rotate to Raise</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Click logo to rotate</span>
               </div>
             </button>
           </div>
@@ -674,14 +682,14 @@
       </section>
 
       <!-- Section 5: Our Philosophy (Warm Alabaster — 360 ONE Editorial Split) -->
-      <section class="bg-light-surface bg-hero-grid text-light-on-surface py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section class="bg-light-surface bg-hero-grid text-light-on-surface py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:text-dark-on-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
           <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Your Vision · Our Expertise</span>
-            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Your Vision · Our Expertise</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
               Wealth Is Built With Intent, Not Impulse.
             </h2>
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty dark:text-dark-on-surface-variant">
               We believe wealth creation is not simply about investing money. It is about understanding possibilities, making informed decisions, and having the foresight to prepare for what lies ahead.
             </p>
           </div>
@@ -713,14 +721,14 @@
       </section>
 
       <!-- Section 6: Why Finius Growth (Warm Stone) -->
-      <section class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
           <div class="lg:col-span-5 flex flex-col gap-gutter-md">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Why Finius Growth</span>
-            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Why Finius Growth</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
               A More Thoughtful Perspective on Wealth.
             </h2>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty dark:text-dark-on-surface-variant">
               Built for clients who value intelligence over noise, strategy over speculation, and enduring relationships over transactions.
             </p>
           </div>
@@ -761,14 +769,14 @@
       </section>
 
       <!-- Section 7: Beyond Borders (Warm Alabaster) -->
-      <section class="bg-light-surface bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section class="bg-light-surface bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
           <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Beyond Borders</span>
-            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Beyond Borders</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
               Wealth Has No Single Geography.
             </h2>
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty dark:text-dark-on-surface-variant">
               Financial aspirations extend beyond borders. We understand the evolving financial needs of Indian residents, NRIs, and OCIs, and aim to bring a thoughtful approach to suitable investment opportunities.
             </p>
             <div>
@@ -786,17 +794,17 @@
       </section>
 
       <!-- Section 8: Insights (Warm Stone — 360 ONE Perspective Showcase) -->
-      <section id="insights" class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section id="insights" class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-light-outline-variant pb-gutter-lg dark:border-dark-outline-variant">
             <div class="flex flex-col gap-gutter-sm">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Insights &amp; Perspectives</span>
-              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Insights &amp; Perspectives</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
                 Perspectives That Move Wealth Forward.
               </h2>
             </div>
             <div class="flex items-center gap-gutter-md">
-              <span id="insight-counter" class="font-label text-label-sm text-light-secondary tabular-nums">01 / 04</span>
+              <span id="insight-counter" class="font-label text-label-sm text-light-secondary tabular-nums dark:text-gold-light">01 / 04</span>
               <div class="flex items-center gap-gutter-xs">
                 <button type="button" id="insight-prev" aria-label="Previous perspective" class="w-9 h-9 rounded-sm bg-light-primary border border-dark-outline-variant text-champagne-gold hover:border-gold flex items-center justify-center transition-colors duration-state-change">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
@@ -872,13 +880,13 @@
       </section>
 
       <!-- Section 9: Final CTA (Warm Alabaster) -->
-      <section class="bg-light-surface bg-hero-grid py-section-md">
+      <section class="bg-light-surface bg-hero-grid py-section-md dark:bg-dark-surface">
         <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl text-center flex flex-col items-center gap-gutter-lg">
-          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Begin With Clarity</span>
-          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Begin With Clarity</span>
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance dark:text-dark-on-surface">
             Think Ahead. Build Beyond.
           </h2>
-          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-xl text-pretty dark:text-dark-on-surface-variant">
             Every financial journey deserves a thoughtful beginning. Let&#39;s start a conversation about your financial goals and the possibilities ahead.
           </p>
           <div class="pt-gutter-sm">

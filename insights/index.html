@@ -4,25 +4,28 @@
   <title>Insights — Finius Growth</title>
   <meta name="description" content="Editorial perspectives on founder liquidity, asset allocation, rebalancing discipline, and cross-border wealth planning.">
   <link rel="icon" type="image/png" href="/images/logo-sign.png">
+  <script>
+    (function(){try{if(localStorage.getItem('finius-theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="/src/styles/main.css">
 </head>
-<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary dark:bg-dark-surface dark:text-dark-on-surface dark:selection:bg-dark-primary dark:selection:text-dark-on-primary">
   <div id="scroll-progress" aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 bg-gold z-50 origin-left scale-x-0 pointer-events-none transition-transform duration-75"></div>
   <div class="min-h-screen flex flex-col">
 
     <!-- Shared Navigation Shell (Waterfield-style Floating Scroll-Squeeze Header) -->
     <header id="site-header" class="sticky top-0 z-40 px-gutter-md md:px-gutter-xl pt-gutter-md pb-gutter-xs pointer-events-none">
-      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300">
+      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300 dark:bg-dark-surface/92 dark:border-dark-outline-variant dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
         <div class="flex items-center justify-start">
           <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation left">
-            <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Home</a>
-            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">About Us</a>
-            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Who We Serve</a>
+            <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Home</a>
+            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">About Us</a>
+            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Who We Serve</a>
           </nav>
           <span class="lg:hidden w-10 h-10 shrink-0" aria-hidden="true"></span>
         </div>
 
-        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" aria-label="Finius Growth Home">
+        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary" aria-label="Finius Growth Home">
           <img id="logo-full" src="/images/logo-full.png" alt="Finius Growth" class="h-11 w-auto object-contain transition-all duration-300 origin-center">
           <span id="logo-sign" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-75 opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center w-10 h-10" aria-hidden="true">
             <img src="/images/logo-sign.png" alt class="w-10 h-10 object-contain rounded-full">
@@ -31,10 +34,15 @@
 
         <div class="flex items-center justify-end gap-gutter-md lg:gap-gutter-lg xl:gap-gutter-xl">
           <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation right">
-            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">What We Do</a>
-            <a href="/insights/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap">Insights</a>
-            <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Contact</a>
+            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">What We Do</a>
+            <a href="/insights/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap dark:text-gold-light">Insights</a>
+            <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Contact</a>
           </nav>
+          <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle Midnight Wealth Dark Mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-primary dark:text-gold-light transition-colors duration-state-change hover:border-gold shrink-0">
+            <span id="theme-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+          </button>
+
+
 
           <a href="/contact/" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap">
             <span data-design-text-token="label-lg">Let&#39;s Connect</span>
@@ -49,12 +57,12 @@
       <!-- Mobile Drawer -->
       <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-gutter-sm rounded-lg border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg shadow-lg">
         <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
-          <a href="/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Home</a>
-          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">About Us</a>
-          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Who We Serve</a>
-          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">What We Do</a>
-          <a href="/insights/" class="font-label text-label-lg text-light-primary py-gutter-xs">Insights</a>
-          <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Contact</a>
+          <a href="/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Home</a>
+          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">About Us</a>
+          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Who We Serve</a>
+          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">What We Do</a>
+          <a href="/insights/" class="font-label text-label-lg text-light-primary py-gutter-xs dark:text-gold-light">Insights</a>
+          <a href="/contact/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Contact</a>
           <a href="/contact/" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg mt-gutter-sm">Let&#39;s Connect</a>
         </nav>
       </div>
@@ -63,16 +71,16 @@
     <main class="flex-1">
 
       <!-- Hero -->
-      <section class="bg-light-surface bg-hero-grid pt-section-sm pb-section-md md:pt-section-md md:pb-section-lg border-b border-light-outline-variant">
+      <section class="bg-light-surface bg-hero-grid pt-section-sm pb-section-md md:pt-section-md md:pb-section-lg border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-end">
           <div class="lg:col-span-8 flex flex-col gap-gutter-md">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Insights &amp; Perspectives</span>
-            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Insights &amp; Perspectives</span>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance dark:text-dark-on-surface">
               Perspectives That Move Wealth Forward.
             </h1>
           </div>
           <div class="lg:col-span-4">
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty dark:text-dark-on-surface-variant">
               Quiet, research-backed essays on capital allocation, founder liquidity, and multi-generational financial clarity.
             </p>
           </div>
@@ -80,11 +88,11 @@
       </section>
 
       <!-- Featured Essay & Filterable Archive -->
-      <section class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant">
+      <section class="bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
 
           <!-- Featured Essay Banner -->
-          <div class="group grid grid-cols-1 lg:grid-cols-12 bg-light-primary border border-dark-outline-variant rounded overflow-hidden">
+          <div class="group grid grid-cols-1 lg:grid-cols-12 bg-light-primary border border-dark-outline-variant rounded overflow-hidden dark:bg-dark-surface-container">
             <div class="lg:col-span-5 bg-dark-surface-container overflow-hidden">
               <img src="/images/who-founders.png" alt="Business founder standing beside a sunlit studio window" class="w-full h-64 lg:h-full min-h-[280px] object-cover transition-transform duration-500 group-hover:scale-[1.03]">
             </div>
@@ -112,19 +120,19 @@
           </div>
 
           <!-- Category Filter Bar -->
-          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md dark:border-dark-outline-variant">
             <div role="tablist" aria-label="Filter insights by topic" class="flex flex-wrap items-center gap-gutter-sm">
               <button type="button" role="tab" aria-selected="true" data-filter="all" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-gold text-light-primary border border-gold-light transition-colors duration-state-change">All Perspectives</button>
-              <button type="button" role="tab" aria-selected="false" data-filter="investment" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-gold transition-colors duration-state-change">Investment Strategy</button>
-              <button type="button" role="tab" aria-selected="false" data-filter="planning" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-gold transition-colors duration-state-change">Cross-Border &amp; Planning</button>
-              <button type="button" role="tab" aria-selected="false" data-filter="stewardship" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-gold transition-colors duration-state-change">Family &amp; Stewardship</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="investment" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-gold transition-colors duration-state-change dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">Investment Strategy</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="planning" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-gold transition-colors duration-state-change dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">Cross-Border &amp; Planning</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="stewardship" class="insight-filter px-gutter-md py-gutter-xs rounded-sm font-label text-label-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:border-gold transition-colors duration-state-change dark:bg-dark-surface-container dark:text-dark-on-surface dark:border-dark-outline-variant">Family &amp; Stewardship</button>
             </div>
-            <span id="insight-count" class="font-label text-label-sm text-light-secondary tabular-nums">Showing 6 essays</span>
+            <span id="insight-count" class="font-label text-label-sm text-light-secondary tabular-nums dark:text-gold-light">Showing 6 essays</span>
           </div>
 
           <!-- Editorial Index Grid -->
           <div id="insights-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
-            <article data-category="investment" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <article data-category="investment" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
@@ -140,7 +148,7 @@
               </button>
             </article>
 
-            <article data-category="investment" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <article data-category="investment" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
@@ -156,7 +164,7 @@
               </button>
             </article>
 
-            <article data-category="planning" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <article data-category="planning" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
@@ -172,7 +180,7 @@
               </button>
             </article>
 
-            <article data-category="investment" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <article data-category="investment" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
@@ -188,7 +196,7 @@
               </button>
             </article>
 
-            <article data-category="planning" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <article data-category="planning" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
@@ -204,7 +212,7 @@
               </button>
             </article>
 
-            <article data-category="stewardship" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <article data-category="stewardship" class="insight-card group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col justify-between gap-gutter-lg transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
@@ -224,7 +232,7 @@
       </section>
 
       <!-- Conversion Bridge -->
-      <section class="bg-dark-surface text-dark-on-surface">
+      <section class="bg-dark-surface text-dark-on-surface midnight-navy-bridge">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
           <div class="flex flex-col gap-gutter-xs">
             <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Advisory Dialogue</span>
@@ -299,7 +307,7 @@
   <!-- Essay Reader Modal -->
   <div id="essay-modal" hidden role="dialog" aria-modal="true" aria-labelledby="essay-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md md:p-gutter-xl bg-charcoal-ink/80 backdrop-blur-sm">
     <div id="essay-modal-panel" class="relative w-full max-w-2xl bg-light-surface border border-gold/40 rounded shadow-2xl overflow-hidden max-h-[88vh] flex flex-col">
-      <div class="bg-light-primary text-light-on-primary px-gutter-xl py-gutter-lg flex items-start justify-between gap-gutter-md border-b border-dark-outline-variant">
+      <div class="bg-light-primary text-light-on-primary px-gutter-xl py-gutter-lg flex items-start justify-between gap-gutter-md border-b border-dark-outline-variant dark:bg-dark-surface-container">
         <div class="flex flex-col gap-gutter-xs">
           <div class="flex items-center gap-gutter-sm">
             <span id="essay-modal-category" class="font-label text-label-sm uppercase text-gold-light tracking-widest"></span>
@@ -308,20 +316,20 @@
           </div>
           <h2 id="essay-modal-title" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance"></h2>
         </div>
-        <button id="essay-modal-close" type="button" aria-label="Close essay" class="p-2 rounded-sm text-dark-on-surface-variant hover:text-gold-light hover:bg-dark-surface-container transition-colors shrink-0">
+        <button id="essay-modal-close" type="button" aria-label="Close essay" class="p-2 rounded-sm text-dark-on-surface-variant hover:text-gold-light hover:bg-dark-surface-container transition-colors shrink-0 dark:hover:bg-dark-surface">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
         </button>
       </div>
       <div class="p-gutter-xl overflow-y-auto flex flex-col gap-gutter-md">
-        <div id="essay-modal-body" class="flex flex-col gap-gutter-md font-body text-body-md text-light-on-surface leading-relaxed text-pretty"></div>
-        <div class="mt-gutter-sm p-gutter-md bg-light-surface-container-low border-l-2 border-gold rounded-sm flex flex-col gap-gutter-xs">
-          <span class="font-label text-label-sm uppercase text-light-secondary tracking-wider">Key Advisory Takeaway</span>
-          <p id="essay-modal-takeaway" class="font-body text-body-sm text-light-on-surface-variant text-pretty"></p>
+        <div id="essay-modal-body" class="flex flex-col gap-gutter-md font-body text-body-md text-light-on-surface leading-relaxed text-pretty dark:text-dark-on-surface"></div>
+        <div class="mt-gutter-sm p-gutter-md bg-light-surface-container-low border-l-2 border-gold rounded-sm flex flex-col gap-gutter-xs dark:bg-dark-surface-container">
+          <span class="font-label text-label-sm uppercase text-light-secondary tracking-wider dark:text-gold-light">Key Advisory Takeaway</span>
+          <p id="essay-modal-takeaway" class="font-body text-body-sm text-light-on-surface-variant text-pretty dark:text-dark-on-surface-variant"></p>
         </div>
       </div>
-      <div class="px-gutter-xl py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
-        <span class="font-label text-label-sm text-light-on-surface-variant">Finius Research</span>
-        <a href="/contact/" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:text-light-secondary transition-colors">
+      <div class="px-gutter-xl py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md dark:bg-dark-surface-container dark:border-dark-outline-variant">
+        <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Finius Research</span>
+        <a href="/contact/" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:text-light-secondary transition-colors dark:text-gold-light dark:hover:text-dark-on-surface">
           <span>Discuss with an Advisor</span>
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
         </a>

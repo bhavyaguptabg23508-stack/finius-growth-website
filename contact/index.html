@@ -4,25 +4,28 @@
   <title>Contact — Finius Growth</title>
   <meta name="description" content="Connect with Finius Growth for strategic financial planning, wealth management, mutual fund advisory, and NRI/OCI investment solutions.">
   <link rel="icon" type="image/png" href="/images/logo-sign.png">
+  <script>
+    (function(){try{if(localStorage.getItem('finius-theme')==='dark'){document.documentElement.classList.add('dark');}}catch(e){}})();
+  </script>
   <link rel="stylesheet" href="/src/styles/main.css">
 </head>
-<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary dark:bg-dark-surface dark:text-dark-on-surface dark:selection:bg-dark-primary dark:selection:text-dark-on-primary">
   <div id="scroll-progress" aria-hidden="true" class="fixed top-0 left-0 right-0 h-1 bg-gold z-50 origin-left scale-x-0 pointer-events-none transition-transform duration-75"></div>
   <div class="min-h-screen flex flex-col">
 
     <!-- Shared Navigation Shell (Waterfield-style Floating Scroll-Squeeze Header) -->
     <header id="site-header" class="sticky top-0 z-40 px-gutter-md md:px-gutter-xl pt-gutter-md pb-gutter-xs pointer-events-none transition-all duration-300">
-      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300">
+      <div id="header-inner" class="pointer-events-auto max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 rounded-full bg-light-surface/92 backdrop-blur-md border border-light-outline-variant shadow-[0_8px_24px_rgba(30,32,27,0.08)] grid grid-cols-[1fr_auto_1fr] items-center gap-gutter-md lg:gap-gutter-lg transition-all duration-300 dark:bg-dark-surface/92 dark:border-dark-outline-variant dark:shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
         <div class="flex items-center justify-start">
           <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation left">
-            <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Home</a>
-            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">About Us</a>
-            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Who We Serve</a>
+            <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Home</a>
+            <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">About Us</a>
+            <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Who We Serve</a>
           </nav>
           <span class="lg:hidden w-10 h-10 shrink-0" aria-hidden="true"></span>
         </div>
 
-        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" aria-label="Finius Growth Home">
+        <a id="brand-link" href="/" class="relative flex items-center justify-center w-36 h-12 shrink-0 justify-self-center transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary" aria-label="Finius Growth Home">
           <img id="logo-full" src="/images/logo-full.png" alt="Finius Growth" class="h-11 w-auto object-contain transition-all duration-300 origin-center">
           <span id="logo-sign" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-75 opacity-0 pointer-events-none transition-all duration-300 flex items-center justify-center w-10 h-10" aria-hidden="true">
             <img src="/images/logo-sign.png" alt class="w-10 h-10 object-contain rounded-full">
@@ -31,10 +34,15 @@
 
         <div class="flex items-center justify-end gap-gutter-md lg:gap-gutter-lg xl:gap-gutter-xl">
           <nav class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl" aria-label="Primary navigation right">
-            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">What We Do</a>
-            <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap">Insights</a>
-            <a href="/contact/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap">Contact</a>
+            <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">What We Do</a>
+            <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap dark:text-dark-on-surface-variant dark:hover:text-gold-light">Insights</a>
+            <a href="/contact/" class="font-label text-label-lg text-light-primary border-b-2 border-gold pb-1 transition-colors duration-state-change whitespace-nowrap dark:text-gold-light">Contact</a>
           </nav>
+          <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle Midnight Wealth Dark Mode" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-primary dark:text-gold-light transition-colors duration-state-change hover:border-gold shrink-0">
+            <span id="theme-toggle-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+          </button>
+
+
 
           <a href="#contact-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden lg:inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary whitespace-nowrap">
             <span data-design-text-token="label-lg">Let&#39;s Connect</span>
@@ -49,12 +57,12 @@
       <!-- Mobile Drawer -->
       <div id="mobile-nav-drawer" hidden class="pointer-events-auto lg:hidden mt-gutter-sm rounded-lg border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg shadow-lg">
         <nav class="flex flex-col gap-gutter-md" aria-label="Mobile navigation">
-          <a href="/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Home</a>
-          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">About Us</a>
-          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Who We Serve</a>
-          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">What We Do</a>
-          <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs">Insights</a>
-          <a href="/contact/" class="font-label text-label-lg text-light-primary py-gutter-xs">Contact</a>
+          <a href="/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Home</a>
+          <a href="/about/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">About Us</a>
+          <a href="/who-we-serve/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Who We Serve</a>
+          <a href="/what-we-do/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">What We Do</a>
+          <a href="/insights/" class="font-label text-label-lg text-light-on-surface-variant py-gutter-xs dark:text-dark-on-surface-variant">Insights</a>
+          <a href="/contact/" class="font-label text-label-lg text-light-primary py-gutter-xs dark:text-gold-light">Contact</a>
           <a href="#contact-form" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg mt-gutter-sm">Let&#39;s Connect</a>
         </nav>
       </div>
@@ -63,13 +71,13 @@
     <main class="flex-1">
 
       <!-- Contact Hero -->
-      <section class="bg-light-surface bg-hero-grid py-section-sm border-b border-light-outline-variant">
+      <section class="bg-light-surface bg-hero-grid py-section-sm border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-md">
-          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Private Consultation</span>
-          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">Private Consultation</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance dark:text-dark-on-surface">
             Start a Conversation.
           </h1>
-          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty dark:text-dark-on-surface-variant">
             Every financial journey deserves a thoughtful beginning. Share your priorities below and an advisor from Finius Growth will respond within one business day.
           </p>
         </div>
@@ -80,30 +88,30 @@
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
 
           <!-- Contact Form -->
-          <div class="lg:col-span-7 bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl">
+          <div class="lg:col-span-7 bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl dark:bg-dark-surface-container">
             <form id="contact-form" class="flex flex-col gap-gutter-lg" novalidate>
               <div class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-dark-outline-variant">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Quick-Select Priority</span>
                 <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="Quick-select advisory priority">
                   <button type="button" data-priority="Wealth Management" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-gold text-light-primary border border-gold-light transition-colors duration-state-change">Wealth Management</button>
-                  <button type="button" data-priority="Founder Wealth Strategy" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change">Founder Strategy</button>
-                  <button type="button" data-priority="NRI &amp; OCI Investment Solutions" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change">NRI &amp; OCI</button>
-                  <button type="button" data-priority="Family Wealth Planning" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change">Family Planning</button>
-                  <button type="button" data-priority="Portfolio Structuring" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change">Portfolio Structuring</button>
+                  <button type="button" data-priority="Founder Wealth Strategy" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change dark:bg-dark-surface">Founder Strategy</button>
+                  <button type="button" data-priority="NRI &amp; OCI Investment Solutions" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change dark:bg-dark-surface">NRI &amp; OCI</button>
+                  <button type="button" data-priority="Family Wealth Planning" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change dark:bg-dark-surface">Family Planning</button>
+                  <button type="button" data-priority="Portfolio Structuring" class="priority-pill px-gutter-md py-1.5 rounded-sm font-label text-label-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant hover:border-gold-light transition-colors duration-state-change dark:bg-dark-surface">Portfolio Structuring</button>
                 </div>
               </div>
 
               <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
                 <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
                   <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">Full Name</span>
-                  <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Arjun Mehta" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change">
+                  <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Arjun Mehta" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change dark:bg-dark-surface dark:border-dark-outline-variant dark:text-dark-on-surface dark:placeholder:text-dark-on-surface-variant/60">
                 </label>
 
                 <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
                   <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">Email Address</span>
                   <div class="relative flex items-center">
-                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
-                    <input id="contact-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="arjun@company.com" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none dark:text-dark-on-surface-variant" aria-hidden="true">mail</span>
+                    <input id="contact-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="arjun@company.com" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change dark:bg-dark-surface dark:border-dark-outline-variant dark:text-dark-on-surface dark:placeholder:text-dark-on-surface-variant/60">
                   </div>
                 </label>
               </div>
@@ -111,12 +119,12 @@
               <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
                 <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
                   <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">Phone Number</span>
-                  <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98200 00000" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change">
+                  <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98200 00000" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change dark:bg-dark-surface dark:border-dark-outline-variant dark:text-dark-on-surface dark:placeholder:text-dark-on-surface-variant/60">
                 </label>
 
                 <label class="flex flex-col gap-gutter-xs">
                   <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">Area of Interest</span>
-                  <select id="contact-interest" name="interest" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change">
+                  <select id="contact-interest" name="interest" class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change dark:bg-dark-surface dark:border-dark-outline-variant dark:text-dark-on-surface">
                     <option value="Wealth Management">Wealth Management</option>
                     <option value="Mutual Fund Investments">Mutual Fund Investments</option>
                     <option value="Strategic Financial Planning">Strategic Financial Planning</option>
@@ -130,7 +138,7 @@
 
               <label class="flex flex-col gap-gutter-xs">
                 <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary">Message</span>
-                <textarea id="contact-message" name="message" rows="4" placeholder="Briefly share your financial objectives, timeline, or questions..." class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change"></textarea>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Briefly share your financial objectives, timeline, or questions..." class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-gold-light focus:ring-1 focus:ring-gold-light transition-colors duration-state-change dark:bg-dark-surface dark:border-dark-outline-variant dark:text-dark-on-surface dark:placeholder:text-dark-on-surface-variant/60"></textarea>
               </label>
 
               <div id="form-error" hidden role="alert" class="border border-dark-error bg-dark-surface-container rounded-sm p-gutter-md flex items-start gap-gutter-sm">
@@ -138,7 +146,7 @@
                 <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-error"></p>
               </div>
 
-              <div id="form-feedback" hidden role="status" class="border border-gold-light bg-dark-surface-container rounded-sm p-gutter-md flex items-start gap-gutter-sm">
+              <div id="form-feedback" hidden role="status" class="border border-gold-light bg-dark-surface-container rounded-sm p-gutter-md flex items-start gap-gutter-sm dark:bg-dark-surface">
                 <span class="material-symbols-outlined text-title-md text-gold-light" aria-hidden="true">check_circle</span>
                 <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary">
                   Thank you for reaching out to Finius Growth. Your inquiry has been received, and our advisory desk will connect with you within one business day.
@@ -157,7 +165,7 @@
 
           <!-- Direct Channels & WhatsApp -->
           <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
-            <div class="bg-light-primary text-dark-on-surface border border-dark-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="bg-light-primary text-dark-on-surface border border-dark-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg dark:bg-dark-surface-container">
               <div class="flex flex-col gap-gutter-xs">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light tracking-widest">Direct Advisory Desk</span>
                 <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">Speak With Finius Growth</h2>
@@ -197,7 +205,7 @@
               </div>
             </div>
 
-            <div class="bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-sm">
+            <div class="bg-light-primary border border-dark-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-sm dark:bg-dark-surface-container">
               <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-gold-light">Social Channels</span>
               <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Follow our latest investment perspectives and essays.</p>
               <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
@@ -214,23 +222,23 @@
       </section>
 
       <!-- Merged Engagement Process Bridge (Contact -> About / Approach) -->
-      <section class="bg-light-surface bg-hero-grid py-section-sm border-t border-light-outline-variant">
+      <section class="bg-light-surface bg-hero-grid py-section-sm border-t border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
-          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg dark:border-dark-outline-variant">
             <div class="flex flex-col gap-gutter-xs">
-              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">What Happens Next</span>
-              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest dark:text-gold-light">What Happens Next</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary dark:text-dark-on-surface">
                 A Structured Beginning to Your Advisory Relationship.
               </h2>
             </div>
-            <a href="/about/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors shrink-0">
+            <a href="/about/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors shrink-0 dark:text-dark-on-surface dark:hover:text-gold-light">
               <span data-design-text-token="label-lg">About Finius Growth</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
             </a>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
-            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex items-center justify-between">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">01</span>
@@ -239,7 +247,7 @@
               <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-light-on-primary">Understand</h3>
               <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Initial discovery conversation around your goals, liquidity, and horizon.</p>
             </div>
-            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex items-center justify-between">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">02</span>
@@ -248,7 +256,7 @@
               <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-light-on-primary">Strategise</h3>
               <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Tailored asset-allocation framework aligned with your risk comfort.</p>
             </div>
-            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex items-center justify-between">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">03</span>
@@ -257,7 +265,7 @@
               <h3 data-design-text-token="title-md" class="relative z-10 font-title text-title-md text-light-on-primary">Implement</h3>
               <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-dark-on-surface-variant">Disciplined execution across suitable investment and planning vehicles.</p>
             </div>
-            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change">
+            <div class="group relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm transition-colors duration-state-change hover:border-r-gold after:content-[&#39;&#39;] after:absolute after:inset-y-0 after:right-0 after:w-[3px] after:bg-gold after:opacity-0 hover:after:opacity-100 after:transition-opacity after:duration-state-change dark:bg-dark-surface-container">
               <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex items-center justify-between">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-gold-light tabular-nums">04</span>
