@@ -1,4 +1,9 @@
+import { initGoldenOrbit } from './golden-orbit.js';
+
 (function () {
+  // 0. Golden Orbit 7-scene scroll-driven intro (Home only)
+  initGoldenOrbit();
+
   // 1. Mobile navigation drawer
   const toggle = document.getElementById('mobile-menu-toggle');
   const drawer = document.getElementById('mobile-nav-drawer');

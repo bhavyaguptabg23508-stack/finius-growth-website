@@ -565,6 +565,49 @@ test.describe('Interactive UI States Across All Pages', () => {
     assertNoErrors();
   });
 
+  test('Golden Orbit scroll intro centers website sphere and lands in exact Hero slot', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    const assertNoErrors = trackPageDiagnostics(page);
+
+    await page.goto('/', { waitUntil: 'networkidle' });
+    const range = await page.evaluate(() => {
+      const t = document.getElementById('orbit-intro-track');
+      return t.offsetHeight - window.innerHeight;
+    });
+    expect(range).toBeGreaterThan(2000);
+
+    // Scene 1: sphere centered (non-zero horizontal offset from right column) and fully opaque
+    await expect(page.locator('#hero-3d-stage')).toHaveCSS('opacity', '1');
+    const s1Transform = await page.locator('#hero-3d-stage').evaluate((el) => el.style.transform);
+    expect(s1Transform).not.toContain('translate3d(0px, 0px, 0px)');
+
+    // Scene 3: orbiting word labels active
+    await page.evaluate((y) => window.scrollTo({ top: y, behavior: 'auto' }), range * 0.42);
+    await page.waitForTimeout(800);
+    const activeLabels = await page.evaluate(() =>
+      Array.from(document.querySelectorAll('#orbit-labels-layer .orbit-label')).filter(
+        (el) => parseFloat(el.style.opacity || '0') > 0.1
+      ).length
+    );
+    expect(activeLabels).toBeGreaterThan(5);
+
+    // Scene 7 end: sphere settles at exact Hero resting slot (0px, 0px, scale 1) and hero copy visible
+    await page.evaluate((y) => window.scrollTo({ top: y, behavior: 'auto' }), range);
+    await page.waitForTimeout(950);
+    const endState = await page.evaluate(() => {
+      const stage = document.getElementById('hero-3d-stage');
+      const left = document.getElementById('orbit-hero-left');
+      return { transform: stage?.style.transform || '', leftOpacity: parseFloat(left?.style.opacity || '0') };
+    });
+    expect(endState.transform).toMatch(/translate3d\(0px, 0px, 0px\)\s*scale\(1\)/);
+    expect(endState.leftOpacity).toBeGreaterThan(0.95);
+    await expect(page.locator('#orbit-replay-btn')).toBeVisible();
+
+    assertNoErrors();
+  });
+
   for (const viewport of VIEWPORTS) {
     test(`Insights topic filters and bounded essay modal work on ${viewport.name}`, async ({ page }) => {
       await page.setViewportSize({ width: viewport.width, height: viewport.height });
