@@ -439,3 +439,53 @@ html.dark input::placeholder,
 html.dark textarea::placeholder {
   color: #91918D;
 }
+
+/* Gold line outline + subtle glow on interactive button hover */
+@layer components {
+  a[data-component-type='button'],
+  button[data-component-type='button']:not(#mobile-menu-toggle),
+  .serve-tab,
+  .capability-tab,
+  .insight-filter,
+  .priority-pill,
+  .approach-step,
+  #founder-cta-play,
+  #process-wheel-btn,
+  #theme-toggle {
+    transition:
+      box-shadow 220ms cubic-bezier(0.25, 0.1, 0.25, 1),
+      border-color 220ms cubic-bezier(0.25, 0.1, 0.25, 1),
+      background-color 200ms cubic-bezier(0.25, 0.1, 0.25, 1),
+      color 200ms cubic-bezier(0.25, 0.1, 0.25, 1),
+      transform 220ms cubic-bezier(0.25, 0.1, 0.25, 1);
+  }
+
+  a[data-component-type='button']:hover,
+  button[data-component-type='button']:not(#mobile-menu-toggle):hover,
+  .serve-tab:hover,
+  .capability-tab:hover,
+  .insight-filter:hover,
+  .priority-pill:hover,
+  .approach-step:hover,
+  #founder-cta-play:hover,
+  #process-wheel-btn:hover,
+  #theme-toggle:hover {
+    outline: 1.5px solid rgba(181, 148, 91, 0.85);
+    outline-offset: 2px;
+    box-shadow: 0 0 18px rgba(181, 148, 91, 0.28), 0 6px 18px rgba(30, 32, 27, 0.12);
+  }
+
+  html.dark a[data-component-type='button']:hover,
+  html.dark button[data-component-type='button']:not(#mobile-menu-toggle):hover,
+  html.dark .serve-tab:hover,
+  html.dark .capability-tab:hover,
+  html.dark .insight-filter:hover,
+  html.dark .priority-pill:hover,
+  html.dark .approach-step:hover,
+  html.dark #founder-cta-play:hover,
+  html.dark #process-wheel-btn:hover,
+  html.dark #theme-toggle:hover {
+    outline-color: rgba(230, 193, 132, 0.9);
+    box-shadow: 0 0 22px rgba(230, 193, 132, 0.34), 0 8px 20px rgba(0, 0, 0, 0.35);
+  }
+}
