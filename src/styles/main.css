@@ -987,117 +987,7 @@ html.dark .approach-step[aria-pressed='true'] {
   transition: transform 1350ms cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
-/* 3. Native Brand-Consistent Gold Range Sliders (Modern Web Guidance) */
-input[type='range'].fg-slider {
-  --slider-track-size: 6px;
-  --slider-thumb-size: 20px;
-  --slider-track-radius: 999px;
-  --slider-thumb-radius: 50%;
-  --slider-track-color: rgba(255, 255, 255, 0.14);
-  --slider-fill-color: #E6C184;
-  --slider-thumb-color: #F4D9A0;
-  --slider-direction: to right;
-  --attr-min: 0;
-  --attr-max: 100;
-  --control-value: 50;
-  --slider-progress: calc(
-    (var(--control-value) - var(--attr-min)) /
-    (var(--attr-max) - var(--attr-min)) * 100%
-  );
-
-  appearance: none;
-  -webkit-appearance: none;
-  inline-size: 100%;
-  block-size: 2.25rem;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-input[type='range'].fg-slider::-webkit-slider-runnable-track {
-  block-size: var(--slider-track-size);
-  border: 0;
-  border-radius: var(--slider-track-radius);
-  background: linear-gradient(
-    var(--slider-direction),
-    var(--slider-fill-color) var(--slider-progress),
-    var(--slider-track-color) var(--slider-progress)
-  );
-}
-
-input[type='range'].fg-slider::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  inline-size: var(--slider-thumb-size);
-  block-size: var(--slider-thumb-size);
-  margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
-  border: 2px solid #141414;
-  border-radius: var(--slider-thumb-radius);
-  background: var(--slider-thumb-color);
-  box-shadow: 0 0 14px rgba(230, 193, 132, 0.55);
-  transition: transform 180ms ease, box-shadow 180ms ease;
-}
-
-input[type='range'].fg-slider:hover::-webkit-slider-thumb {
-  transform: scale(1.12);
-  box-shadow: 0 0 22px rgba(244, 217, 160, 0.8);
-}
-
-input[type='range'].fg-slider::-moz-range-track {
-  block-size: var(--slider-track-size);
-  border: 0;
-  border-radius: var(--slider-track-radius);
-  background: var(--slider-track-color);
-}
-
-input[type='range'].fg-slider::-moz-range-progress {
-  block-size: var(--slider-track-size);
-  border-radius: var(--slider-track-radius);
-  background: var(--slider-fill-color);
-}
-
-input[type='range'].fg-slider::-moz-range-thumb {
-  inline-size: var(--slider-thumb-size);
-  block-size: var(--slider-thumb-size);
-  border: 2px solid #141414;
-  border-radius: var(--slider-thumb-radius);
-  background: var(--slider-thumb-color);
-  box-shadow: 0 0 14px rgba(230, 193, 132, 0.55);
-}
-
-input[type='range'].fg-slider:focus-visible {
-  outline: 2px solid #E6C184;
-  outline-offset: 4px;
-  border-radius: 6px;
-}
-
-/* 4. Animated Priority Meter Bars (Who We Serve Visual Cards) */
-.fg-meter-fill {
-  transform-origin: left center;
-  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-/* 5. Corridor Pulse & SVG Arc Animations */
-@keyframes fg-arc-dash {
-  to {
-    stroke-dashoffset: -44;
-  }
-}
-
-@keyframes fg-node-pulse {
-  0%, 100% {
-    transform: scale(1);
-    opacity: 0.7;
-  }
-  50% {
-    transform: scale(1.5);
-    opacity: 0.15;
-  }
-}
-
+/* 3. Subtle Final CTA Breathing Halo */
 @keyframes fg-halo-breathe {
   0%, 100% {
     transform: scale(0.96);
@@ -1109,17 +999,6 @@ input[type='range'].fg-slider:focus-visible {
   }
 }
 
-.fg-arc-active {
-  stroke-dasharray: 6 5;
-  animation: fg-arc-dash 2.2s linear infinite;
-}
-
-.fg-node-ring {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: fg-node-pulse 2.6s ease-in-out infinite;
-}
-
 .fg-halo-breathe {
   animation: fg-halo-breathe 7s ease-in-out infinite;
 }
@@ -1128,12 +1007,9 @@ input[type='range'].fg-slider:focus-visible {
   .approach-step,
   .approach-step::after,
   .approach-step .step-detail,
-  #process-emblem-rotator,
-  .fg-meter-fill {
+  #process-emblem-rotator {
     transition: none !important;
   }
-  .fg-arc-active,
-  .fg-node-ring,
   .fg-halo-breathe {
     animation: none !important;
   }
