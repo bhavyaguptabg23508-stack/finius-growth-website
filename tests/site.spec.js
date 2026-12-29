@@ -608,6 +608,49 @@ test.describe('Interactive UI States Across All Pages', () => {
     assertNoErrors();
   });
 
+  test('Home interactive visuals: Compounding Lab, Balance-Sheet toggle, and Corridor Map work cleanly', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    const assertNoErrors = trackPageDiagnostics(page);
+
+    await page.goto('/', { waitUntil: 'networkidle' });
+
+    // Compounding Horizon Explorer
+    const total = page.locator('#compound-total');
+    const initialTotal = await total.textContent();
+    await page.locator('.compound-rate-btn[data-compound-rate="15"]').click();
+    await expect(page.locator('.compound-rate-btn[data-compound-rate="15"]')).toHaveAttribute('aria-pressed', 'true');
+    const higherTotal = await total.textContent();
+    expect(higherTotal).not.toBe(initialTotal);
+
+    await page.locator('#compound-capital').fill('10');
+    await page.locator('#compound-capital').dispatchEvent('input');
+    await expect(page.locator('#compound-capital-val')).toHaveText('₹10.0 Cr');
+
+    // Balance-Sheet Separation Toggle
+    const caption = page.locator('#bs-status-caption');
+    await page.locator('#bs-toggle-concentrated').click();
+    await expect(page.locator('#bs-toggle-concentrated')).toHaveAttribute('aria-pressed', 'true');
+    await expect(caption).toContainText('Concentrated');
+    await page.locator('#bs-toggle-separated').click();
+    await expect(caption).toContainText('Separated');
+
+    // Beyond Borders Corridor Map
+    await page.locator('.corridor-btn[data-corridor="uk"]').click();
+    await expect(page.locator('#corridor-kicker')).toHaveText('UK & Europe → India');
+    await page.locator('.corridor-btn[data-corridor="us"]').click();
+    await expect(page.locator('#corridor-kicker')).toHaveText('US & Canada → India');
+
+    // Verify slow & silky rising bar transition duration (> 1s)
+    const barDuration = await page.locator('.approach-step').first().evaluate((el) =>
+      getComputedStyle(el).transitionDuration
+    );
+    expect(barDuration).toContain('1.35s');
+
+    assertNoErrors();
+  });
+
   for (const viewport of VIEWPORTS) {
     test(`Insights topic filters and bounded essay modal work on ${viewport.name}`, async ({ page }) => {
       await page.setViewportSize({ width: viewport.width, height: viewport.height });

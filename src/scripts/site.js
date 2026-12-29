@@ -111,9 +111,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
     const servicesData = {
       'wealth-management': {
         index: '01 / 07',
+        num: '01',
+        badge: 'Core Mandate',
         icon: 'account_balance',
         title: 'Wealth Management',
         desc: 'Holistic oversight of liquid and long-term capital, balancing growth ambition with capital preservation.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><circle cx="40" cy="40" r="30" fill="none" stroke="rgba(230,193,132,0.22)" stroke-width="1.5"/><circle cx="40" cy="40" r="20" fill="none" stroke="rgba(230,193,132,0.55)" stroke-width="2" stroke-dasharray="90 36"/><circle cx="40" cy="40" r="9" fill="rgba(230,193,132,0.2)" stroke="#F4D9A0" stroke-width="1.5"/></svg>',
         points: [
           'Consolidated view of liquidity, reserves, and growth capital',
           'Disciplined risk calibration aligned to your personal horizon',
@@ -122,9 +125,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
       },
       'mutual-funds': {
         index: '02 / 07',
+        num: '02',
+        badge: 'Open Architecture',
         icon: 'monitoring',
         title: 'Mutual Fund Investments',
         desc: 'Research-led mutual fund selection across equity, hybrid, and debt categories tailored to your horizon.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><rect x="12" y="48" width="10" height="20" rx="2" fill="rgba(181,148,91,0.45)"/><rect x="27" y="38" width="10" height="30" rx="2" fill="rgba(181,148,91,0.65)"/><rect x="42" y="26" width="10" height="42" rx="2" fill="#E6C184"/><rect x="57" y="14" width="10" height="54" rx="2" fill="#F4D9A0"/></svg>',
         points: [
           'Open-architecture screening across fund houses and styles',
           'Portfolio overlap checks to keep allocations intentional',
@@ -133,9 +139,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
       },
       'financial-planning': {
         index: '03 / 07',
+        num: '03',
+        badge: 'Roadmap Design',
         icon: 'architecture',
         title: 'Strategic Financial Planning',
         desc: 'Goal-mapped roadmaps connecting cashflows, liquidity events, and milestone funding with precision.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><path d="M12 62 L30 44 L46 50 L68 18" fill="none" stroke="#F4D9A0" stroke-width="2.5" stroke-linecap="round"/><circle cx="12" cy="62" r="4" fill="#B5945B"/><circle cx="30" cy="44" r="4" fill="#E6C184"/><circle cx="46" cy="50" r="4" fill="#E6C184"/><circle cx="68" cy="18" r="5" fill="#F4D9A0"/></svg>',
         points: [
           'Clear mapping of near-term liquidity and long-term goals',
           'Scenario planning around business exits or career transitions',
@@ -144,9 +153,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
       },
       'portfolio-structuring': {
         index: '04 / 07',
+        num: '04',
+        badge: 'Asset Allocation',
         icon: 'pie_chart',
         title: 'Portfolio Structuring',
         desc: 'Intentional asset-class diversification and risk calibration to reduce concentration and overlap.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><circle cx="40" cy="40" r="24" fill="none" stroke="rgba(230,193,132,0.2)" stroke-width="10"/><circle cx="40" cy="40" r="24" fill="none" stroke="#E6C184" stroke-width="10" stroke-dasharray="88 64" transform="rotate(-90 40 40)"/><circle cx="40" cy="40" r="24" fill="none" stroke="#F4D9A0" stroke-width="10" stroke-dasharray="32 120" stroke-dashoffset="-88" transform="rotate(-90 40 40)"/></svg>',
         points: [
           'Strategic asset allocation tailored to drawdown comfort',
           'Periodic rebalancing when market moves shift weights',
@@ -155,9 +167,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
       },
       'wealth-creation': {
         index: '05 / 07',
+        num: '05',
+        badge: 'Compounding',
         icon: 'trending_up',
         title: 'Long-Term Wealth Creation',
         desc: 'Disciplined compounding strategies built to endure market cycles rather than chase short-term noise.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><path d="M10 64 Q 36 58, 50 40 T 70 14" fill="none" stroke="#F4D9A0" stroke-width="2.5" stroke-linecap="round"/><path d="M10 64 Q 36 58, 50 40 T 70 14 L 70 66 L 10 66 Z" fill="rgba(230,193,132,0.14)"/></svg>',
         points: [
           'Behavioural discipline through volatile market phases',
           'Multi-year capital growth anchored in fundamental quality',
@@ -166,9 +181,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
       },
       'nri-oci': {
         index: '06 / 07',
+        num: '06',
+        badge: 'Cross-Border',
         icon: 'public',
         title: 'NRI & OCI Investment Solutions',
         desc: 'Compliant, thoughtfully structured Indian investment pathways for Non-Resident Indians and OCIs.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><circle cx="40" cy="40" r="26" fill="none" stroke="rgba(230,193,132,0.45)" stroke-width="1.5"/><ellipse cx="40" cy="40" rx="12" ry="26" fill="none" stroke="rgba(230,193,132,0.35)" stroke-width="1.2"/><line x1="14" y1="40" x2="66" y2="40" stroke="rgba(230,193,132,0.35)" stroke-width="1.2"/><circle cx="52" cy="30" r="3.5" fill="#F4D9A0"/><circle cx="28" cy="48" r="3.5" fill="#E6C184"/></svg>',
         points: [
           'Guidance across NRE, NRO, and compliant Indian fund routes',
           'Cross-border clarity aligned with global residency goals',
@@ -177,9 +195,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
       },
       'family-wealth': {
         index: '07 / 07',
+        num: '07',
+        badge: 'Stewardship',
         icon: 'diversity_3',
         title: 'Family Wealth Planning',
         desc: 'Coordinated multi-generational frameworks for shared family goals, education reserves, and purposeful legacy stewardship.',
+        visual: '<svg viewBox="0 0 80 80" class="w-full h-full"><polygon points="40,12 64,26 64,54 40,68 16,54 16,26" fill="rgba(230,193,132,0.08)" stroke="rgba(230,193,132,0.6)" stroke-width="1.5"/><polygon points="40,26 52,33 52,47 40,54 28,47 28,33" fill="rgba(244,217,160,0.18)" stroke="#F4D9A0" stroke-width="1.5"/></svg>',
         points: [
           'Unified family balance-sheet visibility across generations',
           'Dedicated education, milestone, and legacy reserves',
@@ -193,6 +214,9 @@ import { initGoldenOrbit } from './golden-orbit.js';
     const detailTitle = document.getElementById('service-detail-title');
     const detailDesc = document.getElementById('service-detail-desc');
     const detailPoints = document.getElementById('service-detail-points');
+    const detailWatermark = document.getElementById('service-detail-watermark');
+    const detailBadge = document.getElementById('service-detail-badge');
+    const detailVisual = document.getElementById('service-detail-visual');
 
     // Preserve exact inactive bg token per page ('bg-light-primary/85' on Home vs 'bg-dark-surface' on What We Do)
     const inactiveBgClass = Array.from(serviceTabs).some((t) =>
@@ -235,13 +259,16 @@ import { initGoldenOrbit } from './golden-orbit.js';
         if (detailIndex) detailIndex.textContent = item.index;
         if (detailTitle) detailTitle.textContent = item.title;
         if (detailDesc) detailDesc.textContent = item.desc;
+        if (detailWatermark && item.num) detailWatermark.textContent = item.num;
+        if (detailBadge && item.badge) detailBadge.textContent = item.badge;
+        if (detailVisual && item.visual) detailVisual.innerHTML = item.visual;
         if (detailPoints) {
           detailPoints.replaceChildren(
             ...item.points.map((pt) => {
               const li = document.createElement('li');
-              li.className = 'flex items-start gap-gutter-sm';
+              li.className = 'flex items-center gap-gutter-sm bg-white/[0.03] border border-dark-outline-variant/80 rounded-xl px-4 py-3';
               const bullet = document.createElement('span');
-              bullet.className = 'w-1.5 h-1.5 bg-gold rotate-45 mt-2 shrink-0';
+              bullet.className = 'w-1.5 h-1.5 bg-gold rotate-45 shrink-0';
               bullet.setAttribute('aria-hidden', 'true');
               const text = document.createElement('span');
               text.textContent = pt;
@@ -1021,6 +1048,251 @@ import { initGoldenOrbit } from './golden-orbit.js';
         // Ignore storage errors in restricted environments
       }
       syncThemeAssets(isDark);
+    });
+  }
+
+  // 14. Cursor-tracking Gold Spotlight on Bento & Feature Cards
+  if (window.matchMedia('(pointer: fine)').matches) {
+    document.querySelectorAll('.fg-spotlight').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${(e.clientX - rect.left).toFixed(1)}px`);
+        card.style.setProperty('--my', `${(e.clientY - rect.top).toFixed(1)}px`);
+      });
+    });
+  }
+
+  // 15. Interactive Compounding Horizon Explorer (Home)
+  const capInput = document.getElementById('compound-capital');
+  const yrInput = document.getElementById('compound-years');
+  const rateBtns = document.querySelectorAll('.compound-rate-btn');
+  if (capInput && yrInput) {
+    let activeRate = 12;
+    const capValEl = document.getElementById('compound-capital-val');
+    const yrValEl = document.getElementById('compound-years-val');
+    const totalEl = document.getElementById('compound-total');
+    const multEl = document.getElementById('compound-multiple');
+    const deltaEl = document.getElementById('compound-delta');
+    const linePath = document.getElementById('compound-line');
+    const areaPath = document.getElementById('compound-area');
+    const basePath = document.getElementById('compound-base-line');
+    const endDot = document.getElementById('compound-end-dot');
+    const endRing = document.getElementById('compound-end-ring');
+    const midLabel = document.getElementById('compound-mid-label');
+    const endLabel = document.getElementById('compound-end-label');
+
+    const syncSliderCss = (el) => {
+      el.style.setProperty('--attr-min', el.min || '0');
+      el.style.setProperty('--attr-max', el.max || '100');
+      el.style.setProperty('--control-value', el.value);
+    };
+
+    const formatCr = (val) => {
+      if (val >= 100) return `₹${val.toFixed(0)} Cr`;
+      return `₹${val.toFixed(1)} Cr`;
+    };
+
+    const renderCompoundChart = () => {
+      syncSliderCss(capInput);
+      syncSliderCss(yrInput);
+
+      const cap = parseFloat(capInput.value);
+      const yrs = parseInt(yrInput.value, 10);
+      const r = activeRate / 100;
+      const idleR = 0.04;
+
+      capInput.setAttribute('aria-valuetext', `₹${cap.toFixed(1)} Crore`);
+      yrInput.setAttribute('aria-valuetext', `${yrs} Years`);
+      if (capValEl) capValEl.textContent = `₹${cap.toFixed(1)} Cr`;
+      if (yrValEl) yrValEl.textContent = `${yrs} Years`;
+
+      const finalVal = cap * Math.pow(1 + r, yrs);
+      const idleVal = cap * Math.pow(1 + idleR, yrs);
+      const mult = finalVal / cap;
+      const delta = Math.max(0, finalVal - idleVal);
+
+      if (totalEl) totalEl.textContent = formatCr(finalVal);
+      if (multEl) multEl.textContent = `${mult.toFixed(1)}×`;
+      if (deltaEl) deltaEl.textContent = `+${formatCr(delta)}`;
+      if (midLabel) midLabel.textContent = `YEAR ${Math.round(yrs / 2)}`;
+      if (endLabel) endLabel.textContent = `YEAR ${yrs}`;
+
+      // Map values to SVG coordinates (x: 10..585, y: 205..20)
+      const xMin = 10;
+      const xMax = 585;
+      const yBottom = 205;
+      const yTop = 20;
+      const yMaxVal = Math.max(finalVal, idleVal) * 1.08;
+
+      const pts = [];
+      const basePts = [];
+      const steps = 40;
+      for (let i = 0; i <= steps; i++) {
+        const t = (i / steps) * yrs;
+        const x = xMin + (i / steps) * (xMax - xMin);
+        const v = cap * Math.pow(1 + r, t);
+        const bv = cap * Math.pow(1 + idleR, t);
+        const y = yBottom - ((v / yMaxVal) * (yBottom - yTop));
+        const by = yBottom - ((bv / yMaxVal) * (yBottom - yTop));
+        pts.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+        basePts.push(`${x.toFixed(1)},${by.toFixed(1)}`);
+      }
+
+      const dLine = `M ${pts.join(' L ')}`;
+      const dArea = `${dLine} L ${xMax},${yBottom} L ${xMin},${yBottom} Z`;
+      const dBase = `M ${basePts.join(' L ')}`;
+
+      if (linePath) linePath.setAttribute('d', dLine);
+      if (areaPath) areaPath.setAttribute('d', dArea);
+      if (basePath) basePath.setAttribute('d', dBase);
+
+      const last = pts[pts.length - 1].split(',');
+      if (endDot) {
+        endDot.setAttribute('cx', last[0]);
+        endDot.setAttribute('cy', last[1]);
+      }
+      if (endRing) {
+        endRing.setAttribute('cx', last[0]);
+        endRing.setAttribute('cy', last[1]);
+      }
+    };
+
+    capInput.addEventListener('input', renderCompoundChart);
+    yrInput.addEventListener('input', renderCompoundChart);
+    rateBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeRate = parseInt(btn.getAttribute('data-compound-rate') || '12', 10);
+        rateBtns.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.classList.toggle('bg-gold', active);
+          b.classList.toggle('border-gold-light', active);
+          b.classList.toggle('text-light-primary', active);
+          b.classList.toggle('border-dark-outline-variant', !active);
+          b.classList.toggle('text-dark-on-surface-variant', !active);
+        });
+        renderCompoundChart();
+      });
+    });
+
+    renderCompoundChart();
+  }
+
+  // 16. Interactive Balance-Sheet Separation Toggle (Home Bento)
+  const bsConc = document.getElementById('bs-toggle-concentrated');
+  const bsSep = document.getElementById('bs-toggle-separated');
+  if (bsConc && bsSep) {
+    const nodeBiz = document.getElementById('bs-node-biz');
+    const nodeFamily = document.getElementById('bs-node-family');
+    const labelBiz = document.getElementById('bs-label-biz');
+    const labelCore = document.getElementById('bs-label-core');
+    const labelFamily = document.getElementById('bs-label-family');
+    const labelRisk = document.getElementById('bs-label-risk');
+    const connectors = document.getElementById('bs-connectors');
+    const riskHalo = document.getElementById('bs-risk-halo');
+    const caption = document.getElementById('bs-status-caption');
+
+    const setBalanceState = (isSeparated) => {
+      bsSep.setAttribute('aria-pressed', isSeparated ? 'true' : 'false');
+      bsConc.setAttribute('aria-pressed', isSeparated ? 'false' : 'true');
+
+      bsSep.classList.toggle('bg-gold', isSeparated);
+      bsSep.classList.toggle('text-light-primary', isSeparated);
+      bsSep.classList.toggle('text-dark-on-surface-variant', !isSeparated);
+
+      bsConc.classList.toggle('bg-gold', !isSeparated);
+      bsConc.classList.toggle('text-light-primary', !isSeparated);
+      bsConc.classList.toggle('text-dark-on-surface-variant', isSeparated);
+
+      if (nodeBiz) nodeBiz.style.transform = isSeparated ? 'translate(0px, 0px)' : 'translate(148px, 0px)';
+      if (nodeFamily) nodeFamily.style.transform = isSeparated ? 'translate(0px, 0px)' : 'translate(-148px, 0px)';
+      if (labelBiz) labelBiz.style.opacity = isSeparated ? '1' : '0';
+      if (labelCore) labelCore.style.opacity = isSeparated ? '1' : '0';
+      if (labelFamily) labelFamily.style.opacity = isSeparated ? '1' : '0';
+      if (labelRisk) labelRisk.style.opacity = isSeparated ? '0' : '1';
+      if (connectors) connectors.style.opacity = isSeparated ? '1' : '0';
+      if (riskHalo) riskHalo.style.opacity = isSeparated ? '0' : '1';
+      if (caption) {
+        caption.textContent = isSeparated
+          ? 'Separated: Personal milestones stay insulated from business cycles.'
+          : 'Concentrated: One industry downturn risks your company, reserves, and legacy at once.';
+        caption.classList.toggle('text-champagne-gold', isSeparated);
+        caption.classList.toggle('text-[#FFB4AB]', !isSeparated);
+      }
+    };
+
+    bsConc.addEventListener('click', () => setBalanceState(false));
+    bsSep.addEventListener('click', () => setBalanceState(true));
+  }
+
+  // 17. Interactive Beyond Borders Corridor Map (Home)
+  const corridorBtns = document.querySelectorAll('.corridor-btn');
+  if (corridorBtns.length > 0) {
+    const corridors = {
+      uae: {
+        kicker: 'UAE & Gulf → India',
+        title: 'NRE & NRO Direct Compounding',
+        c1: 'Repatriable NRE',
+        c2: 'Remote KYC',
+      },
+      uk: {
+        kicker: 'UK & Europe → India',
+        title: 'Cross-Border Residency Alignment',
+        c1: 'FEMA-Compliant',
+        c2: 'Time-Zone Reviews',
+      },
+      sg: {
+        kicker: 'Singapore & APAC → India',
+        title: 'Unified Multi-Currency Growth',
+        c1: 'Liquid India Core',
+        c2: 'Family Governance',
+      },
+      us: {
+        kicker: 'US & Canada → India',
+        title: 'Structured Compliant Pathways',
+        c1: 'Selected AMCs',
+        c2: 'Repatriation Clarity',
+      },
+    };
+
+    const cKicker = document.getElementById('corridor-kicker');
+    const cTitle = document.getElementById('corridor-title');
+    const cChip1 = document.getElementById('corridor-chip-1');
+    const cChip2 = document.getElementById('corridor-chip-2');
+
+    corridorBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-corridor');
+        const info = key ? corridors[key] : null;
+        if (!info) return;
+
+        corridorBtns.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute('aria-selected', active ? 'true' : 'false');
+          b.classList.toggle('bg-gold', active);
+          b.classList.toggle('border-gold-light', active);
+          b.classList.toggle('text-light-primary', active);
+          b.classList.toggle('bg-light-surface', !active);
+          b.classList.toggle('border-light-outline-variant', !active);
+          b.classList.toggle('dark:bg-dark-surface-container', !active);
+          b.classList.toggle('dark:text-dark-on-surface', !active);
+          b.classList.toggle('dark:border-dark-outline-variant', !active);
+        });
+
+        ['uae', 'uk', 'sg', 'us'].forEach((id) => {
+          const arc = document.getElementById(`arc-${id}`);
+          if (!arc) return;
+          const active = id === key;
+          arc.setAttribute('stroke', active ? '#F4D9A0' : 'rgba(230,193,132,0.22)');
+          arc.setAttribute('stroke-width', active ? '2.5' : '1.5');
+          arc.classList.toggle('fg-arc-active', active);
+        });
+
+        if (cKicker) cKicker.textContent = info.kicker;
+        if (cTitle) cTitle.textContent = info.title;
+        if (cChip1) cChip1.textContent = info.c1;
+        if (cChip2) cChip2.textContent = info.c2;
+      });
     });
   }
 })();
