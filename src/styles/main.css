@@ -1016,4 +1016,96 @@ html.dark .approach-step[aria-pressed='true'] {
   .fg-spotlight::before {
     display: none;
   }
+  .fg-overlap-sheet {
+    position: relative !important;
+    transform: none !important;
+  }
+}
+
+/* 4. 360 ONE-Style Overlapping Stacked Section Sheets */
+.fg-overlap-sheet {
+  position: relative;
+  z-index: var(--sheet-z, 12);
+  margin-top: -24px;
+  border-radius: 24px 24px 0 0;
+  border-top: 1px solid rgba(181, 148, 91, 0.34);
+  box-shadow: 0 -16px 40px rgba(30, 32, 27, 0.1);
+  padding-bottom: calc(4rem + 24px);
+}
+
+.fg-overlap-sheet.fg-overlap-band {
+  padding-bottom: 24px;
+}
+
+html.dark .fg-overlap-sheet {
+  border-top-color: rgba(230, 193, 132, 0.28);
+  box-shadow: 0 -22px 56px rgba(0, 0, 0, 0.68);
+}
+
+/* Subtle gold notch handle accent centered along the top edge of overlapping sheets */
+.fg-overlap-sheet::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(181, 148, 91, 0.55),
+    transparent
+  );
+  pointer-events: none;
+}
+
+html.dark .fg-overlap-sheet::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(230, 193, 132, 0.5),
+    transparent
+  );
+}
+
+.fg-overlap-sheet.fg-overlap-band::before {
+  display: none;
+}
+
+/* Subtle darkening scrim only in Dark Mode as the next sheet slides over the pinned sheet */
+.fg-overlap-sheet::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(10, 10, 10, 1);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 30;
+  transition: opacity 150ms linear;
+}
+
+html.dark .fg-overlap-sheet::after {
+  opacity: var(--sheet-dim, 0);
+}
+
+@media (min-width: 1024px) {
+  .fg-overlap-sheet {
+    position: sticky;
+    top: var(--fg-sticky-top, 0px);
+    margin-top: -40px;
+    border-radius: 40px 40px 0 0;
+    padding-bottom: calc(6rem + 40px);
+    overflow-x: clip;
+  }
+
+  .fg-overlap-sheet.fg-overlap-band {
+    padding-bottom: 40px;
+  }
+
+  .fg-overlap-sheet:last-of-type {
+    padding-bottom: calc(8rem + 40px);
+  }
 }

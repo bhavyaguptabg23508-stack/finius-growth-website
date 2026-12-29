@@ -1061,4 +1061,61 @@ import { initGoldenOrbit } from './golden-orbit.js';
       });
     });
   }
+
+  // 15. 360 ONE-Style Overlapping Sheets — Dynamic Sticky Offset & Cover Scrim
+  const overlapSheets = Array.from(document.querySelectorAll('.fg-overlap-sheet'));
+  const reduceMotionOverlap =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (overlapSheets.length > 0 && !reduceMotionOverlap) {
+    const syncStickyOffsets = () => {
+      const vh = window.innerHeight;
+      overlapSheets.forEach((sheet) => {
+        const offset = Math.min(0, vh - sheet.offsetHeight);
+        sheet.style.setProperty('--fg-sticky-top', `${offset.toFixed(1)}px`);
+      });
+    };
+
+    const syncOverlapDepth = () => {
+      if (window.innerWidth < 1024) {
+        overlapSheets.forEach((sheet) => sheet.style.setProperty('--sheet-dim', '0'));
+        return;
+      }
+      const vh = window.innerHeight;
+      overlapSheets.forEach((sheet, idx) => {
+        const next = overlapSheets[idx + 1];
+        if (!next) {
+          sheet.style.setProperty('--sheet-dim', '0');
+          return;
+        }
+        const nextTop = next.getBoundingClientRect().top;
+        // Fade gently darker (max 0.18) only once the next rounded sheet covers past 72% of viewport height
+        const progress = Math.min(1, Math.max(0, (vh * 0.72 - nextTop) / (vh * 0.72)));
+        sheet.style.setProperty('--sheet-dim', (progress * 0.18).toFixed(3));
+      });
+    };
+
+    syncStickyOffsets();
+    syncOverlapDepth();
+
+    window.addEventListener('resize', () => {
+      syncStickyOffsets();
+      syncOverlapDepth();
+    }, { passive: true });
+
+    let overlapRaf = null;
+    window.addEventListener('scroll', () => {
+      if (overlapRaf) return;
+      overlapRaf = requestAnimationFrame(() => {
+        overlapRaf = null;
+        syncOverlapDepth();
+      });
+    }, { passive: true });
+
+    if ('ResizeObserver' in window) {
+      const ro = new ResizeObserver(syncStickyOffsets);
+      overlapSheets.forEach((sheet) => ro.observe(sheet));
+    }
+  }
 })();
