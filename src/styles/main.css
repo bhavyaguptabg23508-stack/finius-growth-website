@@ -1093,20 +1093,19 @@ html.dark .fg-overlap-sheet::after {
 
 @media (min-width: 1024px) {
   .fg-overlap-sheet {
-    position: sticky;
-    top: var(--fg-sticky-top, 0px);
+    position: relative;
     margin-top: -40px;
     border-radius: 40px 40px 0 0;
-    padding-bottom: calc(6rem + 40px);
+    padding-bottom: calc(5.5rem + 40px);
     overflow-x: clip;
   }
 
   .fg-overlap-sheet.fg-overlap-band {
-    padding-bottom: 40px;
+    padding-bottom: 44px;
   }
 
   .fg-overlap-sheet:last-of-type {
-    padding-bottom: calc(8rem + 40px);
+    padding-bottom: calc(6rem + 40px);
   }
 }
 

@@ -476,9 +476,12 @@ import { initGoldenOrbit } from './golden-orbit.js';
           const active = f === btn;
           f.setAttribute('aria-selected', active ? 'true' : 'false');
           f.classList.toggle('bg-gold', active);
+          f.classList.toggle('text-light-primary', active);
           f.classList.toggle('border-gold-light', active);
-          f.classList.toggle('bg-light-surface-container-lowest', !active);
-          f.classList.toggle('border-light-outline-variant', !active);
+          f.classList.toggle('bg-transparent', !active);
+          f.classList.toggle('border-light-primary/20', !active);
+          f.classList.toggle('dark:text-dark-on-surface', !active);
+          f.classList.toggle('dark:border-white/20', !active);
         });
 
         cards.forEach((card) => {
@@ -657,9 +660,9 @@ import { initGoldenOrbit } from './golden-orbit.js';
       pill.classList.toggle('bg-gold', active);
       pill.classList.toggle('text-light-primary', active);
       pill.classList.toggle('border-gold-light', active);
-      pill.classList.toggle('bg-dark-surface-container', !active);
-      pill.classList.toggle('text-dark-on-surface-variant', !active);
-      pill.classList.toggle('border-dark-outline-variant', !active);
+      pill.classList.toggle('bg-white/[0.04]', !active);
+      pill.classList.toggle('text-dark-on-surface/80', !active);
+      pill.classList.toggle('border-white/20', !active);
     });
   };
 
@@ -865,6 +868,10 @@ import { initGoldenOrbit } from './golden-orbit.js';
         (child) =>
           child.tagName !== 'SCRIPT' &&
           !child.classList.contains('hidden') &&
+          !child.classList.contains('fg-watermark') &&
+          !child.classList.contains('fg-watermark-light') &&
+          !child.classList.contains('fg-grain-layer') &&
+          child.getAttribute('aria-hidden') !== 'true' &&
           child.offsetParent !== null
       );
       if (children.length < 2 || children.length > 8) return;
@@ -1063,60 +1070,8 @@ import { initGoldenOrbit } from './golden-orbit.js';
     });
   }
 
-  // 15. 360 ONE-Style Overlapping Sheets — Dynamic Sticky Offset & Cover Scrim
-  const overlapSheets = Array.from(document.querySelectorAll('.fg-overlap-sheet'));
-  const reduceMotionOverlap =
-    typeof window.matchMedia === 'function' &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  if (overlapSheets.length > 0 && !reduceMotionOverlap) {
-    const syncStickyOffsets = () => {
-      const vh = window.innerHeight;
-      overlapSheets.forEach((sheet) => {
-        const offset = Math.min(0, vh - sheet.offsetHeight);
-        sheet.style.setProperty('--fg-sticky-top', `${offset.toFixed(1)}px`);
-      });
-    };
-
-    const syncOverlapDepth = () => {
-      if (window.innerWidth < 1024) {
-        overlapSheets.forEach((sheet) => sheet.style.setProperty('--sheet-dim', '0'));
-        return;
-      }
-      const vh = window.innerHeight;
-      overlapSheets.forEach((sheet, idx) => {
-        const next = overlapSheets[idx + 1];
-        if (!next) {
-          sheet.style.setProperty('--sheet-dim', '0');
-          return;
-        }
-        const nextTop = next.getBoundingClientRect().top;
-        // Fade gently darker (max 0.18) only once the next rounded sheet covers past 72% of viewport height
-        const progress = Math.min(1, Math.max(0, (vh * 0.72 - nextTop) / (vh * 0.72)));
-        sheet.style.setProperty('--sheet-dim', (progress * 0.18).toFixed(3));
-      });
-    };
-
-    syncStickyOffsets();
-    syncOverlapDepth();
-
-    window.addEventListener('resize', () => {
-      syncStickyOffsets();
-      syncOverlapDepth();
-    }, { passive: true });
-
-    let overlapRaf = null;
-    window.addEventListener('scroll', () => {
-      if (overlapRaf) return;
-      overlapRaf = requestAnimationFrame(() => {
-        overlapRaf = null;
-        syncOverlapDepth();
-      });
-    }, { passive: true });
-
-    if ('ResizeObserver' in window) {
-      const ro = new ResizeObserver(syncStickyOffsets);
-      overlapSheets.forEach((sheet) => ro.observe(sheet));
-    }
-  }
+  // 15. 360 ONE-Style Overlapping Sheets (natural flow with rounded top shoulders)
+  // Keeping position: relative guarantees zero sticky-trapping on tall sections,
+  // anchors, keyboard Tab focus, and thin conversion bands while preserving the
+  // rounded layered deck silhouette across every page.
 })();
