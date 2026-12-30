@@ -897,7 +897,7 @@ html.dark .orbit-scene-step.active {
   opacity: 1;
 }
 
-.fg-spotlight > :not(.fg-watermark) {
+.fg-spotlight > :not(.fg-watermark):not(.fg-watermark-light):not(.fg-grain-layer) {
   position: relative;
   z-index: 2;
 }
@@ -1108,4 +1108,255 @@ html.dark .fg-overlap-sheet::after {
   .fg-overlap-sheet:last-of-type {
     padding-bottom: calc(8rem + 40px);
   }
+}
+
+/* =====================================================================
+   5. EDITORIAL FLUTED GLASS, FILM GRAIN, DIAGONAL MASKS & OPEN CANVAS
+   (Inspired by Chris Misterek's 6 Design Tips + Reference Photo)
+   ===================================================================== */
+
+/* Tactile vertical fluted/reeded glass background with warm amber-gold edge light */
+.fg-fluted-glass {
+  position: relative;
+  background-color: #13110D;
+  background-image:
+    radial-gradient(ellipse 38% 90% at 100% 50%, rgba(181, 148, 91, 0.34), rgba(117, 90, 39, 0.14) 45%, transparent 72%),
+    radial-gradient(ellipse 52% 65% at 0% 10%, rgba(230, 193, 132, 0.08), transparent 65%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.048) 0px,
+      rgba(255, 255, 255, 0.012) 14px,
+      rgba(0, 0, 0, 0.24) 26px,
+      rgba(0, 0, 0, 0.32) 32px
+    );
+  overflow: hidden;
+}
+
+.fg-fluted-light {
+  position: relative;
+  background-color: #F8F7F2;
+  background-image:
+    radial-gradient(ellipse 40% 75% at 96% 48%, rgba(230, 193, 132, 0.22), transparent 70%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(181, 148, 91, 0.055) 0px,
+      rgba(255, 255, 255, 0.28) 18px,
+      rgba(181, 148, 91, 0.025) 36px,
+      rgba(30, 32, 27, 0.02) 44px
+    );
+}
+
+html.dark main > section.fg-fluted-light,
+html.dark .fg-fluted-light {
+  background-color: #0E0C09;
+  background-size: auto !important;
+  background-image:
+    radial-gradient(ellipse 40% 85% at 100% 50%, rgba(181, 148, 91, 0.3), rgba(117, 90, 39, 0.1) 45%, transparent 70%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.045) 0px,
+      rgba(255, 255, 255, 0.01) 14px,
+      rgba(0, 0, 0, 0.22) 26px,
+      rgba(0, 0, 0, 0.3) 32px
+    );
+}
+
+/* Subtle inline-SVG film grain (zero external requests) */
+.fg-grain {
+  position: relative;
+}
+
+.fg-grain-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  mix-blend-mode: overlay;
+  z-index: 1;
+}
+
+/* Sculptural Diagonal Photo Showcase (rhyming with reference photo) */
+.fg-diag-showcase {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.fg-diag-photo-mask {
+  border-radius: 28px;
+  overflow: hidden;
+  position: relative;
+}
+
+.fg-diag-photo-mask::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(128deg, rgba(19, 17, 13, 0.45) 0%, transparent 46%, rgba(19, 17, 13, 0.25) 100%);
+}
+
+/* Frosted Glassmorphic Diagonal Callout Prism */
+.fg-glass-prism {
+  background: linear-gradient(
+    145deg,
+    rgba(248, 247, 242, 0.78) 0%,
+    rgba(233, 231, 224, 0.56) 100%
+  );
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    0 20px 44px rgba(10, 10, 10, 0.26),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  color: #1B1C19;
+}
+
+html.dark .fg-glass-prism {
+  background: linear-gradient(
+    145deg,
+    rgba(248, 247, 242, 0.16) 0%,
+    rgba(230, 193, 132, 0.08) 100%
+  );
+  border: 1px solid rgba(244, 217, 160, 0.34);
+  box-shadow:
+    0 20px 48px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #F2F1EC;
+}
+
+.fg-glass-wedge-clip {
+  clip-path: polygon(46% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Open Editorial Hairline Row (No Heavy Boxes) */
+.fg-open-row {
+  position: relative;
+  background: transparent;
+  border-bottom: 1px solid rgba(30, 32, 27, 0.14);
+  transition: border-color 320ms ease, padding-left 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark .fg-open-row {
+  border-bottom-color: rgba(242, 241, 236, 0.14);
+}
+
+.fg-open-row:hover {
+  border-bottom-color: rgba(181, 148, 91, 0.78);
+}
+
+html.dark .fg-open-row:hover {
+  border-bottom-color: rgba(230, 193, 132, 0.72);
+}
+
+/* Open-Canvas Hairline Service List (Home #what-we-do) */
+.open-service-list .service-tab {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(30, 32, 27, 0.14) !important;
+  border-radius: 0 !important;
+  padding-inline: 0.25rem !important;
+  padding-block: 1.05rem !important;
+  box-shadow: none !important;
+  outline: none !important;
+  opacity: 0.5;
+  transition: opacity 260ms ease, border-color 260ms ease, transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark .open-service-list .service-tab {
+  border-bottom-color: rgba(242, 241, 236, 0.14) !important;
+}
+
+.open-service-list .service-tab:hover {
+  opacity: 0.88;
+  border-bottom-color: rgba(181, 148, 91, 0.6) !important;
+  transform: translateX(4px);
+}
+
+.open-service-list .service-tab[aria-selected='true'] {
+  opacity: 1;
+  border-bottom-color: #B5945B !important;
+  transform: translateX(6px);
+}
+
+.open-service-list .service-tab .font-title {
+  color: #1B1C19 !important;
+}
+
+html.dark .open-service-list .service-tab .font-title {
+  color: #F2F1EC !important;
+}
+
+.open-service-list .service-tab .font-label {
+  color: #755A27 !important;
+}
+
+html.dark .open-service-list .service-tab .font-label {
+  color: #E6C184 !important;
+}
+
+.open-service-list .service-tab .material-symbols-outlined {
+  color: #755A27 !important;
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark .open-service-list .service-tab .material-symbols-outlined {
+  color: #E6C184 !important;
+}
+
+.open-service-list .service-tab[aria-selected='true'] .material-symbols-outlined {
+  transform: translateX(4px);
+}
+
+/* Open Editorial Seal-Arrow CTA Link (replaces bulky boxed buttons) */
+.fg-open-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(181, 148, 91, 0.55);
+  transition: border-color 280ms ease, gap 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fg-open-cta:hover {
+  border-bottom-color: #E6C184;
+  gap: 1.2rem;
+}
+
+.fg-open-cta-seal {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(181, 148, 91, 0.7);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 260ms ease, color 260ms ease, transform 260ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 260ms ease;
+}
+
+.fg-open-cta:hover .fg-open-cta-seal {
+  background-color: #B5945B;
+  color: #1E201B;
+  transform: scale(1.08);
+  box-shadow: 0 0 18px rgba(230, 193, 132, 0.42);
+}
+
+/* Keep light-mode fluted-glass section readable without overriding dark-mode grid */
+html.dark #our-philosophy.fg-fluted-glass,
+html.dark .fg-fluted-glass {
+  background-color: #0E0C09 !important;
+  background-size: auto !important;
+  background-image:
+    radial-gradient(ellipse 38% 92% at 100% 50%, rgba(181, 148, 91, 0.34), rgba(117, 90, 39, 0.14) 45%, transparent 72%),
+    radial-gradient(ellipse 52% 65% at 0% 10%, rgba(230, 193, 132, 0.08), transparent 65%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.048) 0px,
+      rgba(255, 255, 255, 0.012) 14px,
+      rgba(0, 0, 0, 0.24) 26px,
+      rgba(0, 0, 0, 0.32) 32px
+    ) !important;
 }

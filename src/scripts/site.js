@@ -234,6 +234,7 @@ import { initGoldenOrbit } from './golden-orbit.js';
         serviceTabs.forEach((t) => {
           const active = t === tab;
           t.setAttribute('aria-selected', active ? 'true' : 'false');
+          if (t.closest('.open-service-list')) return;
           t.classList.toggle('border-gold', active);
           t.classList.toggle('bg-light-primary', active);
           t.classList.toggle('border-dark-outline-variant', !active);
