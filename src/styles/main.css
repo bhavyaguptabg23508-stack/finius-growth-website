@@ -1114,20 +1114,11 @@ html.dark .fg-overlap-sheet::after {
    (Inspired by Chris Misterek's 6 Design Tips + Reference Photo)
    ===================================================================== */
 
-/* Tactile vertical fluted/reeded glass background with warm amber-gold edge light */
+/* Tactile vertical fluted/reeded glass background — cold obsidian black base */
 .fg-fluted-glass {
   position: relative;
-  background-color: #13110D;
-  background-image:
-    radial-gradient(ellipse 38% 90% at 100% 50%, rgba(181, 148, 91, 0.34), rgba(117, 90, 39, 0.14) 45%, transparent 72%),
-    radial-gradient(ellipse 52% 65% at 0% 10%, rgba(230, 193, 132, 0.08), transparent 65%),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.048) 0px,
-      rgba(255, 255, 255, 0.012) 14px,
-      rgba(0, 0, 0, 0.24) 26px,
-      rgba(0, 0, 0, 0.32) 32px
-    );
+  background-color: #070707;
+  background-image: none;
   overflow: hidden;
 }
 
@@ -1343,30 +1334,22 @@ html.dark .open-service-list .service-tab .material-symbols-outlined {
   box-shadow: 0 0 18px rgba(230, 193, 132, 0.42);
 }
 
-/* Keep light-mode fluted-glass section readable without overriding dark-mode grid */
+/* Keep fluted-glass sections pure cold obsidian in Dark Mode (no 64px grid tiling or navy wash) */
 html.dark #our-philosophy.fg-fluted-glass,
-html.dark .fg-fluted-glass {
-  background-color: #0E0C09 !important;
+html.dark .fg-fluted-glass,
+html.dark .fg-fluted-glass.midnight-navy-bridge {
+  background-color: #070707 !important;
   background-size: auto !important;
-  background-image:
-    radial-gradient(ellipse 38% 92% at 100% 50%, rgba(181, 148, 91, 0.34), rgba(117, 90, 39, 0.14) 45%, transparent 72%),
-    radial-gradient(ellipse 52% 65% at 0% 10%, rgba(230, 193, 132, 0.08), transparent 65%),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.048) 0px,
-      rgba(255, 255, 255, 0.012) 14px,
-      rgba(0, 0, 0, 0.24) 26px,
-      rgba(0, 0, 0, 0.32) 32px
-    ) !important;
+  background-image: none !important;
 }
 
 /* =====================================================================
-   6. VARIABLE-SHAPE GRADIENT GLASS BORDER MASK (Beyond Borders)
-   Smooth organic contour framing the city skyline in Light & Dark Mode
+   6. ORGANIC MASKED FLUTED GLASS — COLD OBSIDIAN BLACK + LOGO GOLD
+   Shared across ALL glass-painted sections & bands in Light & Dark Mode
    ===================================================================== */
 .fg-organic-fluted-section {
   position: relative;
-  background-color: #0F0D0A;
+  background-color: #070707;
   background-image: none;
   overflow: hidden;
   color: #F2F1EC;
@@ -1374,7 +1357,7 @@ html.dark .fg-fluted-glass {
 
 html.dark main > section.fg-organic-fluted-section,
 html.dark .fg-organic-fluted-section {
-  background-color: #0F0D0A !important;
+  background-color: #070707 !important;
   background-image: none !important;
   background-size: auto !important;
 }
@@ -1385,65 +1368,64 @@ html.dark .fg-organic-fluted-section {
   pointer-events: none;
   z-index: 0;
   background-image:
-    /* Primary champagne-gold glow blooming behind the right city skyline */
+    /* Crisp champagne-gold edge rim (restrained, zero muddy brown fill) */
     radial-gradient(
-      ellipse 38% 72% at 88% 48%,
-      rgba(244, 217, 160, 0.44) 0%,
-      rgba(230, 193, 132, 0.34) 26%,
-      rgba(181, 148, 91, 0.24) 52%,
-      rgba(117, 90, 39, 0.12) 72%,
-      transparent 88%
+      ellipse 34% 66% at 92% 48%,
+      rgba(244, 217, 160, 0.24) 0%,
+      rgba(230, 193, 132, 0.14) 28%,
+      rgba(181, 148, 91, 0.06) 56%,
+      transparent 78%
     ),
-    /* Secondary warm alabaster refraction hugging the bottom contour */
+    /* Cool smoked-silver alabaster refraction keeping glass black-toned */
     radial-gradient(
-      ellipse 46% 54% at 62% 96%,
-      rgba(242, 241, 236, 0.22) 0%,
-      rgba(230, 193, 132, 0.16) 40%,
-      transparent 76%
+      ellipse 44% 52% at 64% 96%,
+      rgba(242, 241, 236, 0.13) 0%,
+      rgba(200, 200, 196, 0.06) 42%,
+      transparent 74%
     ),
-    /* Crisp architectural vertical fluted-glass ridges */
+    /* Glossy jet-black architectural vertical fluted-glass ridges */
     repeating-linear-gradient(
       90deg,
-      rgba(244, 217, 160, 0.13) 0px,
-      rgba(255, 255, 255, 0.055) 7px,
-      rgba(255, 255, 255, 0.01) 16px,
-      rgba(0, 0, 0, 0.42) 28px,
-      rgba(0, 0, 0, 0.56) 34px
+      rgba(255, 255, 255, 0.075) 0px,
+      rgba(244, 217, 160, 0.032) 7px,
+      rgba(255, 255, 255, 0.008) 15px,
+      rgba(0, 0, 0, 0.66) 27px,
+      rgba(0, 0, 0, 0.86) 34px
     );
-  /* Organic variable-shape fade mask (NOT a straight diagonal line) */
+  /* Organic non-diagonal fade mask: quiet cold black behind text -> glowing flutes right/bottom */
   mask-image:
-    radial-gradient(ellipse 46% 64% at 78% 46%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.9) 46%, rgba(0, 0, 0, 0.3) 74%, transparent 94%),
-    radial-gradient(ellipse 38% 54% at 96% 84%, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.52) 56%, transparent 88%),
-    radial-gradient(ellipse 34% 46% at 56% 82%, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.2) 58%, transparent 88%),
-    radial-gradient(ellipse 30% 42% at 72% 10%, rgba(0, 0, 0, 0.74) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 90%);
+    radial-gradient(ellipse 46% 66% at 80% 48%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.9) 46%, rgba(0, 0, 0, 0.28) 74%, transparent 94%),
+    radial-gradient(ellipse 40% 56% at 96% 86%, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.5) 56%, transparent 88%),
+    radial-gradient(ellipse 36% 48% at 56% 84%, rgba(0, 0, 0, 0.66) 0%, rgba(0, 0, 0, 0.18) 58%, transparent 88%),
+    radial-gradient(ellipse 32% 44% at 72% 10%, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.18) 60%, transparent 90%);
   -webkit-mask-image:
-    radial-gradient(ellipse 46% 64% at 78% 46%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.9) 46%, rgba(0, 0, 0, 0.3) 74%, transparent 94%),
-    radial-gradient(ellipse 38% 54% at 96% 84%, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.52) 56%, transparent 88%),
-    radial-gradient(ellipse 34% 46% at 56% 82%, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.2) 58%, transparent 88%),
-    radial-gradient(ellipse 30% 42% at 72% 10%, rgba(0, 0, 0, 0.74) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 90%);
+    radial-gradient(ellipse 46% 66% at 80% 48%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.9) 46%, rgba(0, 0, 0, 0.28) 74%, transparent 94%),
+    radial-gradient(ellipse 40% 56% at 96% 86%, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.5) 56%, transparent 88%),
+    radial-gradient(ellipse 36% 48% at 56% 84%, rgba(0, 0, 0, 0.66) 0%, rgba(0, 0, 0, 0.18) 58%, transparent 88%),
+    radial-gradient(ellipse 32% 44% at 72% 10%, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.18) 60%, transparent 90%);
 }
 
 @media (max-width: 1023px) {
   .fg-organic-fluted-bg {
     background-image:
       radial-gradient(
-        ellipse 68% 46% at 54% 72%,
-        rgba(244, 217, 160, 0.38) 0%,
-        rgba(181, 148, 91, 0.22) 48%,
-        transparent 84%
+        ellipse 66% 48% at 56% 72%,
+        rgba(244, 217, 160, 0.22) 0%,
+        rgba(181, 148, 91, 0.1) 46%,
+        transparent 82%
       ),
       repeating-linear-gradient(
         90deg,
-        rgba(244, 217, 160, 0.11) 0px,
-        rgba(255, 255, 255, 0.04) 5px,
-        rgba(0, 0, 0, 0.42) 16px,
-        rgba(0, 0, 0, 0.56) 22px
+        rgba(255, 255, 255, 0.068) 0px,
+        rgba(255, 255, 255, 0.025) 5px,
+        rgba(0, 0, 0, 0.64) 16px,
+        rgba(0, 0, 0, 0.84) 22px
       );
     mask-image:
-      radial-gradient(ellipse 78% 48% at 52% 74%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
-      radial-gradient(ellipse 56% 28% at 80% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
+      radial-gradient(ellipse 80% 52% at 52% 72%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
+      radial-gradient(ellipse 58% 30% at 82% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
     -webkit-mask-image:
-      radial-gradient(ellipse 78% 48% at 52% 74%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
-      radial-gradient(ellipse 56% 28% at 80% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
+      radial-gradient(ellipse 80% 52% at 52% 72%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
+      radial-gradient(ellipse 58% 30% at 82% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
   }
 }
