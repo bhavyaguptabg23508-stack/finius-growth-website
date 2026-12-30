@@ -344,6 +344,7 @@ import { initGoldenOrbit } from './golden-orbit.js';
         const active = dIdx < count;
         dot.classList.toggle('bg-gold', active);
         dot.classList.toggle('bg-light-outline-variant', !active);
+        dot.classList.toggle('dark:bg-dark-outline-variant', !active);
       });
 
       if (processWheelLabel) {
@@ -893,6 +894,7 @@ import { initGoldenOrbit } from './golden-orbit.js';
       CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
 
     mediaFrames.forEach((img) => {
+      if (img.closest('.founder-cuboid')) return;
       const frame = img.parentElement;
       if (!frame) return;
       if (supportsViewTimeline) {
