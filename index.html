@@ -549,31 +549,30 @@
               </button>
             </div>
 
-            <!-- Right: Fluted Glass Pane Capability Showcase -->
-            <div class="lg:col-span-7 group fg-spotlight fg-fluted-glass rounded-3xl border border-gold/30 p-gutter-xl md:p-gutter-2xl flex flex-col justify-between gap-gutter-xl shadow-[0_28px_64px_rgba(10,10,10,0.22)]">
-              <div class="fg-grain-layer" aria-hidden="true"></div>
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-4 -right-4 w-32 h-32 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
-              <span id="service-detail-watermark" aria-hidden="true" class="fg-watermark pointer-events-none select-none absolute -top-4 right-8 font-display text-[150px] leading-none text-gold/[0.12] tabular-nums z-0">01</span>
+            <!-- Right: Active Capability Detail Card (Original Charcoal Ink + Hover Spotlight + Corner Emblem) -->
+            <div class="lg:col-span-7 group fg-spotlight relative overflow-hidden bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl flex flex-col justify-between gap-gutter-xl hover:border-gold transition-colors dark:bg-dark-surface-container">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-4 -right-4 w-32 h-32 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
+              <span id="service-detail-watermark" aria-hidden="true" class="fg-watermark pointer-events-none select-none absolute -top-4 right-8 font-display text-[140px] leading-none text-gold/[0.1] tabular-nums z-0">01</span>
 
               <div class="flex flex-col gap-gutter-lg relative z-10">
-                <div class="flex items-center justify-between border-b border-white/15 pb-gutter-md">
-                  <div class="w-12 h-12 rounded-2xl bg-white/[0.06] border border-gold/35 flex items-center justify-center text-gold-light">
+                <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-md">
+                  <div class="w-12 h-12 rounded-2xl bg-dark-surface-container flex items-center justify-center text-gold-light dark:bg-dark-surface">
                     <span id="service-detail-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">account_balance</span>
                   </div>
-                  <span id="service-detail-index" class="font-label text-label-sm text-gold-light/70 tabular-nums">01 / 07</span>
+                  <span id="service-detail-index" class="font-label text-label-sm text-gold-light tabular-nums">01 / 07</span>
                 </div>
 
                 <div class="flex flex-col gap-gutter-sm">
-                  <h3 id="service-detail-title" class="font-display text-[44px] md:text-[54px] leading-[1.03] text-light-on-primary">
+                  <h3 id="service-detail-title" class="font-display text-[42px] md:text-[52px] leading-[1.04] text-light-on-primary">
                     Wealth Management
                   </h3>
-                  <p id="service-detail-desc" class="font-headline text-[22px] md:text-[26px] leading-[1.28] text-champagne-gold/85 text-pretty">
+                  <p id="service-detail-desc" class="font-headline text-[22px] md:text-[26px] leading-[1.25] text-champagne-gold text-pretty">
                     Holistic oversight of liquid and long-term capital, balancing growth ambition with capital preservation.
                   </p>
                 </div>
 
-                <div class="border-t border-white/15 pt-gutter-lg flex flex-col gap-gutter-sm">
-                  <ul id="service-detail-points" class="flex flex-col gap-gutter-md font-title text-[18px] md:text-[20px] leading-snug text-dark-on-surface/85">
+                <div class="border-t border-dark-outline-variant pt-gutter-lg flex flex-col gap-gutter-sm">
+                  <ul id="service-detail-points" class="flex flex-col gap-gutter-md font-title text-[18px] md:text-[20px] leading-snug text-dark-on-surface">
                     <li class="flex items-start gap-gutter-sm">
                       <span class="w-1.5 h-1.5 bg-gold rotate-45 mt-2.5 shrink-0" aria-hidden="true"></span>
                       <span>Consolidated liquidity, reserves, and growth capital</span>
@@ -590,14 +589,12 @@
                 </div>
               </div>
 
-              <div class="border-t border-white/15 pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md relative z-10">
-                <a href="/contact/" class="fg-open-cta font-label text-label-lg text-gold-light hover:text-light-on-primary">
+              <div class="border-t border-dark-outline-variant pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md relative z-10">
+                <a href="/contact/" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-gold-light hover:text-light-on-primary transition-colors duration-state-change">
                   <span data-design-text-token="label-lg">Discuss Your Goals</span>
-                  <span class="fg-open-cta-seal" aria-hidden="true">
-                    <span class="material-symbols-outlined text-title-md">arrow_forward</span>
-                  </span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
                 </a>
-                <span class="font-label text-label-sm text-dark-on-surface/50">Open-Architecture</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Open-Architecture</span>
               </div>
             </div>
           </div>
@@ -837,19 +834,20 @@
         </div>
       </section>
 
-      <!-- Section 7: Beyond Borders (Reference-Photo Inspired Diagonal Mask + Frosted Glass Wedge — Overlap Sheet 07) -->
-      <section id="beyond-borders" class="fg-overlap-sheet fg-fluted-light py-section-sm md:py-section-md border-b border-light-outline-variant dark:border-dark-outline-variant" style="--sheet-z: 18;">
-        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
+      <!-- Section 7: Beyond Borders (Fluted Architectural Glass in BOTH Light & Dark Mode — Overlap Sheet 07) -->
+      <section id="beyond-borders" class="fg-overlap-sheet fg-fluted-glass text-dark-on-surface py-section-sm md:py-section-md border-b border-dark-outline-variant" style="--sheet-z: 18;">
+        <div class="fg-grain-layer" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-center">
           <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-primary/55 tracking-widest dark:text-gold-light/70">Beyond Borders</span>
-            <h2 class="font-display text-[48px] md:text-[66px] leading-[1.0] text-light-primary text-balance dark:text-dark-on-surface">
-              Wealth Has<br>No Single <span class="italic text-light-secondary dark:text-gold-light">Geography.</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/75 tracking-widest">Beyond Borders</span>
+            <h2 class="font-display text-[48px] md:text-[66px] leading-[1.0] text-dark-on-surface text-balance">
+              Wealth Has<br>No Single <span class="italic text-gold-light">Geography.</span>
             </h2>
-            <p class="font-body text-body-lg text-light-primary/65 dark:text-dark-on-surface/65">
+            <p class="font-body text-body-lg text-dark-on-surface/70">
               Indian Residents <span class="text-gold">·</span> NRIs <span class="text-gold">·</span> OCIs
             </p>
             <div>
-              <a href="/contact/" class="fg-open-cta font-label text-label-lg text-light-primary dark:text-gold-light">
+              <a href="/contact/" class="fg-open-cta font-label text-label-lg text-gold-light hover:text-dark-on-surface">
                 <span data-design-text-token="label-lg">Explore NRI &amp; OCI Solutions</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>
@@ -895,14 +893,13 @@
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
-            <!-- Featured Open Editorial Essay -->
-            <a href="/insights/" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-6 fg-spotlight fg-fluted-glass relative overflow-hidden group rounded-3xl border border-gold/30 p-gutter-xl md:p-gutter-2xl flex flex-col justify-between gap-gutter-2xl min-h-[340px] shadow-[0_24px_60px_rgba(10,10,10,0.2)]">
-              <div class="fg-grain-layer" aria-hidden="true"></div>
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-4 -right-4 w-32 h-32 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+            <!-- Featured Essay Card (Original Charcoal Ink Design) -->
+            <a href="/insights/" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-6 fg-bento-card fg-spotlight relative overflow-hidden group bg-light-primary border border-dark-outline-variant rounded p-gutter-xl md:p-gutter-2xl flex flex-col justify-between gap-gutter-2xl min-h-[340px] hover:border-gold transition-colors dark:bg-dark-surface-container">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-4 -right-4 w-32 h-32 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
               <div class="flex flex-col gap-gutter-md relative z-10">
-                <div class="flex items-center justify-between">
-                  <span id="insight-category" data-design-text-token="label-md" class="font-label text-label-sm uppercase tracking-widest text-gold-light/75">Founder Finances · Featured</span>
-                  <span id="insight-readtime" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface/50 tabular-nums">6 MIN READ</span>
+                <div class="flex items-center justify-between border-b border-dark-outline-variant pb-gutter-sm">
+                  <span id="insight-category" data-design-text-token="label-md" class="font-label text-label-sm uppercase tracking-widest text-gold-light">Founder Finances · Featured</span>
+                  <span id="insight-readtime" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">6 MIN READ</span>
                 </div>
                 <h3 id="insight-title" class="font-display text-[38px] md:text-[48px] leading-[1.06] text-light-on-primary group-hover:text-gold-light text-balance transition-colors">
                   Separating Personal Balance Sheets From Enterprise Risk
@@ -911,11 +908,9 @@
                   How founders can systematically build liquid, uncorrelated personal wealth alongside an illiquid operating company—without compromising either.
                 </p>
               </div>
-              <div class="flex items-center justify-between font-label text-label-lg text-gold-light pt-gutter-md border-t border-white/15 relative z-10">
+              <div class="flex items-center justify-between font-label text-label-lg text-gold-light pt-gutter-md border-t border-dark-outline-variant relative z-10">
                 <span data-design-text-token="label-lg">Read Perspective</span>
-                <span class="fg-open-cta-seal" aria-hidden="true">
-                  <span class="material-symbols-outlined text-title-md">arrow_forward</span>
-                </span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
               </div>
             </a>
 
