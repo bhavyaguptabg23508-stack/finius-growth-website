@@ -87,9 +87,11 @@
         </div>
       </section>
 
-      <!-- Featured Essay & Filterable Archive (Overlap Sheet 01) -->
-      <section class="fg-overlap-sheet bg-light-surface-container-low bg-hero-grid py-section-sm md:py-section-md border-b border-light-outline-variant dark:bg-dark-surface dark:border-dark-outline-variant" style="--sheet-z: 12;">
-        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
+      <!-- Featured Essay & Filterable Archive (Diagonally Masked Fluted Glass + Logo-Gold Gradient — Overlap Sheet 01) -->
+      <section class="fg-overlap-sheet fg-masked-fluted-section py-section-sm md:py-section-md border-b border-dark-outline-variant" style="--sheet-z: 12;">
+        <div class="fg-masked-fluted-bg" aria-hidden="true"></div>
+        <div class="fg-grain-layer" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-2xl">
 
           <!-- Featured Essay Banner (Original Charcoal Ink Design) -->
           <div class="group fg-bento-card fg-spotlight grid grid-cols-1 lg:grid-cols-12 bg-light-primary border border-dark-outline-variant rounded overflow-hidden dark:bg-dark-surface-container">
@@ -120,30 +122,29 @@
           </div>
 
           <!-- Category Filter Bar -->
-          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-primary/15 pb-gutter-md dark:border-white/15">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-white/15 pb-gutter-md">
             <div role="tablist" aria-label="Filter insights by topic" class="flex flex-wrap items-center gap-gutter-sm">
               <button type="button" role="tab" aria-selected="true" data-filter="all" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-gold text-light-primary border border-gold-light transition-colors duration-state-change">All Perspectives</button>
-              <button type="button" role="tab" aria-selected="false" data-filter="investment" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-light-primary border border-light-primary/20 hover:border-gold transition-colors duration-state-change dark:text-dark-on-surface dark:border-white/20">Investment Strategy</button>
-              <button type="button" role="tab" aria-selected="false" data-filter="planning" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-light-primary border border-light-primary/20 hover:border-gold transition-colors duration-state-change dark:text-dark-on-surface dark:border-white/20">Cross-Border &amp; Planning</button>
-              <button type="button" role="tab" aria-selected="false" data-filter="stewardship" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-light-primary border border-light-primary/20 hover:border-gold transition-colors duration-state-change dark:text-dark-on-surface dark:border-white/20">Family &amp; Stewardship</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="investment" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-dark-on-surface border border-white/25 hover:border-gold transition-colors duration-state-change">Investment Strategy</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="planning" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-dark-on-surface border border-white/25 hover:border-gold transition-colors duration-state-change">Cross-Border &amp; Planning</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="stewardship" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-dark-on-surface border border-white/25 hover:border-gold transition-colors duration-state-change">Family &amp; Stewardship</button>
             </div>
-            <span id="insight-count" class="font-label text-label-sm text-light-primary/60 tabular-nums dark:text-gold-light/80">Showing 6 essays</span>
+            <span id="insight-count" class="font-label text-label-sm text-gold-light/85 tabular-nums">Showing 6 essays</span>
           </div>
 
           <!-- Open Editorial Index Grid (Hairline-Ruled, Unboxed) -->
           <div id="insights-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter-xl gap-y-gutter-lg items-stretch">
             <article data-category="investment" class="insight-card fg-spotlight fg-open-row group relative overflow-hidden py-gutter-xl px-gutter-sm flex flex-col justify-between gap-gutter-lg">
-              <img src="/images/logo-sign.png" alt aria-hidden="true" class="fg-watermark-light dark:hidden pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark hidden dark:block pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary/85 dark:text-gold-light/80 tracking-widest">Investment Strategy</span>
-                  <span class="font-label text-label-sm text-light-primary/50 dark:text-dark-on-surface/50 tabular-nums">5 MIN</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/85 tracking-widest">Investment Strategy</span>
+                  <span class="font-label text-label-sm text-dark-on-surface/55 tabular-nums">5 MIN</span>
                 </div>
-                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-light-primary dark:text-dark-on-surface">Asset Allocation Over Market Timing</h3>
-                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary/65 dark:text-dark-on-surface/65 text-pretty">Why structural portfolio weights and disciplined diversification explain the majority of long-term outcomes.</p>
+                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-dark-on-surface">Asset Allocation Over Market Timing</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface/65 text-pretty">Why structural portfolio weights and disciplined diversification explain the majority of long-term outcomes.</p>
               </div>
-              <button type="button" data-essay-id="allocation" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-light-primary dark:text-gold-light">
+              <button type="button" data-essay-id="allocation" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-gold-light hover:text-dark-on-surface">
                 <span>Read Brief</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>
@@ -152,17 +153,16 @@
             </article>
 
             <article data-category="investment" class="insight-card fg-spotlight fg-open-row group relative overflow-hidden py-gutter-xl px-gutter-sm flex flex-col justify-between gap-gutter-lg">
-              <img src="/images/logo-sign.png" alt aria-hidden="true" class="fg-watermark-light dark:hidden pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark hidden dark:block pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary/85 dark:text-gold-light/80 tracking-widest">Wealth Management</span>
-                  <span class="font-label text-label-sm text-light-primary/50 dark:text-dark-on-surface/50 tabular-nums">4 MIN</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/85 tracking-widest">Wealth Management</span>
+                  <span class="font-label text-label-sm text-dark-on-surface/55 tabular-nums">4 MIN</span>
                 </div>
-                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-light-primary dark:text-dark-on-surface">The Quiet Discipline of Rebalancing</h3>
-                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary/65 dark:text-dark-on-surface/65 text-pretty">Maintaining intended risk boundaries when equity markets run ahead or sentiment turns cautious.</p>
+                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-dark-on-surface">The Quiet Discipline of Rebalancing</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface/65 text-pretty">Maintaining intended risk boundaries when equity markets run ahead or sentiment turns cautious.</p>
               </div>
-              <button type="button" data-essay-id="rebalancing" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-light-primary dark:text-gold-light">
+              <button type="button" data-essay-id="rebalancing" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-gold-light hover:text-dark-on-surface">
                 <span>Read Brief</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>
@@ -171,17 +171,16 @@
             </article>
 
             <article data-category="planning" class="insight-card fg-spotlight fg-open-row group relative overflow-hidden py-gutter-xl px-gutter-sm flex flex-col justify-between gap-gutter-lg">
-              <img src="/images/logo-sign.png" alt aria-hidden="true" class="fg-watermark-light dark:hidden pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark hidden dark:block pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary/85 dark:text-gold-light/80 tracking-widest">Cross-Border</span>
-                  <span class="font-label text-label-sm text-light-primary/50 dark:text-dark-on-surface/50 tabular-nums">6 MIN</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/85 tracking-widest">Cross-Border</span>
+                  <span class="font-label text-label-sm text-dark-on-surface/55 tabular-nums">6 MIN</span>
                 </div>
-                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-light-primary dark:text-dark-on-surface">Cross-Border Clarity for NRIs &amp; OCIs</h3>
-                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary/65 dark:text-dark-on-surface/65 text-pretty">Navigating NRE, NRO, and compliant Indian mutual fund pathways thoughtfully for global Indian families.</p>
+                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-dark-on-surface">Cross-Border Clarity for NRIs &amp; OCIs</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface/65 text-pretty">Navigating NRE, NRO, and compliant Indian mutual fund pathways thoughtfully for global Indian families.</p>
               </div>
-              <button type="button" data-essay-id="cross-border" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-light-primary dark:text-gold-light">
+              <button type="button" data-essay-id="cross-border" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-gold-light hover:text-dark-on-surface">
                 <span>Read Brief</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>
@@ -190,17 +189,16 @@
             </article>
 
             <article data-category="investment" class="insight-card fg-spotlight fg-open-row group relative overflow-hidden py-gutter-xl px-gutter-sm flex flex-col justify-between gap-gutter-lg">
-              <img src="/images/logo-sign.png" alt aria-hidden="true" class="fg-watermark-light dark:hidden pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark hidden dark:block pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary/85 dark:text-gold-light/80 tracking-widest">Long-Term Wealth</span>
-                  <span class="font-label text-label-sm text-light-primary/50 dark:text-dark-on-surface/50 tabular-nums">5 MIN</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/85 tracking-widest">Long-Term Wealth</span>
+                  <span class="font-label text-label-sm text-dark-on-surface/55 tabular-nums">5 MIN</span>
                 </div>
-                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-light-primary dark:text-dark-on-surface">Compounding Without Interruption</h3>
-                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary/65 dark:text-dark-on-surface/65 text-pretty">How behavioural restraint and low portfolio turnover protect multi-decade capital growth across cycles.</p>
+                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-dark-on-surface">Compounding Without Interruption</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface/65 text-pretty">How behavioural restraint and low portfolio turnover protect multi-decade capital growth across cycles.</p>
               </div>
-              <button type="button" data-essay-id="compounding" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-light-primary dark:text-gold-light">
+              <button type="button" data-essay-id="compounding" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-gold-light hover:text-dark-on-surface">
                 <span>Read Brief</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>
@@ -209,17 +207,16 @@
             </article>
 
             <article data-category="planning" class="insight-card fg-spotlight fg-open-row group relative overflow-hidden py-gutter-xl px-gutter-sm flex flex-col justify-between gap-gutter-lg">
-              <img src="/images/logo-sign.png" alt aria-hidden="true" class="fg-watermark-light dark:hidden pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark hidden dark:block pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary/85 dark:text-gold-light/80 tracking-widest">Founder Planning</span>
-                  <span class="font-label text-label-sm text-light-primary/50 dark:text-dark-on-surface/50 tabular-nums">5 MIN</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/85 tracking-widest">Founder Planning</span>
+                  <span class="font-label text-label-sm text-dark-on-surface/55 tabular-nums">5 MIN</span>
                 </div>
-                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-light-primary dark:text-dark-on-surface">Structuring Post-Exit Liquidity</h3>
-                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary/65 dark:text-dark-on-surface/65 text-pretty">Staging capital deployment after a secondary sale or dividend event without rushing into illiquid commitments.</p>
+                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-dark-on-surface">Structuring Post-Exit Liquidity</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface/65 text-pretty">Staging capital deployment after a secondary sale or dividend event without rushing into illiquid commitments.</p>
               </div>
-              <button type="button" data-essay-id="post-exit" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-light-primary dark:text-gold-light">
+              <button type="button" data-essay-id="post-exit" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-gold-light hover:text-dark-on-surface">
                 <span>Read Brief</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>
@@ -228,17 +225,16 @@
             </article>
 
             <article data-category="stewardship" class="insight-card fg-spotlight fg-open-row group relative overflow-hidden py-gutter-xl px-gutter-sm flex flex-col justify-between gap-gutter-lg">
-              <img src="/images/logo-sign.png" alt aria-hidden="true" class="fg-watermark-light dark:hidden pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.16] transition-opacity duration-300">
-              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark hidden dark:block pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
+              <img src="/images/emblem-watermark.png" alt aria-hidden="true" class="fg-watermark pointer-events-none absolute -bottom-3 -right-3 w-24 h-24 object-contain rounded-full opacity-0 group-hover:opacity-[0.18] transition-opacity duration-300">
               <div class="relative z-10 flex flex-col gap-gutter-sm">
                 <div class="flex items-center justify-between">
-                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary/85 dark:text-gold-light/80 tracking-widest">Family Stewardship</span>
-                  <span class="font-label text-label-sm text-light-primary/50 dark:text-dark-on-surface/50 tabular-nums">6 MIN</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/85 tracking-widest">Family Stewardship</span>
+                  <span class="font-label text-label-sm text-dark-on-surface/55 tabular-nums">6 MIN</span>
                 </div>
-                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-light-primary dark:text-dark-on-surface">Governance Beyond the Balance Sheet</h3>
-                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary/65 dark:text-dark-on-surface/65 text-pretty">Creating shared clarity around family reserves, education funding, and multi-generational continuity.</p>
+                <h3 class="font-display text-[30px] md:text-[34px] leading-[1.08] text-dark-on-surface">Governance Beyond the Balance Sheet</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface/65 text-pretty">Creating shared clarity around family reserves, education funding, and multi-generational continuity.</p>
               </div>
-              <button type="button" data-essay-id="governance" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-light-primary dark:text-gold-light">
+              <button type="button" data-essay-id="governance" class="open-essay fg-open-cta relative z-10 w-fit font-label text-label-md text-gold-light hover:text-dark-on-surface">
                 <span>Read Brief</span>
                 <span class="fg-open-cta-seal" aria-hidden="true">
                   <span class="material-symbols-outlined text-title-md">arrow_forward</span>

@@ -475,14 +475,20 @@ import { initGoldenOrbit } from './golden-orbit.js';
 
         filters.forEach((f) => {
           const active = f === btn;
+          const onDarkCanvas = Boolean(f.closest('.fg-masked-fluted-section'));
           f.setAttribute('aria-selected', active ? 'true' : 'false');
           f.classList.toggle('bg-gold', active);
           f.classList.toggle('text-light-primary', active);
           f.classList.toggle('border-gold-light', active);
           f.classList.toggle('bg-transparent', !active);
-          f.classList.toggle('border-light-primary/20', !active);
-          f.classList.toggle('dark:text-dark-on-surface', !active);
-          f.classList.toggle('dark:border-white/20', !active);
+          if (onDarkCanvas) {
+            f.classList.toggle('text-dark-on-surface', !active);
+            f.classList.toggle('border-white/25', !active);
+          } else {
+            f.classList.toggle('border-light-primary/20', !active);
+            f.classList.toggle('dark:text-dark-on-surface', !active);
+            f.classList.toggle('dark:border-white/20', !active);
+          }
         });
 
         cards.forEach((card) => {
