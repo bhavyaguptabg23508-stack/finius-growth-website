@@ -1423,55 +1423,6 @@ html.dark .fg-organic-fluted-section {
     radial-gradient(ellipse 30% 42% at 72% 10%, rgba(0, 0, 0, 0.74) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 90%);
 }
 
-/* Sculptural organic variable-shape glass border halo cradling the city image */
-.fg-organic-glass-border {
-  position: absolute;
-  inset: -32px -28px -28px -36px;
-  border-radius: 58% 42% 48% 52% / 44% 56% 44% 56%;
-  pointer-events: none;
-  z-index: 0;
-  background:
-    radial-gradient(ellipse 68% 64% at 74% 38%, rgba(244, 217, 160, 0.2), rgba(181, 148, 91, 0.07) 54%, transparent 78%),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.06) 0px,
-      rgba(255, 255, 255, 0.014) 10px,
-      rgba(0, 0, 0, 0.28) 22px,
-      rgba(0, 0, 0, 0.36) 28px
-    );
-  backdrop-filter: blur(10px) saturate(125%);
-  -webkit-backdrop-filter: blur(10px) saturate(125%);
-  box-shadow:
-    0 24px 68px rgba(0, 0, 0, 0.45),
-    inset 0 0 42px rgba(244, 217, 160, 0.12);
-}
-
-/* Gradient border rim rendered cleanly with mask-composite (zero solid box edge) */
-.fg-organic-glass-border::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  padding: 1.5px;
-  border-radius: inherit;
-  background: linear-gradient(
-    132deg,
-    rgba(244, 217, 160, 0.85) 0%,
-    rgba(230, 193, 132, 0.36) 28%,
-    rgba(255, 255, 255, 0.16) 52%,
-    rgba(181, 148, 91, 0.68) 78%,
-    rgba(244, 217, 160, 0.28) 100%
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  mask-composite: exclude;
-  pointer-events: none;
-}
-
 @media (max-width: 1023px) {
   .fg-organic-fluted-bg {
     background-image:
@@ -1494,10 +1445,5 @@ html.dark .fg-organic-fluted-section {
     -webkit-mask-image:
       radial-gradient(ellipse 78% 48% at 52% 74%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
       radial-gradient(ellipse 56% 28% at 80% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
-  }
-
-  .fg-organic-glass-border {
-    inset: -16px -10px -16px -10px;
-    border-radius: 48% 52% 46% 54% / 38% 52% 48% 62%;
   }
 }
