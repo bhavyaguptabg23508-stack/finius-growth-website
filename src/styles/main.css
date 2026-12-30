@@ -1359,3 +1359,145 @@ html.dark .fg-fluted-glass {
       rgba(0, 0, 0, 0.32) 32px
     ) !important;
 }
+
+/* =====================================================================
+   6. VARIABLE-SHAPE GRADIENT GLASS BORDER MASK (Beyond Borders)
+   Smooth organic contour framing the city skyline in Light & Dark Mode
+   ===================================================================== */
+.fg-organic-fluted-section {
+  position: relative;
+  background-color: #0F0D0A;
+  background-image: none;
+  overflow: hidden;
+  color: #F2F1EC;
+}
+
+html.dark main > section.fg-organic-fluted-section,
+html.dark .fg-organic-fluted-section {
+  background-color: #0F0D0A !important;
+  background-image: none !important;
+  background-size: auto !important;
+}
+
+.fg-organic-fluted-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    /* Primary champagne-gold glow blooming behind the right city skyline */
+    radial-gradient(
+      ellipse 38% 72% at 88% 48%,
+      rgba(244, 217, 160, 0.44) 0%,
+      rgba(230, 193, 132, 0.34) 26%,
+      rgba(181, 148, 91, 0.24) 52%,
+      rgba(117, 90, 39, 0.12) 72%,
+      transparent 88%
+    ),
+    /* Secondary warm alabaster refraction hugging the bottom contour */
+    radial-gradient(
+      ellipse 46% 54% at 62% 96%,
+      rgba(242, 241, 236, 0.22) 0%,
+      rgba(230, 193, 132, 0.16) 40%,
+      transparent 76%
+    ),
+    /* Crisp architectural vertical fluted-glass ridges */
+    repeating-linear-gradient(
+      90deg,
+      rgba(244, 217, 160, 0.13) 0px,
+      rgba(255, 255, 255, 0.055) 7px,
+      rgba(255, 255, 255, 0.01) 16px,
+      rgba(0, 0, 0, 0.42) 28px,
+      rgba(0, 0, 0, 0.56) 34px
+    );
+  /* Organic variable-shape fade mask (NOT a straight diagonal line) */
+  mask-image:
+    radial-gradient(ellipse 46% 64% at 78% 46%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.9) 46%, rgba(0, 0, 0, 0.3) 74%, transparent 94%),
+    radial-gradient(ellipse 38% 54% at 96% 84%, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.52) 56%, transparent 88%),
+    radial-gradient(ellipse 34% 46% at 56% 82%, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.2) 58%, transparent 88%),
+    radial-gradient(ellipse 30% 42% at 72% 10%, rgba(0, 0, 0, 0.74) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 90%);
+  -webkit-mask-image:
+    radial-gradient(ellipse 46% 64% at 78% 46%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.9) 46%, rgba(0, 0, 0, 0.3) 74%, transparent 94%),
+    radial-gradient(ellipse 38% 54% at 96% 84%, rgba(0, 0, 0, 0.98) 0%, rgba(0, 0, 0, 0.52) 56%, transparent 88%),
+    radial-gradient(ellipse 34% 46% at 56% 82%, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.2) 58%, transparent 88%),
+    radial-gradient(ellipse 30% 42% at 72% 10%, rgba(0, 0, 0, 0.74) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 90%);
+}
+
+/* Sculptural organic variable-shape glass border halo cradling the city image */
+.fg-organic-glass-border {
+  position: absolute;
+  inset: -32px -28px -28px -36px;
+  border-radius: 58% 42% 48% 52% / 44% 56% 44% 56%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 68% 64% at 74% 38%, rgba(244, 217, 160, 0.2), rgba(181, 148, 91, 0.07) 54%, transparent 78%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.06) 0px,
+      rgba(255, 255, 255, 0.014) 10px,
+      rgba(0, 0, 0, 0.28) 22px,
+      rgba(0, 0, 0, 0.36) 28px
+    );
+  backdrop-filter: blur(10px) saturate(125%);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
+  box-shadow:
+    0 24px 68px rgba(0, 0, 0, 0.45),
+    inset 0 0 42px rgba(244, 217, 160, 0.12);
+}
+
+/* Gradient border rim rendered cleanly with mask-composite (zero solid box edge) */
+.fg-organic-glass-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(
+    132deg,
+    rgba(244, 217, 160, 0.85) 0%,
+    rgba(230, 193, 132, 0.36) 28%,
+    rgba(255, 255, 255, 0.16) 52%,
+    rgba(181, 148, 91, 0.68) 78%,
+    rgba(244, 217, 160, 0.28) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+@media (max-width: 1023px) {
+  .fg-organic-fluted-bg {
+    background-image:
+      radial-gradient(
+        ellipse 68% 46% at 54% 72%,
+        rgba(244, 217, 160, 0.38) 0%,
+        rgba(181, 148, 91, 0.22) 48%,
+        transparent 84%
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(244, 217, 160, 0.11) 0px,
+        rgba(255, 255, 255, 0.04) 5px,
+        rgba(0, 0, 0, 0.42) 16px,
+        rgba(0, 0, 0, 0.56) 22px
+      );
+    mask-image:
+      radial-gradient(ellipse 78% 48% at 52% 74%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
+      radial-gradient(ellipse 56% 28% at 80% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
+    -webkit-mask-image:
+      radial-gradient(ellipse 78% 48% at 52% 74%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.78) 54%, transparent 94%),
+      radial-gradient(ellipse 56% 28% at 80% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
+  }
+
+  .fg-organic-glass-border {
+    inset: -16px -10px -16px -10px;
+    border-radius: 48% 52% 46% 54% / 38% 52% 48% 62%;
+  }
+}
