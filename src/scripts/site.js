@@ -915,7 +915,7 @@ import { initGoldenOrbit } from './golden-orbit.js';
       CSS.supports('(animation-timeline: view()) and (animation-range: entry)');
 
     mediaFrames.forEach((img) => {
-      if (img.closest('.founder-cuboid')) return;
+      if (img.closest('.founder-cuboid') || img.closest('.about-night-hero')) return;
       const frame = img.parentElement;
       if (!frame) return;
       if (supportsViewTimeline) {

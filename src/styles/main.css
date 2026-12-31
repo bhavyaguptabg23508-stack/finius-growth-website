@@ -10,6 +10,10 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-padding-top: 7.5rem;
+  }
+
   .material-symbols-outlined,
   .material-symbols-rounded,
   .material-symbols-sharp,
@@ -1334,10 +1338,11 @@ html.dark .open-service-list .service-tab .material-symbols-outlined {
   box-shadow: 0 0 18px rgba(230, 193, 132, 0.42);
 }
 
-/* Keep fluted-glass sections pure cold obsidian in Dark Mode (no 64px grid tiling or navy wash) */
+/* Keep fluted-glass sections & night-city hero pure cold obsidian in Dark Mode (no 64px grid tiling or navy wash) */
 html.dark #our-philosophy.fg-fluted-glass,
 html.dark .fg-fluted-glass,
-html.dark .fg-fluted-glass.midnight-navy-bridge {
+html.dark .fg-fluted-glass.midnight-navy-bridge,
+html.dark main > section.about-night-hero {
   background-color: #070707 !important;
   background-size: auto !important;
   background-image: none !important;
