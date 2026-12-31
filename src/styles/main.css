@@ -1429,3 +1429,60 @@ html.dark .fg-organic-fluted-section {
       radial-gradient(ellipse 58% 30% at 82% 94%, rgba(0, 0, 0, 0.85) 0%, transparent 90%);
   }
 }
+
+/* =====================================================================
+   7. INTERACTIVE WEALTH LIFECYCLE RAIL & PRINTABLE EXECUTIVE MEMO
+   ===================================================================== */
+.lifecycle-tab {
+  position: relative;
+  border-bottom: 2px solid transparent;
+  opacity: 0.48;
+  transition: opacity 260ms ease, border-color 260ms ease;
+}
+
+.lifecycle-tab:hover {
+  opacity: 0.82;
+  border-bottom-color: rgba(181, 148, 91, 0.45);
+}
+
+.lifecycle-tab[aria-selected='true'] {
+  opacity: 1;
+  border-bottom-color: #B5945B;
+}
+
+html.dark .lifecycle-tab[aria-selected='true'] {
+  border-bottom-color: #E6C184;
+}
+
+/* Clean print layout for Insights 3-part Executive Memo briefs */
+@media print {
+  body > div.min-h-screen {
+    display: none !important;
+  }
+
+  #essay-modal {
+    position: static !important;
+    background: #FFFFFF !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  #essay-modal-panel {
+    max-width: 100% !important;
+    max-height: none !important;
+    box-shadow: none !important;
+    border: 1px solid #C9A964 !important;
+    background: #FFFFFF !important;
+    color: #1E201B !important;
+  }
+
+  #essay-modal-close {
+    display: none !important;
+  }
+
+  #essay-modal-body,
+  #essay-modal-body p,
+  #essay-modal-takeaway {
+    color: #1E201B !important;
+  }
+}

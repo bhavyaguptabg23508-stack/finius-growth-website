@@ -127,7 +127,10 @@
               <button type="button" role="tab" aria-selected="false" data-filter="planning" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-light-primary border border-light-primary/20 hover:border-gold transition-colors duration-state-change dark:text-dark-on-surface dark:border-white/20">Cross-Border &amp; Planning</button>
               <button type="button" role="tab" aria-selected="false" data-filter="stewardship" class="insight-filter px-gutter-md py-gutter-xs rounded-full font-label text-label-md bg-transparent text-light-primary border border-light-primary/20 hover:border-gold transition-colors duration-state-change dark:text-dark-on-surface dark:border-white/20">Family &amp; Stewardship</button>
             </div>
-            <span id="insight-count" class="font-label text-label-sm text-light-primary/60 tabular-nums dark:text-gold-light/80">Showing 6 essays</span>
+            <div class="flex items-center gap-gutter-md">
+              <span class="hidden sm:inline font-label text-label-sm uppercase tracking-wider text-light-primary/45 dark:text-dark-on-surface/45">Executive Memo · 3-Part Brief</span>
+              <span id="insight-count" class="font-label text-label-sm text-light-primary/60 tabular-nums dark:text-gold-light/80">Showing 6 essays</span>
+            </div>
           </div>
 
           <!-- Open Editorial Index Grid (Hairline-Ruled, Unboxed) -->
@@ -255,7 +258,7 @@
         <div class="fg-grain-layer" aria-hidden="true"></div>
         <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-2xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
           <div class="flex flex-col gap-gutter-xs">
-            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/75 tracking-widest">Advisory Dialogue</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-gold-light/75 tracking-widest">Where Wealth Thinks Ahead.</span>
             <h2 class="font-display text-[34px] md:text-[44px] leading-[1.08] text-dark-on-surface text-balance">
               Explore how these principles apply to your <span class="italic text-gold-light">portfolio.</span>
             </h2>
@@ -349,9 +352,15 @@
           <p id="essay-modal-takeaway" class="font-body text-body-sm text-light-on-surface-variant text-pretty dark:text-dark-on-surface-variant"></p>
         </div>
       </div>
-      <div class="px-gutter-xl py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-gutter-md dark:bg-dark-surface-container dark:border-dark-outline-variant">
-        <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Finius Research</span>
-        <a href="/contact/" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:text-light-secondary transition-colors dark:text-gold-light dark:hover:text-dark-on-surface">
+      <div class="px-gutter-xl py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md dark:bg-dark-surface-container dark:border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Finius Research · Executive Memo</span>
+          <button id="essay-modal-print" type="button" class="print:hidden inline-flex items-center gap-1.5 font-label text-label-sm text-light-secondary hover:text-light-primary transition-colors dark:text-gold-light dark:hover:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">print</span>
+            <span>Print / Save Brief</span>
+          </button>
+        </div>
+        <a href="/contact/" class="print:hidden inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:text-light-secondary transition-colors dark:text-gold-light dark:hover:text-dark-on-surface">
           <span>Discuss with an Advisor</span>
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
         </a>

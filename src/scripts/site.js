@@ -290,30 +290,35 @@ import { initGoldenOrbit } from './golden-orbit.js';
         kicker: 'Step 01 Deliverable · Discovery & Mapping',
         detail:
           'Comprehensive balance-sheet mapping, liquidity separation, and time-horizon calibration before any allocation is proposed.',
+        deliverable: 'Written Discovery & Liquidity Map',
         cadence: 'Phase 01 · Weeks 1–2',
       },
       {
         kicker: 'Step 02 Deliverable · Strategy Blueprint',
         detail:
           'Custom asset-allocation architecture balancing growth compounding, drawdown boundaries, and tax-aware fund selection.',
+        deliverable: 'Bespoke Allocation & Risk Charter',
         cadence: 'Phase 02 · Weeks 3–4',
       },
       {
         kicker: 'Step 03 Deliverable · Disciplined Execution',
         detail:
           'Phased deployment across mutual funds, core reserves, and compliant resident or NRI/OCI investment channels.',
+        deliverable: 'Structured Execution Schedule',
         cadence: 'Phase 03 · Month 1–2',
       },
       {
         kicker: 'Step 04 Deliverable · Ongoing Stewardship',
         detail:
           'Scheduled portfolio rebalancing, milestone check-ins, and strategic adjustments as life and business priorities evolve.',
+        deliverable: 'Periodic Review & Rebalancing Memo',
         cadence: 'Phase 04 · Ongoing',
       },
     ];
 
     const approachKicker = document.getElementById('approach-focus-kicker');
     const approachDetail = document.getElementById('approach-focus-detail');
+    const approachDeliverable = document.getElementById('approach-focus-deliverable');
     const approachCadence = document.getElementById('approach-focus-cadence');
     const processRotator = document.getElementById('process-emblem-rotator');
     const processWheelBtn = document.getElementById('process-wheel-btn');
@@ -362,6 +367,9 @@ import { initGoldenOrbit } from './golden-orbit.js';
         }
         if (approachDetail) {
           approachDetail.textContent = stepData.detail;
+        }
+        if (approachDeliverable && stepData.deliverable) {
+          approachDeliverable.textContent = stepData.deliverable;
         }
         if (approachCadence) {
           approachCadence.textContent = count === 0 ? '00 / 04 · Ready' : stepData.cadence;
@@ -612,10 +620,18 @@ import { initGoldenOrbit } from './golden-orbit.js';
       if (modalTime) modalTime.textContent = essay.time;
       if (modalTitle) modalTitle.textContent = essay.title;
       if (modalBody) {
-        const nodes = essay.paragraphs.map((text) => {
+        const sectionLabels = ['01 · The Problem', '02 · The Framework'];
+        const nodes = essay.paragraphs.map((text, idx) => {
+          const wrap = document.createElement('div');
+          wrap.className = 'flex flex-col gap-1.5';
+          const heading = document.createElement('h3');
+          heading.className =
+            'font-label text-label-sm uppercase tracking-widest text-light-secondary dark:text-gold-light';
+          heading.textContent = sectionLabels[idx] || `0${idx + 1} · Perspective`;
           const p = document.createElement('p');
           p.textContent = text;
-          return p;
+          wrap.append(heading, p);
+          return wrap;
         });
         modalBody.replaceChildren(...nodes);
       }
@@ -624,6 +640,11 @@ import { initGoldenOrbit } from './golden-orbit.js';
       modal.removeAttribute('hidden');
       if (modalClose) modalClose.focus();
     };
+
+    const modalPrint = document.getElementById('essay-modal-print');
+    if (modalPrint) {
+      modalPrint.addEventListener('click', () => window.print());
+    }
 
     const closeModal = () => {
       if (modal.hasAttribute('hidden')) return;
@@ -1072,7 +1093,94 @@ import { initGoldenOrbit } from './golden-orbit.js';
     });
   }
 
-  // 15. 360 ONE-Style Overlapping Sheets (natural flow with rounded top shoulders)
+  // 15. Interactive Wealth Lifecycle Rail (About Us)
+  const lifecycleTabs = document.querySelectorAll('.lifecycle-tab');
+  if (lifecycleTabs.length > 0) {
+    const lifecycleData = {
+      creation: {
+        kicker: 'Stage 01 · Building Momentum',
+        title: 'Turning High Income or Founder Equity Into Disciplined Capital.',
+        desc: 'Systematically separating emergency reserves, near-term liquidity, and long-horizon compounding engines so early growth stays durable.',
+        focus: 'Cash-Flow Architecture',
+        output: 'Liquidity & Horizon Map',
+      },
+      structuring: {
+        kicker: 'Stage 02 · Intentional Allocation',
+        title: 'Separating Personal Balance Sheets From Single-Risk Concentration.',
+        desc: 'Designing open-architecture allocations, overlap checks, and risk-calibrated mutual fund sleeves aligned to exact cash-flow needs.',
+        focus: 'Asset Allocation & Tax Clarity',
+        output: 'Allocation & Risk Charter',
+      },
+      preservation: {
+        kicker: 'Stage 03 · Protecting Capital',
+        title: 'Guarding Purchasing Power Through Cycles Without Reactive Churn.',
+        desc: 'Rule-based rebalancing, drawdown awareness, and quiet behavioural discipline that protect multi-decade compounding.',
+        focus: 'Downside & Rebalancing Discipline',
+        output: 'Periodic Review Memo',
+      },
+      transfer: {
+        kicker: 'Stage 04 · Continuity & Legacy',
+        title: 'Building Shared Family Clarity Across Generations and Geographies.',
+        desc: 'Aligning resident and NRI/OCI pathways, education reserves, and written governance principles for smooth transitions.',
+        focus: 'Multi-Generational Stewardship',
+        output: 'Family Continuity Brief',
+      },
+    };
+
+    const lcKicker = document.getElementById('lifecycle-stage-kicker');
+    const lcTitle = document.getElementById('lifecycle-stage-title');
+    const lcDesc = document.getElementById('lifecycle-stage-desc');
+    const lcFocus = document.getElementById('lifecycle-stage-focus');
+    const lcOutput = document.getElementById('lifecycle-stage-output');
+
+    lifecycleTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const key = tab.getAttribute('data-lifecycle-tab');
+        const item = key ? lifecycleData[key] : null;
+        if (!item) return;
+
+        lifecycleTabs.forEach((t) => {
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        if (lcKicker) lcKicker.textContent = item.kicker;
+        if (lcTitle) lcTitle.textContent = item.title;
+        if (lcDesc) lcDesc.textContent = item.desc;
+        if (lcFocus) lcFocus.textContent = item.focus;
+        if (lcOutput) lcOutput.textContent = item.output;
+      });
+    });
+  }
+
+  // 16. Interactive Engagement Blueprint (Contact Page)
+  const blueprintSteps = document.querySelectorAll('.blueprint-step');
+  if (blueprintSteps.length > 0) {
+    const bpData = [
+      { title: 'Written Discovery & Liquidity Map', window: 'Phase 01 · Weeks 1–2' },
+      { title: 'Bespoke Allocation & Risk Charter', window: 'Phase 02 · Weeks 3–4' },
+      { title: 'Structured Execution Schedule', window: 'Phase 03 · Months 1–2' },
+      { title: 'Periodic Review & Rebalancing Memo', window: 'Phase 04 · Ongoing' },
+    ];
+    const bpTitle = document.getElementById('blueprint-deliverable-title');
+    const bpWindow = document.getElementById('blueprint-deliverable-window');
+
+    blueprintSteps.forEach((step) => {
+      step.addEventListener('click', () => {
+        const idx = parseInt(step.getAttribute('data-blueprint-step') || '0', 10);
+        const item = bpData[idx];
+        if (!item) return;
+        blueprintSteps.forEach((s) => {
+          const active = s === step;
+          s.setAttribute('aria-selected', active ? 'true' : 'false');
+          s.classList.toggle('border-gold', active);
+          s.classList.toggle('border-white/15', !active);
+        });
+        if (bpTitle) bpTitle.textContent = item.title;
+        if (bpWindow) bpWindow.textContent = item.window;
+      });
+    });
+  }
+
+  // 17. 360 ONE-Style Overlapping Sheets (natural flow with rounded top shoulders)
   // Keeping position: relative guarantees zero sticky-trapping on tall sections,
   // anchors, keyboard Tab focus, and thin conversion bands while preserving the
   // rounded layered deck silhouette across every page.
