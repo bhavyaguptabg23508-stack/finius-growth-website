@@ -44,6 +44,7 @@ export function initGoldenOrbit() {
     // Respect reduced motion: immediately display settled Hero with zero intro lock
     track.classList.add('orbit-reduced-motion');
     if (heroSphereStage) heroSphereStage.style.transform = '';
+    if (heroEmblemWrap) heroEmblemWrap.style.opacity = '1';
     if (heroLeftCol) {
       heroLeftCol.style.opacity = '1';
       heroLeftCol.style.transform = '';
@@ -408,7 +409,7 @@ export function initGoldenOrbit() {
 
     // Scene blend weights
     const heroBlend = easeInOutCubic(smoothstep(0.86, 0.99, p));
-    const revealAlpha = smoothstep(0.75, 0.8, p) * (1 - smoothstep(0.865, 0.915, p));
+    const revealAlpha = smoothstep(0.75, 0.8, p) * (1 - smoothstep(0.84, 0.895, p));
     const accelBoost = smoothstep(0.46, 0.64, p) * (1 - smoothstep(0.66, 0.74, p));
 
     // Toggle dark-intro state class on #orbit-intro-sticky
@@ -429,6 +430,12 @@ export function initGoldenOrbit() {
     if (heroSphereStage) {
       heroSphereStage.style.transform = `translate3d(${sphereX.toFixed(1)}px, ${sphereY.toFixed(1)}px, 0) scale(${sphereScale.toFixed(3)})`;
       heroSphereStage.style.opacity = stageOpacity.toFixed(3);
+    }
+
+    // Keep the sphere emblem hidden until after the meteorites collide and the Brand Reveal finishes
+    if (heroEmblemWrap) {
+      const emblemAlpha = smoothstep(0.895, 0.965, p);
+      heroEmblemWrap.style.opacity = emblemAlpha.toFixed(3);
     }
 
     // Keep the upright white-line emblem overlay visible on obsidian backdrop in Light Mode
@@ -750,9 +757,8 @@ export function initGoldenOrbit() {
       stepBtns[i].classList.toggle('active', i === activeIdx);
     }
 
-    // Avoid unused warning if heroSphereWorld / heroEmblemWrap referenced for future extension
+    // Avoid unused warning if heroSphereWorld referenced for future extension
     void heroSphereWorld;
-    void heroEmblemWrap;
 
     requestAnimationFrame(render);
   }

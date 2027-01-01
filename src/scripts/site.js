@@ -791,15 +791,15 @@ import { initGoldenOrbit } from './golden-orbit.js';
   const heroStage = document.getElementById('hero-3d-stage');
   const heroWorld = document.getElementById('hero-3d-world');
   const heroEmblem = document.getElementById('hero-3d-emblem');
-  let spinOffsetY = -14;
+  let spinOffsetY = 0;
 
   if (heroSection && heroWorld) {
     heroSection.addEventListener('pointermove', (e) => {
       const rect = heroSection.getBoundingClientRect();
       const nx = (e.clientX - rect.left) / rect.width - 0.5;
       const ny = (e.clientY - rect.top) / rect.height - 0.5;
-      const tiltY = spinOffsetY + nx * 28;
-      const tiltX = 10 - ny * 22;
+      const tiltY = spinOffsetY + nx * 18;
+      const tiltX = -ny * 16;
       heroWorld.style.transform = `rotateX(${tiltX.toFixed(2)}deg) rotateY(${tiltY.toFixed(2)}deg)`;
       if (heroEmblem) {
         heroEmblem.style.transform = `translate3d(${(nx * 14).toFixed(1)}px, ${(ny * 14).toFixed(1)}px, 0)`;
@@ -807,7 +807,7 @@ import { initGoldenOrbit } from './golden-orbit.js';
     });
 
     heroSection.addEventListener('pointerleave', () => {
-      heroWorld.style.transform = `rotateX(10deg) rotateY(${spinOffsetY}deg)`;
+      heroWorld.style.transform = `rotateX(0deg) rotateY(${spinOffsetY}deg)`;
       if (heroEmblem) {
         heroEmblem.style.transform = 'translate3d(0, 0, 0)';
       }
@@ -817,7 +817,7 @@ import { initGoldenOrbit } from './golden-orbit.js';
   if (heroStage && heroWorld) {
     heroStage.addEventListener('click', () => {
       spinOffsetY += 180;
-      heroWorld.style.transform = `rotateX(10deg) rotateY(${spinOffsetY}deg)`;
+      heroWorld.style.transform = `rotateX(0deg) rotateY(${spinOffsetY}deg)`;
     });
   }
 

@@ -163,36 +163,36 @@
                 <div class="lg:col-span-6 flex items-center justify-center">
                   <div id="hero-sphere-anchor" class="relative w-full max-w-[540px] h-[400px] sm:h-[460px] md:h-[490px] flex items-center justify-center">
                     <div id="hero-3d-stage" class="hero-3d-stage relative z-20 w-full h-full flex items-center justify-center select-none cursor-grab active:cursor-grabbing">
-                      <!-- 3D Sphere World (rotates freely on cursor move & click; emblem stays upright) -->
-                      <div id="hero-3d-world" class="hero-3d-world relative w-[300px] sm:w-[390px] h-[300px] sm:h-[390px] flex items-center justify-center" style="transform: rotateX(10deg) rotateY(-14deg);">
+                      <!-- 3D Sphere World (perfectly centered spherical armillary globe; rotates gently on hover & click; emblem stays upright) -->
+                      <div id="hero-3d-world" class="hero-3d-world relative w-[300px] sm:w-[390px] h-[300px] sm:h-[390px] flex items-center justify-center" style="transform: rotateX(0deg) rotateY(0deg);">
 
-                        <!-- 5 Intersecting Golden 3D Sphere Rings with Rotating Currency Symbols -->
-                        <div class="hero-orbit-a absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border-2 border-gold/80 pointer-events-none" aria-hidden="true">
+                        <!-- 5 Symmetrical Spherical Golden Rings with Rotating Currency Symbols -->
+                        <div class="hero-orbit-a absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border-[1.5px] border-gold/80 pointer-events-none" aria-hidden="true">
                           <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">₹</span>
                         </div>
 
-                        <div class="hero-orbit-b absolute left-1/2 top-1/2 w-[270px] sm:w-[358px] h-[270px] sm:h-[358px] rounded-full border border-gold/75 pointer-events-none" aria-hidden="true">
+                        <div class="hero-orbit-b absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border border-gold/75 pointer-events-none" aria-hidden="true">
                           <span class="absolute -bottom-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">$</span>
                         </div>
 
-                        <div class="hero-orbit-c absolute left-1/2 top-1/2 w-[250px] sm:w-[336px] h-[250px] sm:h-[336px] rounded-full border border-dashed border-gold/70 pointer-events-none" aria-hidden="true">
+                        <div class="hero-orbit-c absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border border-dashed border-gold/70 pointer-events-none" aria-hidden="true">
                           <span class="absolute top-1/2 -right-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">€</span>
                         </div>
 
-                        <div class="hero-orbit-d absolute left-1/2 top-1/2 w-[230px] sm:w-[314px] h-[230px] sm:h-[314px] rounded-full border border-gold/60 pointer-events-none" aria-hidden="true">
+                        <div class="hero-orbit-d absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border border-gold/60 pointer-events-none" aria-hidden="true">
                           <span class="absolute top-1/2 -left-3.5 -translate-y-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">£</span>
                         </div>
 
-                        <div class="hero-orbit-e absolute left-1/2 top-1/2 w-[210px] sm:w-[292px] h-[210px] sm:h-[292px] rounded-full border border-light-secondary/55 pointer-events-none dark:border-gold-light/55" aria-hidden="true">
+                        <div class="hero-orbit-e absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border border-gold/55 pointer-events-none dark:border-gold-light/55" aria-hidden="true">
                           <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full bg-light-surface border border-gold text-light-secondary font-title text-label-lg font-bold flex items-center justify-center shadow-sm dark:bg-dark-surface-container dark:text-gold-light">¥</span>
                         </div>
 
-                        <!-- Outer Equator Golden Halo -->
-                        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[396px] h-[300px] sm:h-[396px] rounded-full border border-gold/30 pointer-events-none" style="transform: translate(-50%, -50%) translateZ(-20px);" aria-hidden="true"></div>
+                        <!-- Outer Concentric Equator Golden Halo (Exact Centered Circle) -->
+                        <div class="absolute left-1/2 top-1/2 w-[290px] sm:w-[380px] h-[290px] sm:h-[380px] rounded-full border border-gold/30 pointer-events-none" style="transform: translate(-50%, -50%);" aria-hidden="true"></div>
                       </div>
 
-                      <!-- Center: Upright Finius Growth Emblem (cross-fades white overlay cleanly during obsidian intro) -->
-                      <div id="hero-3d-emblem-wrap" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none">
+                      <!-- Center: Upright Finius Growth Emblem (hidden until after meteorite collision & brand reveal) -->
+                      <div id="hero-3d-emblem-wrap" class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none" style="opacity: 0;">
                         <div id="hero-3d-emblem" class="hero-emblem-drift relative flex items-center justify-center">
                           <img id="hero-emblem-img" src="/images/logo-sign.png" alt="Finius Growth emblem" class="w-28 h-28 sm:w-36 sm:h-36 object-contain drop-shadow-[0_18px_30px_rgba(117,90,39,0.22)] dark:rounded-full dark:drop-shadow-[0_18px_30px_rgba(230,193,132,0.18)]">
                           <img id="hero-emblem-white-overlay" src="/images/emblem-watermark.png" alt aria-hidden="true" class="absolute inset-0 w-28 h-28 sm:w-36 sm:h-36 object-contain rounded-full pointer-events-none drop-shadow-[0_18px_30px_rgba(230,193,132,0.22)]" style="opacity: 0;">

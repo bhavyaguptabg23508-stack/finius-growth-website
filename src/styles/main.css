@@ -64,7 +64,7 @@
 }
 
 .hero-3d-stage {
-  perspective: 1200px;
+  perspective: 1800px;
 }
 
 .bg-hero-grid {
@@ -85,29 +85,30 @@
   transform-style: preserve-3d;
 }
 
+/* Balanced, symmetrical spherical great-circle rings (zero diagonal skew) */
 @keyframes orbit-spin-a {
-  0% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-18deg) rotateZ(0deg); }
-  100% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-18deg) rotateZ(360deg); }
+  0% { transform: translate(-50%, -50%) rotateX(74deg) rotateY(0deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(74deg) rotateY(0deg) rotateZ(360deg); }
 }
 
 @keyframes orbit-spin-b {
-  0% { transform: translate(-50%, -50%) rotateX(-62deg) rotateY(28deg) rotateZ(360deg); }
-  100% { transform: translate(-50%, -50%) rotateX(-62deg) rotateY(28deg) rotateZ(0deg); }
+  0% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(74deg) rotateZ(360deg); }
+  100% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(74deg) rotateZ(0deg); }
 }
 
 @keyframes orbit-spin-c {
-  0% { transform: translate(-50%, -50%) rotateX(18deg) rotateY(72deg) rotateZ(0deg); }
-  100% { transform: translate(-50%, -50%) rotateX(18deg) rotateY(72deg) rotateZ(360deg); }
+  0% { transform: translate(-50%, -50%) rotateX(46deg) rotateY(0deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(46deg) rotateY(0deg) rotateZ(360deg); }
 }
 
 @keyframes orbit-spin-d {
-  0% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(54deg) rotateZ(360deg); }
-  100% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(54deg) rotateZ(0deg); }
+  0% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(46deg) rotateZ(360deg); }
+  100% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(46deg) rotateZ(0deg); }
 }
 
 @keyframes orbit-spin-e {
-  0% { transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-68deg) rotateZ(0deg); }
-  100% { transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-68deg) rotateZ(360deg); }
+  0% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(0deg) rotateZ(360deg); }
 }
 
 .hero-orbit-a { animation: orbit-spin-a 20s linear infinite; transform-style: preserve-3d; }
