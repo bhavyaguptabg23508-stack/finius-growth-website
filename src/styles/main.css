@@ -85,30 +85,67 @@
   transform-style: preserve-3d;
 }
 
-/* Balanced, symmetrical spherical great-circle rings (zero diagonal skew) */
+/* Previous dynamic multi-axis orbital rings — unified diameter keeps all rings tangent to one crisp spherical periphery */
 @keyframes orbit-spin-a {
-  0% { transform: translate(-50%, -50%) rotateX(74deg) rotateY(0deg) rotateZ(0deg); }
-  100% { transform: translate(-50%, -50%) rotateX(74deg) rotateY(0deg) rotateZ(360deg); }
+  0% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-18deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(72deg) rotateY(-18deg) rotateZ(360deg); }
 }
 
 @keyframes orbit-spin-b {
-  0% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(74deg) rotateZ(360deg); }
-  100% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(74deg) rotateZ(0deg); }
+  0% { transform: translate(-50%, -50%) rotateX(-62deg) rotateY(28deg) rotateZ(360deg); }
+  100% { transform: translate(-50%, -50%) rotateX(-62deg) rotateY(28deg) rotateZ(0deg); }
 }
 
 @keyframes orbit-spin-c {
-  0% { transform: translate(-50%, -50%) rotateX(46deg) rotateY(0deg) rotateZ(0deg); }
-  100% { transform: translate(-50%, -50%) rotateX(46deg) rotateY(0deg) rotateZ(360deg); }
+  0% { transform: translate(-50%, -50%) rotateX(18deg) rotateY(72deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(18deg) rotateY(72deg) rotateZ(360deg); }
 }
 
 @keyframes orbit-spin-d {
-  0% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(46deg) rotateZ(360deg); }
-  100% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(46deg) rotateZ(0deg); }
+  0% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(54deg) rotateZ(360deg); }
+  100% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(54deg) rotateZ(0deg); }
 }
 
 @keyframes orbit-spin-e {
-  0% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
-  100% { transform: translate(-50%, -50%) rotateX(0deg) rotateY(0deg) rotateZ(360deg); }
+  0% { transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-68deg) rotateZ(0deg); }
+  100% { transform: translate(-50%, -50%) rotateX(-24deg) rotateY(-68deg) rotateZ(360deg); }
+}
+
+/* Luminous champagne-gold glow for the orbital rings & outer spherical halo */
+.hero-orbit-glow {
+  box-shadow: 0 0 12px rgba(201, 169, 100, 0.34), inset 0 0 8px rgba(201, 169, 100, 0.16);
+}
+
+.hero-orbit-glow-strong {
+  box-shadow: 0 0 18px rgba(223, 196, 132, 0.48), inset 0 0 10px rgba(223, 196, 132, 0.22);
+}
+
+.hero-outer-halo-glow {
+  box-shadow: 0 0 22px rgba(201, 169, 100, 0.26), inset 0 0 14px rgba(201, 169, 100, 0.1);
+}
+
+.hero-medallion-glow {
+  box-shadow: 0 0 12px rgba(223, 196, 132, 0.42), 0 2px 6px rgba(30, 32, 27, 0.12);
+}
+
+html.dark .hero-orbit-glow,
+#orbit-intro-sticky.is-intro-dark .hero-orbit-glow {
+  box-shadow: 0 0 16px rgba(230, 193, 132, 0.46), inset 0 0 10px rgba(230, 193, 132, 0.2);
+}
+
+html.dark .hero-orbit-glow-strong,
+#orbit-intro-sticky.is-intro-dark .hero-orbit-glow-strong {
+  box-shadow: 0 0 24px rgba(240, 220, 172, 0.62), inset 0 0 14px rgba(240, 220, 172, 0.28);
+}
+
+html.dark .hero-outer-halo-glow,
+#orbit-intro-sticky.is-intro-dark .hero-outer-halo-glow {
+  box-shadow: 0 0 28px rgba(230, 193, 132, 0.34), inset 0 0 18px rgba(230, 193, 132, 0.14);
+}
+
+html.dark .hero-medallion-glow,
+#orbit-intro-sticky.is-intro-dark .hero-medallion-glow {
+  box-shadow: 0 0 16px rgba(240, 220, 172, 0.58), 0 0 4px rgba(255, 248, 225, 0.35);
 }
 
 .hero-orbit-a { animation: orbit-spin-a 20s linear infinite; transform-style: preserve-3d; }
